@@ -1,0 +1,197 @@
+{
+  "slug": "dmd-electrical",
+  "mode": "preview",
+  "accent": "#C77700",
+  "business": {
+    "name": "DMD Electrical Installations",
+    "short": "DMD",
+    "sub": "Electrical",
+    "logo_icon": "bolt",
+    "trade": "Electricians",
+    "town": "Aston Clinton",
+    "county": "Buckinghamshire",
+    "phone": "07872 613407",
+    "phone_tel": "07872613407",
+    "email": "admin@dmd-electrical.co.uk",
+    "hours": "",
+    "company_line": "DMD Electrical Installations Limited · Company no. 10515527"
+  },
+  "seo": {
+    "title": "DMD Electrical Installations – NICEIC Electricians in Aylesbury & Bucks",
+    "description": "Family run, NICEIC Approved electrical contractors with over 15 years in the trade. Domestic, commercial and industrial electrical work, EV chargers, EICRs and lighting across the Home Counties."
+  },
+  "hero": {
+    "eyebrow": "Aston Clinton · Aylesbury · Bucks",
+    "h1": "Domestic, commercial",
+    "h1_accent": "& industrial electrics.",
+    "lead": "DMD Electrical Installations Ltd are a family run business with over 15 years in the trade, working in and around the Home Counties. We pride ourselves on being honest, reliable and providing the highest quality of service.",
+    "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Electrician at work"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "NICEIC Approved Contractor",
+    "Family run",
+    "Over 15 years in the trade"
+  ],
+  "marquee": [
+    "Rewiring",
+    "Fuse boards",
+    "EICRs",
+    "Electrical testing",
+    "Landlord certificates",
+    "EV charging points",
+    "LED lighting",
+    "Outdoor lighting",
+    "Emergency lighting",
+    "CCTV",
+    "Alarms",
+    "Smart homes"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Electrical work,",
+      "done properly."
+    ],
+    "intro": "Each and every job is carried out in a timely and professional manner, ensuring a high standard of finish.",
+    "items": [
+      {
+        "title": "Installations & rewiring",
+        "text": "Electrical installations, rewiring, fuse boards, electric showers and outdoor wiring.",
+        "icon": "bolt",
+        "image": "https://images.unsplash.com/photo-1635335874521-7987db781153?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Neatly wired fuse box"
+      },
+      {
+        "title": "Testing & EICRs",
+        "text": "Electrical testing, electrical installation condition reports (EICRs) and landlord safety certificates.",
+        "icon": "check",
+        "image": "https://images.unsplash.com/photo-1758101755915-462eddc23f57?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Electrician testing a panel with a multimeter"
+      },
+      {
+        "title": "Repairs & emergencies",
+        "text": "Electrical repairs and an electrical emergency service.",
+        "icon": "wrench"
+      },
+      {
+        "title": "EV charging points",
+        "text": "Electric vehicle charging point installation.",
+        "icon": "car"
+      },
+      {
+        "title": "Lighting",
+        "text": "LED lighting and upgrades, outdoor lighting, and emergency lighting with annual testing.",
+        "icon": "bulb"
+      },
+      {
+        "title": "Security & smart homes",
+        "text": "CCTV, alarms, electric gates and smart homes.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Dan did an EICR on our recently purchased old house, which was very comprehensive. We were impressed by his knowledge, reliability and professionalism. What really stood out was his ability to explain the issues clearly. We've used many different electrical contractors in the past but Dan is definitely the best so far. We thought his pricing was fair.",
+        "who": "Customer in Buckinghamshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "DMD electrical explained everything very clearly, about my new EV charging station from the first moment we discussed it. The quote was clear and well laid out. The installation of my charging station went smoothly, exactly as explained and planned, and I am extremely happy with the result. Dan was a pleasure to deal with at all stages.",
+        "who": "Customer in Buckinghamshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Both Dan and Fabian were efficient, knowledgeable and respectful. Arrived when they said they would, carried out works to a high standard, no mess and ensured I was happy with the work before leaving. I would definitely recommend them and will use them going forward for any electrical work",
+        "who": "Customer in Buckinghamshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Rewiring",
+        "bolt"
+      ],
+      [
+        "Fuse board",
+        "shield"
+      ],
+      [
+        "EICR or testing",
+        "check"
+      ],
+      [
+        "EV charger",
+        "car"
+      ],
+      [
+        "Lighting",
+        "bulb"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. DMD Electrical Installations is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you NICEIC approved?",
+      "a": "Yes. We are proud to be NICEIC Approved Contractors, giving you peace of mind when we are working in your home or workplace."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We're based in Aston Clinton, near Aylesbury, and work in and around the Home Counties."
+    },
+    {
+      "q": "Do you install EV chargers?",
+      "a": "Yes. We install electric vehicle charging points."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07872 613407. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician?"
+  },
+  "areas": [
+    "Aston Clinton",
+    "Aylesbury",
+    "Buckinghamshire",
+    "Home Counties"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@emmages?utm_source=simonrobert_web_design&utm_medium=referral\">Emmanuel Ikwuegbu</a>, <a href=\"https://unsplash.com/@mostafa_mahmoudi24?utm_source=simonrobert_web_design&utm_medium=referral\">mostafa mahmoudi</a> and <a href=\"https://unsplash.com/@toolmash?utm_source=simonrobert_web_design&utm_medium=referral\">Toolmash Expo</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

@@ -1,0 +1,197 @@
+{
+  "slug": "henry-green-plumbing",
+  "mode": "preview",
+  "accent": "#1565C0",
+  "business": {
+    "name": "Henry Green Plumbing & Heating",
+    "short": "Henry Green",
+    "sub": "Plumbing & Heating",
+    "logo_icon": "flame",
+    "trade": "Plumbing & heating engineers",
+    "town": "Wokingham",
+    "county": "Berkshire",
+    "phone": "07500 700275",
+    "phone_tel": "07500700275",
+    "email": "info@henrygreenplumbing.com",
+    "hours": "Mon–Fri 8am–6pm",
+    "company_line": "Henry Green Plumbing & Heating Solutions Ltd · Company no. 11220485"
+  },
+  "seo": {
+    "title": "Henry Green Plumbing & Heating – Boilers & Central Heating in Wokingham, Berkshire",
+    "description": "Gas Safe, OFTEC and F-Gas registered. Boiler replacement, servicing and repairs, central heating, air conditioning and plumbing across Berkshire and Oxfordshire since 2009."
+  },
+  "hero": {
+    "eyebrow": "Wokingham · Berkshire · Oxfordshire",
+    "h1": "Heating and plumbing",
+    "h1_accent": "since 2009.",
+    "lead": "A recognised service across Berkshire and Oxfordshire: boiler replacement, central heating upgrades, servicing, breakdowns and landlord safety certificates. We work on Gas, Oil and LPG.",
+    "image": "https://images.unsplash.com/photo-1751486289950-5c4898a4c773?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Heating pipework with a pressure gauge"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe registered",
+    "OFTEC & F-Gas registered",
+    "Worcester Accredited Installer"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler repair",
+    "Boiler servicing",
+    "Central heating",
+    "Radiators",
+    "Power flushing",
+    "Landlord safety certificates",
+    "Unvented cylinders",
+    "Water softeners",
+    "Air conditioning",
+    "Gas, Oil & LPG",
+    "General plumbing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Boilers, heating",
+      "and plumbing."
+    ],
+    "intro": "From full central heating installations and boiler replacements to all types of general plumbing work.",
+    "items": [
+      {
+        "title": "Boiler replacement",
+        "text": "Specialists in boiler replacement, and a Worcester Accredited Installer.",
+        "icon": "flame",
+        "image": "https://images.unsplash.com/photo-1732660513320-a6b489f3fece?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Heating engineer at work"
+      },
+      {
+        "title": "Servicing & breakdowns",
+        "text": "Boiler servicing, breakdowns and repairs on Gas, Oil and LPG.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Central heating",
+        "text": "Full central heating installations, upgrades, radiators and system cleaning, including power flushing.",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1669725341213-7379ff6c90d5?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "White radiator under a window"
+      },
+      {
+        "title": "Landlord safety checks",
+        "text": "We work with letting agents and private landlords to provide safe and well maintained gas installations for their tenants.",
+        "icon": "shield"
+      },
+      {
+        "title": "Air conditioning",
+        "text": "Air conditioning for homes and small commercial properties, from single rooms to whole house installations.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Plumbing",
+        "text": "All types of general plumbing work, plus unvented cylinders and water softeners.",
+        "icon": "drop"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Ben and Richard replaced my very tired and broken combi boiler with a new Worcester Bosch boiler. They were very patient and friendly, answering all of my questions. I was very impressed with the high standard of their work and all round professionalism. I highly recommend.",
+        "who": "Customer in Wokingham",
+        "label": "Which? review"
+      },
+      {
+        "text": "Before commencing the installation of the new boiler, Richard identified a potential problem with the gas supply. He quickly came up with a solution, and all work was subsequently completed effectively and efficiently. Richard demonstrated a thorough knowledge of his trade, and his service was friendly courteous and reliable.",
+        "who": "Customer in Wokingham",
+        "label": "Which? review"
+      },
+      {
+        "text": "We have been using Ben and Richard of Henry Green Plumbing since 2011 and they have always been professional, courteous and knowledgeable. Most highly recommended!",
+        "who": "Customer in Windsor and Maidenhead",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "New boiler",
+        "flame"
+      ],
+      [
+        "Boiler service or repair",
+        "wrench"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Landlord certificate",
+        "shield"
+      ],
+      [
+        "Air conditioning",
+        "sparkle"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Henry Green Plumbing & Heating is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Which fuels do you work on?",
+      "a": "We work on Gas, Oil and LPG. We are Gas Safe, OFTEC and F-Gas registered."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We're based in Wokingham and cover Berkshire and Oxfordshire."
+    },
+    {
+      "q": "Do you work with landlords?",
+      "a": "Yes. We work with letting agents and private landlords to provide safe and well maintained gas installations for their tenants."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07500 700275 for a free quote."
+    }
+  ],
+  "cta": {
+    "heading": "Need a new boiler or a heating engineer?"
+  },
+  "areas": [
+    "Wokingham",
+    "Berkshire",
+    "Oxfordshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@fabiankleiser?utm_source=simonrobert_web_design&utm_medium=referral\">Fabian Kleiser</a>, <a href=\"https://unsplash.com/@der_zeman?utm_source=simonrobert_web_design&utm_medium=referral\">Marc Zeman</a> and <a href=\"https://unsplash.com/@e_heizung_24?utm_source=simonrobert_web_design&utm_medium=referral\">e24</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

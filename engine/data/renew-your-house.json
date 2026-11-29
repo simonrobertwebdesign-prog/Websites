@@ -1,0 +1,196 @@
+{
+  "slug": "renew-your-house",
+  "mode": "preview",
+  "accent": "#2E7D32",
+  "business": {
+    "name": "Renew Your House",
+    "short": "Renew",
+    "sub": "Your House",
+    "logo_icon": "brush",
+    "trade": "Painters & decorators",
+    "town": "Maidenhead",
+    "county": "Berkshire",
+    "phone": "07460 918191",
+    "phone_tel": "07460918191",
+    "email": "ionel.vitalie@gmail.com",
+    "hours": "",
+    "company_line": "Renew Your House UK Ltd · Company no. 10949644"
+  },
+  "seo": {
+    "title": "Renew Your House – Painter & Decorator in Maidenhead, Berkshire",
+    "description": "Internal and external decorating, refurbishment, plastering, tiling, kitchens and bathrooms. Over 25 years of experience, fully insured, covering Maidenhead, High Wycombe, Windsor and Berkshire."
+  },
+  "hero": {
+    "eyebrow": "Maidenhead · Windsor · High Wycombe",
+    "h1": "Committed to superior",
+    "h1_accent": "quality and results.",
+    "lead": "Based in Maidenhead, Renew Your House specialises in all aspects of internal and external decorating, with over 25 years of experience. Fully insured, time-served and reliable.",
+    "image": "https://images.unsplash.com/photo-1562259949-e8e7689d7828?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Paint roller on a freshly painted wall"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Over 25 years’ experience",
+    "Fully insured",
+    "Time-served decorator"
+  ],
+  "marquee": [
+    "Interior decorating",
+    "Exterior decorating",
+    "Wallpaper",
+    "Plastering",
+    "Rendering",
+    "Refurbishment",
+    "Kitchen fitting",
+    "Bathroom refurbishment",
+    "Tiling",
+    "Commercial decorating"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Decorating and",
+      "full refurbishment."
+    ],
+    "intro": "An experienced professional team providing full refurbishment and property maintenance services to residential and commercial premises.",
+    "items": [
+      {
+        "title": "Interior & exterior decorating",
+        "text": "All aspects of internal and external decorating, whether using designer paints or your own paint.",
+        "icon": "brush",
+        "image": "https://images.unsplash.com/photo-1693985120993-e9b203ce7631?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Decorator painting a wall"
+      },
+      {
+        "title": "Wallpaper",
+        "text": "High quality wallpaper hanging.",
+        "icon": "board"
+      },
+      {
+        "title": "Plastering & rendering",
+        "text": "Plastering and rendering.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Refurbishment",
+        "text": "Full refurbishment and property maintenance for homes and commercial premises.",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1652829069862-87874e119527?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Paint roller close-up"
+      },
+      {
+        "title": "Kitchens & bathrooms",
+        "text": "Kitchen fitting and worktops, and bathroom refurbishment.",
+        "icon": "drop"
+      },
+      {
+        "title": "Tiling",
+        "text": "Bathroom, kitchen and floor tiling.",
+        "icon": "sparkle"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We had our house painted & decorated by these extremely professional chaps. They said the job would be finished in 10 days and it was! Very friendly, honest,likeable, and hardworking.. We would strongly recommend them..",
+        "who": "Customer in Buckinghamshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Very pleased with the high standard of work completed recently by Vitalie and his team. Redecoration of hall stairs landing cloakroom lounge and dining room. He also supplied and fitted replacement door handles which was not easy but look great. Very tidy, furniture well protected and hardworking. It was a pleasure getting to know you all, many thanks Vitalie.",
+        "who": "Customer in Buckinghamshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Vitalie has been working at our house for several weeks this summer doing internal and external redecorations and we have found him to be reliable, hard-working and professional. … We are very pleased with the standard of work and would be happy to recommend his services.",
+        "who": "Customer in Oxfordshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Interior decorating",
+        "brush"
+      ],
+      [
+        "Exterior decorating",
+        "house"
+      ],
+      [
+        "Wallpaper",
+        "board"
+      ],
+      [
+        "Plastering",
+        "hammer"
+      ],
+      [
+        "Kitchen or bathroom",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Renew Your House is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "Maidenhead, High Wycombe, Windsor, Berkshire and the surrounding areas."
+    },
+    {
+      "q": "Are you insured?",
+      "a": "Yes. We are a fully insured, time-served, professional decorator."
+    },
+    {
+      "q": "Do you work on commercial properties?",
+      "a": "Yes. We have experience working on commercial properties, public houses, schools, hotels, offices, nursing and care homes, running both large and small contracts."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07460 918191 for a free estimate."
+    }
+  ],
+  "cta": {
+    "heading": "Planning to redecorate?"
+  },
+  "areas": [
+    "Maidenhead",
+    "Windsor",
+    "High Wycombe",
+    "Berkshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@themephotos?utm_source=simonrobert_web_design&utm_medium=referral\">Theme Photos</a>, <a href=\"https://unsplash.com/@and73w?utm_source=simonrobert_web_design&utm_medium=referral\">Andrew Itaga</a> and <a href=\"https://unsplash.com/@inkyhills?utm_source=simonrobert_web_design&utm_medium=referral\">Callum Hill</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

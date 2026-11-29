@@ -1,0 +1,192 @@
+{
+  "slug": "goss-and-sons",
+  "mode": "preview",
+  "accent": "#B5653A",
+  "business": {
+    "name": "Goss & Sons",
+    "short": "Goss & Sons",
+    "sub": "Roofing & Building",
+    "logo_icon": "roof",
+    "trade": "Roofers & builders",
+    "town": "Bracknell",
+    "county": "Berkshire",
+    "phone": "07845 874442",
+    "phone_tel": "07845874442",
+    "email": "harrygossandsons@outlook.com",
+    "hours": "",
+    "company_line": "Goss & Sons Roofing & Building Ltd · Company no. 16027865"
+  },
+  "seo": {
+    "title": "Goss & Sons – Roofing & Building in Bracknell, Berkshire",
+    "description": "Family-run roofing and building business in Bracknell with over 30 years of experience. Roofing, chimney and lead work, brickwork and repointing, extensions, driveways and patios."
+  },
+  "hero": {
+    "eyebrow": "Bracknell · Berkshire",
+    "h1": "Trusted local builders,",
+    "h1_accent": "30+ years.",
+    "lead": "Goss & Sons is a family-run business delivering top-quality brickwork, roofing, paving, carpentry, and more. No job too big or too small.",
+    "image": "https://images.unsplash.com/photo-1635424824800-692767998d07?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Roofer working on a roof"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family-run",
+    "30+ years’ experience",
+    "Free quotes"
+  ],
+  "marquee": [
+    "Roofing",
+    "Roof repairs",
+    "Flat roofs",
+    "Chimneys",
+    "Lead work",
+    "Guttering, fascias & soffits",
+    "Home extensions",
+    "Brickwork",
+    "Repointing",
+    "Driveways",
+    "Patios",
+    "Carpentry"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Roofing, brickwork",
+      "and building."
+    ],
+    "intro": "Customer satisfaction is at the heart of everything we do, and most of our work comes from recommendations.",
+    "items": [
+      {
+        "title": "Roofing",
+        "text": "Roof repairs, re-roofs and flat roofs, plus guttering, fascias and soffits.",
+        "icon": "roof",
+        "image": "https://images.unsplash.com/photo-1603517431529-6ba96d7525bb?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Close-up of roof tiles"
+      },
+      {
+        "title": "Chimney & lead work",
+        "text": "Chimney and leadwork repairs.",
+        "icon": "shield"
+      },
+      {
+        "title": "Brickwork & repointing",
+        "text": "Brickwork and repointing.",
+        "icon": "hammer",
+        "image": "https://images.unsplash.com/photo-1701850009190-2859ba2aeea6?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Mortar being laid on a brick wall"
+      },
+      {
+        "title": "Home extensions",
+        "text": "From extensions to renovations, we bring your vision to life.",
+        "icon": "house"
+      },
+      {
+        "title": "Driveways & patios",
+        "text": "Driveways, patios and paths.",
+        "icon": "board"
+      },
+      {
+        "title": "Carpentry & landscaping",
+        "text": "Carpentry and landscaping.",
+        "icon": "leaf"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "I had a small suspected roof leak and called Goss and Sons to ask for advice. They were incredibly helpful over the phone and visited the following day to inspect the roof… The work was carried out the next day to a high standard and throughout the whole job they kept me informed about what they were doing. Overall - exemplary service.",
+        "who": "Customer in Berkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Called for a quote, Steve came round in 10 minutes, the roof was inspected and an estimate given straight away. I was fitted in the following week. … Work was done efficiently and within estimate. Very responsive and reliable. Friendly and helpful.",
+        "who": "Customer in Berkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Steve and the team completed the work efficiently and to a high standard. Very reliable, and this firm is to be recommended. Very good communication on the status and scheduling of the work. Thank you.",
+        "who": "Customer in Berkshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Roof repair",
+        "roof"
+      ],
+      [
+        "Chimney or lead work",
+        "shield"
+      ],
+      [
+        "Brickwork",
+        "hammer"
+      ],
+      [
+        "Extension",
+        "house"
+      ],
+      [
+        "Driveway or patio",
+        "board"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Goss & Sons is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you a family business?",
+      "a": "Yes. Goss & Sons is a trusted family-run business with over 30 years of experience."
+    },
+    {
+      "q": "Do you take on small jobs?",
+      "a": "Yes. No job too big or too small."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07845 874442 to request a free quote."
+    }
+  ],
+  "cta": {
+    "heading": "Got a roof or building job?"
+  },
+  "areas": [
+    "Bracknell",
+    "Berkshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@razesolar?utm_source=simonrobert_web_design&utm_medium=referral\">Raze Solar</a>, <a href=\"https://unsplash.com/@greg_rosenke?utm_source=simonrobert_web_design&utm_medium=referral\">Greg Rosenke</a> and <a href=\"https://unsplash.com/@solomen?utm_source=simonrobert_web_design&utm_medium=referral\">Solømen</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

@@ -1,0 +1,194 @@
+{
+  "slug": "jlr-roofing-solutions",
+  "mode": "preview",
+  "accent": "#3A6EA5",
+  "business": {
+    "name": "JLR Roofing Solutions",
+    "short": "JLR",
+    "sub": "Roofing Solutions",
+    "logo_icon": "roof",
+    "trade": "Roofers",
+    "town": "Wokingham",
+    "county": "Berkshire",
+    "phone": "07432 157437",
+    "phone_tel": "07432157437",
+    "email": "joe@jlrroofingsolutions.co.uk",
+    "hours": "",
+    "company_line": "JLR Roofing Solutions Ltd · Company no. 14795666"
+  },
+  "seo": {
+    "title": "JLR Roofing Solutions – Pitched & Flat Roofing in Wokingham, Berkshire",
+    "description": "Pitched and flat roofing specialists based in Wokingham, with over 10 years’ experience. Fully insured. Re-roofs, roof repairs, EPDM rubber roofing, chimneys and lead work."
+  },
+  "hero": {
+    "eyebrow": "Wokingham · Berkshire",
+    "h1": "Quality roofing",
+    "h1_accent": "solutions.",
+    "lead": "We install brilliant pitched and flat roofs. With over 10 years’ experience and many happy and returning clients, we are a reliable roofing business who provide a professional service.",
+    "image": "https://images.unsplash.com/photo-1726589004565-bedfba94d3a2?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Roofer working on a house roof"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Over 10 years’ experience",
+    "Fully insured",
+    "Pitched & flat roofs"
+  ],
+  "marquee": [
+    "Pitched roofs",
+    "Flat roofs",
+    "Re-roofs",
+    "Roof repairs",
+    "Rubber roofing (EPDM)",
+    "Lead work",
+    "Chimneys",
+    "Guttering, fascias & soffits",
+    "Skylights",
+    "Tiled conservatory roofs",
+    "Emergency roofing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Pitched and flat",
+      "roofs, done right."
+    ],
+    "intro": "Specialising in both pitched and flat roofs, we always use the best quality materials and keep up with building regs.",
+    "items": [
+      {
+        "title": "Pitched roofing",
+        "text": "New pitched roofs and re-roofs, using the best quality materials.",
+        "icon": "roof",
+        "image": "https://images.unsplash.com/photo-1548254689-2d7a62331d96?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Slate roof tiles"
+      },
+      {
+        "title": "Flat roofing",
+        "text": "Flat roof replacements, including rubber roofing (EPDM).",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1635424824849-1b09bdcc55b1?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Roofer fixing a roof with a power drill"
+      },
+      {
+        "title": "Roof repairs",
+        "text": "Roof repairs and re-roofs for homeowners, plus an emergency roofing service.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Chimneys & lead work",
+        "text": "Chimney work and lead work.",
+        "icon": "shield"
+      },
+      {
+        "title": "Guttering & roofline",
+        "text": "Guttering, fascias and soffits.",
+        "icon": "drop"
+      },
+      {
+        "title": "Skylights & conservatory roofs",
+        "text": "Roof lights, skylights and tiled conservatory roofs.",
+        "icon": "sparkle"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Joe and his team carried out a complete replacement of a leaking flat roof. Neat, professional work and they even caught and fixed a couple of problems with the roof I didn't know about! Good communication throughout and kept to the quoted price.",
+        "who": "Customer in Surrey",
+        "label": "Which? review"
+      },
+      {
+        "text": "Joe and his team completed all the work to a very high standard and were very considerate whilst working on my house. Arrived exactly when they said they would and left everything clean and tidy at the end of each day. They were very helpful throughout all the work and would highly recommend them.",
+        "who": "Customer in Berkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "I recently hired JLR for roofing/chimney work and was thoroughly impressed from start to finish. Joe was polite, professional, and took real care to explain each stage of the job clearly, offering sensible options without any pressure. … Nothing was too much trouble, and that’s what truly stood out.",
+        "who": "Customer in Berkshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Roof repair",
+        "wrench"
+      ],
+      [
+        "New roof",
+        "roof"
+      ],
+      [
+        "Flat roof",
+        "house"
+      ],
+      [
+        "Chimney or lead work",
+        "shield"
+      ],
+      [
+        "Guttering",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. JLR Roofing Solutions is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you insured?",
+      "a": "Yes, we are fully insured."
+    },
+    {
+      "q": "Do you work for builders and developers?",
+      "a": "Yes. We work with developers and builders on new build sites, as well as for homeowners doing re-roofs and roof repairs."
+    },
+    {
+      "q": "Do you offer an emergency service?",
+      "a": "Yes. We offer an emergency roofing service."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07432 157437. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need work on your roof?"
+  },
+  "areas": [
+    "Wokingham",
+    "Berkshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@lassman?utm_source=simonrobert_web_design&utm_medium=referral\">Christer Lässman</a>, <a href=\"https://unsplash.com/@moino007?utm_source=simonrobert_web_design&utm_medium=referral\">DDP</a> and <a href=\"https://unsplash.com/@razesolar?utm_source=simonrobert_web_design&utm_medium=referral\">Raze Solar</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

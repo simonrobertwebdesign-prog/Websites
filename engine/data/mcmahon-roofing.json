@@ -1,0 +1,192 @@
+{
+  "slug": "mcmahon-roofing",
+  "mode": "preview",
+  "accent": "#1E5AA8",
+  "business": {
+    "name": "McMahon Roofing & Cladding",
+    "short": "McMahon",
+    "sub": "Roofing & Cladding",
+    "logo_icon": "roof",
+    "trade": "Roofers",
+    "town": "Solihull",
+    "county": "West Midlands",
+    "phone": "0121 562 1756",
+    "phone_tel": "01215621756",
+    "email": "mcmahonroofingandcladding@gmail.com",
+    "hours": "",
+    "company_line": "McMahon Roofing & Cladding Ltd · Company no. 12538802"
+  },
+  "seo": {
+    "title": "McMahon Roofing & Cladding – Roofers in Solihull & the West Midlands",
+    "description": "Local roofing and cladding specialists across Solihull and the West Midlands. New roofs, flat roofs, repairs, cladding, chimneys and lead work. City & Guilds qualified and fully insured."
+  },
+  "hero": {
+    "eyebrow": "Solihull · Balsall Common · West Midlands",
+    "h1": "Roofing & cladding",
+    "h1_accent": "professionals.",
+    "lead": "Your reputable, local roofing and cladding specialists offering our services throughout the West Midlands. New roofs are our speciality.",
+    "image": "https://images.unsplash.com/photo-1635424709961-f3a150459ad4?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Two roofers working on a house roof"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "City & Guilds qualified",
+    "Fully insured",
+    "Free quotations"
+  ],
+  "marquee": [
+    "New roofs",
+    "Flat roofs",
+    "Roof repairs",
+    "Cladding",
+    "Rubber roofing (EPDM)",
+    "Chimneys",
+    "Lead work",
+    "Roof lights",
+    "Conservatory roof conversions",
+    "Guttering, fascias & soffits",
+    "Emergency roofing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Every kind of roof,",
+      "big or small."
+    ],
+    "intro": "From an industrial roof down to a shed roof and everything in-between, in a choice of materials including asphalt, felt, fibreglass, metal and rubber.",
+    "items": [
+      {
+        "title": "New roofs",
+        "text": "New roofs are our speciality, including zinc alternative 0.7 steel roofs.",
+        "icon": "roof",
+        "image": "https://images.unsplash.com/photo-1789265176945-f8eda3e598a6?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Dormer windows on a slate roof"
+      },
+      {
+        "title": "Flat roofs",
+        "text": "Flat roofing in felt, fibreglass and rubber (EPDM).",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1632759145351-1d592919f522?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Roofer standing on a roof"
+      },
+      {
+        "title": "Roof repairs",
+        "text": "Roof repairs, plus an emergency roofing service.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Cladding",
+        "text": "Cladding for homes and commercial buildings.",
+        "icon": "board"
+      },
+      {
+        "title": "Chimneys & lead work",
+        "text": "Chimney work and lead work.",
+        "icon": "shield"
+      },
+      {
+        "title": "Conservatories & roof lights",
+        "text": "Converting conservatory roofs, plus skylights and roof lights.",
+        "icon": "sparkle"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Dave & his team removed and replaced a roof on the rear extension to the house. The work was carried out promptly after quoting a reasonable price. It has been done to a very good standard & Dave has been reliable & quick in communications. The new roof looks great & we are very pleased with it.",
+        "who": "Customer in Warwickshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "David fixed some ridge tiles on the roof of our new old victorian terrace which had decayed, also added some vents and replaced some damaged tiles. He and assistant arrived on time, finished within half a day… Obviously takes some pride in his work. Friendly, communicative and competitively priced.",
+        "who": "Customer in West Midlands",
+        "label": "Which? review"
+      },
+      {
+        "text": "Replaced flat roof covering and boarding to garage. They came when they said they would and the works were carried out to a high standard within the time estimate given. Courteous throughout. I would recommend this company.",
+        "who": "Customer in West Midlands",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "New roof",
+        "roof"
+      ],
+      [
+        "Flat roof",
+        "house"
+      ],
+      [
+        "Roof repair",
+        "wrench"
+      ],
+      [
+        "Cladding",
+        "board"
+      ],
+      [
+        "Chimney or lead work",
+        "shield"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. McMahon Roofing & Cladding is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you qualified and insured?",
+      "a": "Yes. We are qualified under City & Guilds and the Construction Skills Certification Scheme (CSCS), and we hold all appropriate certificates and insurances."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We offer our services throughout the West Midlands, including Solihull."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 0121 562 1756 or 07496 267851 for free quotations and advice."
+    }
+  ],
+  "cta": {
+    "heading": "Need a roofer?"
+  },
+  "areas": [
+    "Solihull",
+    "Balsall Common",
+    "West Midlands"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@razesolar?utm_source=simonrobert_web_design&utm_medium=referral\">Raze Solar</a>, <a href=\"https://unsplash.com/@m_stuckey?utm_source=simonrobert_web_design&utm_medium=referral\">Mark Stuckey</a> and <a href=\"https://unsplash.com/@zamclicks?utm_source=simonrobert_web_design&utm_medium=referral\">Zohair Mirza</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

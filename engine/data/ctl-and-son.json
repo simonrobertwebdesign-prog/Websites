@@ -1,0 +1,194 @@
+{
+  "slug": "ctl-and-son",
+  "mode": "preview",
+  "accent": "#D35400",
+  "business": {
+    "name": "CTL & Son Building Services",
+    "short": "CTL & Son",
+    "sub": "Building Services",
+    "logo_icon": "flame",
+    "trade": "Stoves, plumbing & building",
+    "town": "Countesthorpe",
+    "county": "Leicestershire",
+    "phone": "07958 069029",
+    "phone_tel": "07958069029",
+    "email": "chris@ctlsonbuildingservices.com",
+    "hours": "",
+    "company_line": "CTL & Son Building Services Ltd · Company no. 16040225"
+  },
+  "seo": {
+    "title": "CTL & Son Building Services – Stoves, Plumbing & Building in Leicester",
+    "description": "Wood burning and multi fuel stoves, plumbing, building work, driveways and patios in Leicester and Leicestershire."
+  },
+  "hero": {
+    "eyebrow": "Countesthorpe · Leicester · Leicestershire",
+    "h1": "Stoves, plumbing",
+    "h1_accent": "and building work.",
+    "lead": "Wood burning and multi fuel stoves, plumbing, building work, driveways and patios in Leicester and the Midlands.",
+    "image": "https://images.unsplash.com/photo-1697807713050-b0e7d00956a2?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Living room with a wood burning stove"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Wood burning stoves",
+    "Plumbing",
+    "Free estimates"
+  ],
+  "marquee": [
+    "Wood burning stoves",
+    "Multi fuel stoves",
+    "Log burners",
+    "Plumbing",
+    "Emergency plumbing",
+    "Leak detection",
+    "Unvented cylinders",
+    "Water softeners",
+    "Porches",
+    "Basement conversions",
+    "Driveways",
+    "Patios",
+    "Resin bound stone"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Stoves, plumbing",
+      "and building."
+    ],
+    "intro": "Stoves, plumbing, building work and driveways across Leicester and Leicestershire.",
+    "items": [
+      {
+        "title": "Wood burning & multi fuel stoves",
+        "text": "Wood burning and multi fuel stoves and log burners, supplied and installed.",
+        "icon": "flame",
+        "image": "https://images.unsplash.com/photo-1696986951858-05c9ae004463?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Fireplace in a living room"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Plumbing, emergency plumbing services and leak detection.",
+        "icon": "drop",
+        "image": "https://images.unsplash.com/photo-1507647185148-e27abccb6be5?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Plumbing tools"
+      },
+      {
+        "title": "Cylinders & softeners",
+        "text": "Unvented cylinder and water softener installation and maintenance.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Building work",
+        "text": "Porches, canopies, basement conversions and basement waterproofing.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Driveways & patios",
+        "text": "Driveway and patio installation, natural stone and resin bound surfacing.",
+        "icon": "board"
+      },
+      {
+        "title": "Building management",
+        "text": "Building construction management for your project.",
+        "icon": "house"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Chris came promptly to resolve an issue I faced with my hot water tap. He was extremely knowledgeable and rectified the issue in a timely manner, leaving me with a fully functioning tap! He also went above and beyond to sort out another issue with my flush, which had been outstanding for some time of his own accord and I cannot recommend him enough! You won't be disappointed!",
+        "who": "Customer in Leicestershire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Chris has re done my kitchen and bathroom for me and I am absolutely delighted with his work. Would definitely recommend and use in the future. He takes pride in his work and I know he won’t cut corners. Very reliable and trust worthy. Thank you",
+        "who": "Customer in Leicester",
+        "label": "Which? review"
+      },
+      {
+        "text": "We had a blocked drain pipe in the kitchen. I contacted Chris on Saturday hoping to book him to come over the next few days. He offered to come the very next day, Sunday, and on arriving quickly diagnosed the fault, put it right, and gave us the means to stop it happening again. Reasonably priced. We were very pleased.",
+        "who": "Customer in Northamptonshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Stove or log burner",
+        "flame"
+      ],
+      [
+        "Plumbing",
+        "drop"
+      ],
+      [
+        "Cylinder or softener",
+        "wrench"
+      ],
+      [
+        "Building work",
+        "hammer"
+      ],
+      [
+        "Driveway or patio",
+        "board"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. CTL & Son Building Services is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you install log burners?",
+      "a": "Yes. We supply and install wood burning and multi fuel stoves."
+    },
+    {
+      "q": "Do you do plumbing?",
+      "a": "Yes, including emergency plumbing and leak detection."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07958 069029 for a free estimate."
+    }
+  ],
+  "cta": {
+    "heading": "Planning a new stove or need a plumber?"
+  },
+  "areas": [
+    "Countesthorpe",
+    "Leicester",
+    "Leicestershire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@claybanks?utm_source=simonrobert_web_design&utm_medium=referral\">Clay Banks</a> and <a href=\"https://unsplash.com/@chuttersnap?utm_source=simonrobert_web_design&utm_medium=referral\">CHUTTERSNAP</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}
