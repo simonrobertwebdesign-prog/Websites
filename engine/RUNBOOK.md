@@ -1,6 +1,6 @@
 # Runbook for automated runs
 
-History: batch 1 (10 previews) was approved by Simon and sent on 18 Nov 2026.
+History: batch 1 (10 previews) was approved by Simon and sent on 18 Nov 2026. 29 Nov 2026: Netlify's free monthly credits ran out (20 production deploys), so new previews moved to the free `previews` branch (see Hosting).
 
 Every scheduled run starts fresh. Read this whole file first and follow it exactly.
 
@@ -9,8 +9,13 @@ Every scheduled run starts fresh. Read this whole file first and follow it exact
 - Simon Robert Web Design. Simon is a college student in Oxfordshire. He reviews work; Claude does the rest.
 - Offer (never change it without Simon): **Standard £400 / Premium £900**, one-off. 2 rounds of changes. Live within 7 days of the go-ahead. Client buys their own web address (~£10/yr). 50% upfront, 50% before go-live. Optional £30/month care plan.
 - Gmail: simonrobert.webdesign@gmail.com (Gmail connector).
-- Repo: `simonrobertwebdesign-prog/websites` (attach with add_repo, access "push"). Commit as `Simon Robert Web Design <simonrobert.webdesign@gmail.com>`; push with `git -c push.negotiate=true push origin HEAD:main`.
-- Hosting: Netlify project `simonrobert-webdesign`, site id `e785ab4c-4176-49b8-b92b-d6099339a016`, live at https://simonrobert-webdesign.netlify.app. Every push = one deploy.
+- Repo: `simonrobertwebdesign-prog/websites` (attach with add_repo, access "push"). Commit as `Simon Robert Web Design <simonrobert.webdesign@gmail.com>`.
+- Hosting: Netlify project `simonrobert-webdesign`, site id `e785ab4c-4176-49b8-b92b-d6099339a016`. Netlify builds from GitHub by itself on every push (don't run any deploy command).
+  - **Free plan: 300 credits a month (period starts on the 18th). Every push to `main` is a production deploy and costs 15 credits, so at most 20 a month. When credits run out, production deploys are skipped until the 18th. Branch deploys are free.**
+  - So since 29 Nov 2026 (Simon chose this) **new previews go on the `previews` branch**, which Netlify publishes free at **https://previews--simonrobert-webdesign.netlify.app**. The main site (https://simonrobert-webdesign.netlify.app, branch `main`) holds the homepage, privacy page and the previews emailed before 29 Nov, which keep their old links.
+- Git: after cloning, work on the `previews` branch: `git checkout -B previews origin/previews`. `main` must always stay an ancestor of `previews` (never commit to `main` directly).
+  - New previews: push `previews` only (free): `git -c push.negotiate=true push origin HEAD:previews`
+  - Removing a preview (stop / not interested / 90-day clean-up) or changing the main site: push both in one command (15 credits): `git -c push.negotiate=true push origin HEAD:previews HEAD:main`. If production deploys are paused (Netlify Deploys page says "Skipped due to account credit usage exceeded"), tell Simon the old main-address copy comes down on the 18th.
 - Tracker: Sheets artifact `cc2b043c-fd2c-4b11-891a-160bec533506` (node `f0971686-24a8`, engine `workbook`). Tabs: **Email leads**, **Do not contact**, **Scripts**, Leads (old, ignore).
 
 ## Hard rules (never break these)
@@ -33,7 +38,7 @@ Every scheduled run starts fresh. Read this whole file first and follow it exact
 
 1. **Sent emails:** search Gmail `in:sent newer_than:3d`. For every lead email Simon sent, set the tracker Status to **Preview sent** and fill **Date emailed**.
 2. **Replies:** search `in:inbox newer_than:3d -from:me`. For each reply from a lead:
-   - "stop", "no thanks", unsubscribe, or annoyed → straight away (no approval needed): add to **Do not contact** (business, email, date, reason), set Status **Not interested**, and remove their preview (delete `engine/data/<slug>.json`, run `check.py --prune`, push). Draft the short "No problem, I won't email again" reply and ask Simon before sending it.
+   - "stop", "no thanks", unsubscribe, or annoyed → straight away (no approval needed): add to **Do not contact** (business, email, date, reason), set Status **Not interested**, and remove their preview (delete `engine/data/<slug>.json`, run `check.py --prune`, push to both `previews` and `main`, see Git above). Draft the short "No problem, I won't email again" reply and ask Simon before sending it.
    - Interested or asking a question → draft a reply using the Scripts tab, set Status **Replied** (or **Said yes**), then show Simon in the chat what they said (short) and your suggested reply, and ask for his go-ahead before sending.
    - Out-of-office or bounce → note it in the tracker; do nothing else.
 3. **Website enquiries:** read Netlify form submissions (`manage-form-submissions`, site id above). For each new one, add it to the tracker and draft a reply.
@@ -48,8 +53,8 @@ Every scheduled run starts fresh. Read this whole file first and follow it exact
 3. **Check the current website** (or confirm there isn't one). Good reasons to contact: no website, not built for phones (no viewport meta), "Not secure" (no https), placeholder text, broken or missing phone number, spam links, no reviews shown, very thin content. If the site is already good, skip them.
 4. **Companies House:** confirm Active, note the company number and directors' first names (use the right first name in the email).
 5. **Write the data file** `engine/data/<slug>.json` with `"mode": "preview"`. Copy the pattern in `engine/batches/batch01_make.py` (save each day's script as `engine/batches/batchNN_make.py`).
-6. `python3 engine/check.py --prune` → commit → push. Confirm the deploy is ready (Netlify MCP `get-project`), then confirm each new preview URL returns 200.
-7. **Draft the emails** as Gmail drafts using the cold email in the Scripts tab. Each one must include: who Simon is, where you found them, the one honest problem, the Premium link `https://simonrobert-webdesign.netlify.app/p/<slug>/`, the Standard link `.../p/<slug>/standard/`, the prices, that photos are stock, and the last line: `If you'd rather not get emails from me, just reply "stop" and I won't contact you again.`
+6. `python3 engine/check.py --prune` → commit → push to `previews` (see Git above). Netlify `get-project` only shows the main site, so confirm the branch deploy by opening every new Premium and Standard URL on the previews address in the browser: each must show the business's page, not "Page not found". If they don't load within ~10 minutes, check the Netlify Deploys page and tell Simon; don't draft emails with dead links.
+7. **Draft the emails** as Gmail drafts using the cold email in the Scripts tab. Each one must include: who Simon is, where you found them, the one honest problem, the Premium link `https://previews--simonrobert-webdesign.netlify.app/p/<slug>/`, the Standard link `.../p/<slug>/standard/`, the prices, that photos are stock, and the last line: `If you'd rather not get emails from me, just reply "stop" and I won't contact you again.`
 8. Add a row per lead to **Email leads** with Status **Draft ready**.
 9. **Ask Simon for the go-ahead in the chat** (one SendUserMessage): a numbered list with, for each lead, the business, town, the one problem you found and the Premium preview link; then the email wording once (it's the same for everyone apart from the name and the problem line). End with: "Reply **go** to send them all, or tell me which numbers to skip or change."
 10. When Simon replies go (or names numbers), send those drafts by draft id, set their Status to **Preview sent** with today's date, and confirm in one line. Leave skipped ones as drafts and mark them **To check**.
