@@ -1,0 +1,192 @@
+{
+  "slug": "pjc-electrical",
+  "mode": "preview",
+  "accent": "#1B4D3E",
+  "business": {
+    "name": "PJC Electrical",
+    "short": "PJC",
+    "sub": "Electrical Services",
+    "logo_icon": "bolt",
+    "trade": "Electricians",
+    "town": "Reading",
+    "county": "Berkshire",
+    "phone": "0118 909 9377",
+    "phone_tel": "01189099377",
+    "email": "office@pjc-electrical.co.uk",
+    "hours": "",
+    "company_line": "PJC Electrical Services Limited · Company no. 06551686"
+  },
+  "seo": {
+    "title": "PJC Electrical – NICEIC Approved Electricians in Reading, Berkshire",
+    "description": "Professional electricians based in Reading for homeowners, landlords and businesses across Reading, Maidenhead, Wokingham and Henley-on-Thames. Installations, EICRs, emergency call outs and lighting."
+  },
+  "hero": {
+    "eyebrow": "Reading · Berkshire",
+    "h1": "Professional electricians",
+    "h1_accent": "in Reading.",
+    "lead": "A trusted team of professional electricians based in Reading, delivering exceptional workmanship and reliable service. From small repairs and upgrades to full electrical installations, we approach every project with professionalism, attention to detail, and care.",
+    "image": "https://images.unsplash.com/photo-1758101755915-462eddc23f57?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Electrician testing an electrical panel with a multimeter"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "NICEIC approved",
+    "Homes, landlords & businesses",
+    "Emergency electricians"
+  ],
+  "marquee": [
+    "Electrical installations",
+    "Repairs",
+    "Rewiring",
+    "Fuse boards",
+    "EICRs",
+    "Landlord certificates",
+    "Emergency electricians",
+    "LED lighting",
+    "Emergency lighting",
+    "Outdoor wiring",
+    "Electric showers"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Domestic and",
+      "commercial electrics."
+    ],
+    "intro": "Expert electrical services for homeowners, landlords, and businesses throughout Reading, Maidenhead, Wokingham, Henley-on-Thames, and the surrounding areas.",
+    "items": [
+      {
+        "title": "Residential electricians",
+        "text": "Installations, repairs, upgrades, rewiring and fuse boards for your home.",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1566417110090-6b15a06ec800?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Breakers inside an electrical panel"
+      },
+      {
+        "title": "Commercial electricians",
+        "text": "Electrical installation and maintenance for businesses.",
+        "icon": "board"
+      },
+      {
+        "title": "EICRs",
+        "text": "Electrical Installation Condition Reports for businesses and rental properties.",
+        "icon": "check"
+      },
+      {
+        "title": "Emergency electricians",
+        "text": "Help when something goes wrong with your electrics.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Lighting",
+        "text": "LED upgrades, outdoor lighting, and emergency lighting with annual testing.",
+        "icon": "bulb",
+        "image": "https://images.unsplash.com/photo-1601760561441-16420502c7e0?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Kitchen with pendant lights"
+      },
+      {
+        "title": "Landlords",
+        "text": "Landlord safety certificates and electrical work for rental properties.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Would highly recommend PJC Electrical. The communication was excellent from the start, the engineer arrived at the agreed time, completed the job successfully on the day and was professional and friendly. Great service all round, will definitely use again.",
+        "who": "Customer in Berkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "From start to finish PJC are always helpful, professional and very reliable. Catherine in the office is always really pleasant and helpful We have used PJC many times and would not hesitate to recommend this company",
+        "who": "Customer in Berkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "After an emergency repair to our domestic wiring I asked PJC to find the root cause and make a definitive repair The electrician let me know 30 minutes before he arrived within the half day slot. He found the problem which was a nail misplaced cable clip that pierced the cable in the attic space. He completed the repair and replaced the insulation and vacuumed all areas where he had worked Very impressed with punctuality, time taken and tidiness after job completion.",
+        "who": "Customer in Berkshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Fault or repair",
+        "wrench"
+      ],
+      [
+        "Rewire or fuse board",
+        "bolt"
+      ],
+      [
+        "EICR",
+        "check"
+      ],
+      [
+        "Lighting",
+        "bulb"
+      ],
+      [
+        "Landlord work",
+        "shield"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. PJC Electrical is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you work for landlords and businesses?",
+      "a": "Yes. We provide expert electrical services for homeowners, landlords, and businesses, including EICRs."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "Reading, Maidenhead, Wokingham, Henley-on-Thames, and the surrounding areas."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 0118 909 9377. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician?"
+  },
+  "areas": [
+    "Reading",
+    "Maidenhead",
+    "Wokingham",
+    "Henley-on-Thames"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@toolmash?utm_source=simonrobert_web_design&utm_medium=referral\">Toolmash Expo</a>, <a href=\"https://unsplash.com/@esptroy?utm_source=simonrobert_web_design&utm_medium=referral\">Troy Bridges</a> and <a href=\"https://unsplash.com/@ibidsy?utm_source=simonrobert_web_design&utm_medium=referral\">Clay Elliot</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

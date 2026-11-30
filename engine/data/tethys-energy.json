@@ -1,0 +1,194 @@
+{
+  "slug": "tethys-energy",
+  "mode": "preview",
+  "accent": "#E0A21B",
+  "business": {
+    "name": "Tethys Energy",
+    "short": "Tethys",
+    "sub": "Energy",
+    "logo_icon": "sparkle",
+    "trade": "Solar PV & battery installers",
+    "town": "Reading",
+    "county": "Berkshire",
+    "phone": "0118 334 1374",
+    "phone_tel": "01183341374",
+    "email": "jason@tethys-energy.com",
+    "hours": "Mon–Fri 8am–5pm",
+    "company_line": "Tethys Energy Ltd · Company no. 08824024"
+  },
+  "seo": {
+    "title": "Tethys Energy – Solar Panels, Batteries & EV Chargers in Reading, Berkshire",
+    "description": "Solar PV and battery storage for homes and businesses around Berkshire since 2013. Solar panels, Tesla Powerwall 3, EV charge points, hot water storage and solar maintenance."
+  },
+  "hero": {
+    "eyebrow": "Caversham · Reading · Berkshire",
+    "h1": "Solar panels and",
+    "h1_accent": "battery storage.",
+    "lead": "Incorporated in 2013, Tethys Energy has been providing solar PV and battery storage solutions to home owners and businesses around Berkshire and the local area for a decade.",
+    "image": "https://images.unsplash.com/photo-1655300283247-6b1924b1d152?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Solar panels on a house roof"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "NAPIT, RECC & MCS",
+    "Tesla Powerwall 3 installers",
+    "Since 2013"
+  ],
+  "marquee": [
+    "Solar panels",
+    "Solar batteries",
+    "Tesla Powerwall 3",
+    "EV charge points",
+    "Flat roof solar",
+    "Ground mount solar",
+    "Hot water storage",
+    "Solar maintenance",
+    "Solar panel cleaning",
+    "Solar PV repair"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Bespoke solar",
+      "for your home."
+    ],
+    "intro": "We offer a highly personalised service to make sure the solar system we install is the right one for your needs and your property.",
+    "items": [
+      {
+        "title": "Solar panels",
+        "text": "Complete solar panel and energy installation service, including flat roof and ground mount panels.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Battery storage",
+        "text": "Solar batteries, and certified Tesla Powerwall 3 installers for your home.",
+        "icon": "bolt"
+      },
+      {
+        "title": "EV charge points",
+        "text": "Electric vehicle charge points to go with your solar system.",
+        "icon": "car",
+        "image": "https://images.unsplash.com/photo-1775259928422-779c18e32007?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Electric car charging at a home with solar panels"
+      },
+      {
+        "title": "Hot water storage",
+        "text": "Hot water storage and solar water heating.",
+        "icon": "drop"
+      },
+      {
+        "title": "Maintenance & repair",
+        "text": "Solar maintenance, solar PV repair and solar panel cleaning.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Homes & businesses",
+        "text": "Solar PV and battery storage solutions for home owners and businesses.",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1600490819528-42405785433a?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Electric car charging beside a brick wall"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Fitted battery and Solar Panels on Garage. The work was to an excellent standard and fitted very efficiently. I would recommend them.",
+        "who": "Customer in Hampshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Jason and his team did an excellent job installing our Solar and Sigenergy battery system. They delivered exactly what we wanted, were on time and kept us well informed at all stages. They were also flexible when we had specific requirements that were important to us to enable flexibility in the future with possible expansion. The work was delivered on budget.",
+        "who": "Customer in Hampshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "We were very impressed with the Tethys team: -clear explanation of the way in which the battery would work, its fit with our existing solar panels, and the option of installing extra panels. -straightforward quotes. -well-planned task, undertaken on time -good explanation of how the system works -very reasonably priced -excellent handover pack",
+        "who": "Customer in Berkshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Solar panels",
+        "sparkle"
+      ],
+      [
+        "Battery",
+        "bolt"
+      ],
+      [
+        "EV charger",
+        "car"
+      ],
+      [
+        "Maintenance or repair",
+        "wrench"
+      ],
+      [
+        "Hot water",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Tethys Energy is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "How long have you been installing solar?",
+      "a": "Tethys Energy was incorporated in 2013 and has been providing solar PV and battery storage solutions around Berkshire for a decade."
+    },
+    {
+      "q": "Do you install Tesla Powerwall?",
+      "a": "Yes. We are certified Tesla Powerwall 3 installers."
+    },
+    {
+      "q": "Can you add a battery to my existing panels?",
+      "a": "Yes. We install solar batteries, including alongside existing solar panels."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 0118 334 1374. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Thinking about solar or a battery?"
+  },
+  "areas": [
+    "Reading",
+    "Caversham",
+    "Berkshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@wattalot?utm_source=simonrobert_web_design&utm_medium=referral\">Watt A Lot</a>, <a href=\"https://unsplash.com/@achrislive?utm_source=simonrobert_web_design&utm_medium=referral\">Christian Rebero Twahirwa</a> and <a href=\"https://unsplash.com/@evnex?utm_source=simonrobert_web_design&utm_medium=referral\">Evnex Ltd</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

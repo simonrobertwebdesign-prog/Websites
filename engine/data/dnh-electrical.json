@@ -1,0 +1,189 @@
+{
+  "slug": "dnh-electrical",
+  "mode": "preview",
+  "accent": "#B5482A",
+  "business": {
+    "name": "DNH Electrical Contractors",
+    "short": "DNH",
+    "sub": "Electrical Contractors",
+    "logo_icon": "bolt",
+    "trade": "Electricians",
+    "town": "Radstock",
+    "county": "Somerset",
+    "phone": "07393 998783",
+    "phone_tel": "07393998783",
+    "email": "info@dnhelectrical.co.uk",
+    "hours": "",
+    "company_line": "DNH Electrical Contractors Ltd · Company no. 13328701"
+  },
+  "seo": {
+    "title": "DNH Electrical Contractors – Electricians in Chilcompton, Radstock & Somerset",
+    "description": "A family firm with nearly 70 years of experience in electrical installation. NICEIC registered, fully insured and DBS checked. Rewiring, fuse boards, testing and repairs."
+  },
+  "hero": {
+    "eyebrow": "Chilcompton · Radstock · Somerset",
+    "h1": "A family firm of",
+    "h1_accent": "electricians.",
+    "lead": "We are a family firm with nearly 70 years of experience in the electrical installation business. We are NICEIC registered contractors and fully insured.",
+    "image": "https://images.unsplash.com/photo-1660330589693-99889d60181e?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Electrician using a screwdriver on an electrical panel"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "NICEIC registered",
+    "Fully insured",
+    "DBS checked"
+  ],
+  "marquee": [
+    "Rewiring",
+    "Older properties",
+    "Fuse boards",
+    "Electrical installations",
+    "Electrical repairs",
+    "Electrical testing",
+    "Landlord safety certificates",
+    "Electric showers",
+    "Outdoor wiring"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Every kind of electrical",
+      "installation."
+    ],
+    "intro": "We cover all aspects of electrical installation with the exception of solar and renewables.",
+    "items": [
+      {
+        "title": "Rewiring older properties",
+        "text": "We excel in rewiring and refurbishing of older properties.",
+        "icon": "house"
+      },
+      {
+        "title": "Smaller jobs too",
+        "text": "We can easily carry out much smaller installations with our team of four.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Fuse boards",
+        "text": "New fuse boards and consumer units.",
+        "icon": "bolt",
+        "image": "https://images.unsplash.com/photo-1635335874521-7987db781153?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Wired fuse box"
+      },
+      {
+        "title": "Testing & certificates",
+        "text": "Electrical testing and landlord safety certificates.",
+        "icon": "check"
+      },
+      {
+        "title": "Showers & outdoor wiring",
+        "text": "Electric showers and outdoor electrical wiring, including garden sockets.",
+        "icon": "drop"
+      },
+      {
+        "title": "Repairs & fault finding",
+        "text": "Electrical repairs and tracking down faults.",
+        "icon": "search",
+        "image": "https://images.unsplash.com/photo-1601760561441-16420502c7e0?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Kitchen with pendant lights"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "From my very first contact with Neil at DNH Electrical, the experience was nothing short of excellent. Neil was efficient, friendly, and quick to respond, which gave me immediate confidence in the company. They installed a new additional fuse box in the garage and added several electric sockets around the garden—all done to a superb standard. … I wouldn’t hesitate to recommend DNH Electrical to anyone.",
+        "who": "Customer in Bath and North East Somerset",
+        "label": "Which? review"
+      },
+      {
+        "text": "Neil was friendly and professional. He turned up as arranged and systematically checked all the light fittings, RCDs and switches to locate the root cause of our intermittent light circuit problem. I would recommend DNH based on my recent experience.",
+        "who": "Customer in Bath and North East Somerset",
+        "label": "Which? review"
+      },
+      {
+        "text": "Neil from DNH answered my query for work very promptly and attended the following week to fix the wiring on my newly purchased hob. Neil was very pleasant, thorough and professional completing the work swiftly and also told me that the job was not as big as I had described. I was appreciative of the honesty and will definitely be using DNH again. Highly Recommended!",
+        "who": "Customer in Somerset",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Rewire",
+        "house"
+      ],
+      [
+        "Fuse board",
+        "bolt"
+      ],
+      [
+        "Electrical testing",
+        "check"
+      ],
+      [
+        "Fault or repair",
+        "wrench"
+      ],
+      [
+        "Outdoor sockets",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. DNH Electrical Contractors is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you registered and insured?",
+      "a": "Yes. We are NICEIC registered contractors and fully insured. We all are DBS checked to the highest level."
+    },
+    {
+      "q": "Do you install solar panels?",
+      "a": "Not at the moment. We cover all aspects of electrical installation with the exception of solar and renewables."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07393 998783 for a no-obligation quote or an informal discussion about your project, big or small."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician?"
+  },
+  "areas": [
+    "Chilcompton",
+    "Radstock",
+    "Somerset"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@razesolar?utm_source=simonrobert_web_design&utm_medium=referral\">Raze Solar</a>, <a href=\"https://unsplash.com/@mostafa_mahmoudi24?utm_source=simonrobert_web_design&utm_medium=referral\">mostafa mahmoudi</a> and <a href=\"https://unsplash.com/@ibidsy?utm_source=simonrobert_web_design&utm_medium=referral\">Clay Elliot</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

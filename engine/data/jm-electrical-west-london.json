@@ -1,0 +1,191 @@
+{
+  "slug": "jm-electrical-west-london",
+  "mode": "preview",
+  "accent": "#5B3FA0",
+  "business": {
+    "name": "J&M Electrical",
+    "short": "J&M",
+    "sub": "Electrical West London",
+    "logo_icon": "bolt",
+    "trade": "Electricians",
+    "town": "West Drayton",
+    "county": "West London",
+    "phone": "01895 420987",
+    "phone_tel": "01895420987",
+    "email": "info@jandmelectrical.org.uk",
+    "hours": "Mon–Fri 7am–7pm",
+    "company_line": "J & M Electrical West London Ltd · Company no. 08646108"
+  },
+  "seo": {
+    "title": "J&M Electrical – NICEIC Approved Electricians in West Drayton, West London",
+    "description": "Commercial & domestic electrical work in West London & beyond. NICEIC approved contractor, Dimplex Approved Partner and OLEV approved installer, with over 40 years’ experience."
+  },
+  "hero": {
+    "eyebrow": "West Drayton · West London",
+    "h1": "Commercial & domestic",
+    "h1_accent": "electrical work.",
+    "lead": "Commercial & domestic electrical work carried out in West London & beyond. As an NICEIC approved contractor, including Dimplex & OLEV approved installers, you can have complete peace of mind.",
+    "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Electrician in a hard hat on a building site"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "NICEIC approved contractor",
+    "Over 40 years’ experience",
+    "Free quotes"
+  ],
+  "marquee": [
+    "Rewires",
+    "Fuse boards",
+    "EV charging points",
+    "Storage heating",
+    "Dimplex Quantum",
+    "Emergency lighting",
+    "LED lighting",
+    "Outdoor lighting",
+    "Electrical testing",
+    "Landlord certificates",
+    "3 phase distribution"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Homes and businesses,",
+      "on time and on budget."
+    ],
+    "intro": "Whatever the electrical service required, we can help with competitive free quotes and advice.",
+    "items": [
+      {
+        "title": "Domestic",
+        "text": "Complete rewires, fuse boards, lighting and repairs, qualified to the IET BS7671 2018.",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1576446470246-499c738d1c8e?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Row of white circuit breakers"
+      },
+      {
+        "title": "Commercial",
+        "text": "Industrial and commercial installations, from 3 phase distribution and LV networks to emergency lighting maintenance.",
+        "icon": "board"
+      },
+      {
+        "title": "EV charging points",
+        "text": "We are an approved OLEV installer.",
+        "icon": "car",
+        "image": "https://images.unsplash.com/photo-1600490819528-42405785433a?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Electric car charging beside a brick wall"
+      },
+      {
+        "title": "Electric & storage heating",
+        "text": "We are a Dimplex Approved Partner for electric heating such as Quantum.",
+        "icon": "flame"
+      },
+      {
+        "title": "Emergency lighting",
+        "text": "Emergency lighting installation and annual testing.",
+        "icon": "bulb"
+      },
+      {
+        "title": "Testing & certificates",
+        "text": "Electrical testing and landlord safety certificates.",
+        "icon": "check"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Work carried out quickly and efficiently. Any mess cleaned up before completion. would recommend this company to everyone. First class friendly service.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      },
+      {
+        "text": "Second time I have used J&M Electrical because their work is superb, and I can’t recommend them highly enough! Mark & Ben replaced my very old storage heaters with new Dimplex Quantum, fitted an immersion timer and also went above & beyond. … Installation is never straightforward, because I live in an old converted warehouse. Super helpful and kind. Thanks again chaps",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      },
+      {
+        "text": "I'd highly recommend J&M Electrical. Mark & Ben installed Dimplex Quantum storage heaters and a Q-Rad for me today. They've been very helpful in email correspondence beforehand, and were efficient, friendly and helpful today. They went above and beyond and helped me with a couple of other bits and bobs too.",
+        "who": "Customer in Surrey",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Rewire or fuse board",
+        "bolt"
+      ],
+      [
+        "EV charger",
+        "car"
+      ],
+      [
+        "Storage heaters",
+        "flame"
+      ],
+      [
+        "Lighting",
+        "bulb"
+      ],
+      [
+        "Commercial work",
+        "board"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. J&M Electrical is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you NICEIC approved?",
+      "a": "Yes. We are a part P NICEIC Approved registered contractor, qualified to the IET BS7671 2018."
+    },
+    {
+      "q": "Do you install storage heaters?",
+      "a": "Yes. We are a Dimplex Approved Partner for electric heating such as Quantum."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01895 420987 for a free quote."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician?"
+  },
+  "areas": [
+    "West Drayton",
+    "West London"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@emmages?utm_source=simonrobert_web_design&utm_medium=referral\">Emmanuel Ikwuegbu</a>, <a href=\"https://unsplash.com/@bulava92?utm_source=simonrobert_web_design&utm_medium=referral\">Mark Kats</a> and <a href=\"https://unsplash.com/@evnex?utm_source=simonrobert_web_design&utm_medium=referral\">Evnex Ltd</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

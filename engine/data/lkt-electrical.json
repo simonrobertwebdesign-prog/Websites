@@ -1,0 +1,201 @@
+{
+  "slug": "lkt-electrical",
+  "mode": "preview",
+  "accent": "#0B6FB8",
+  "business": {
+    "name": "LKT Electrical Services",
+    "short": "LKT",
+    "sub": "Electrical Services",
+    "logo_icon": "bolt",
+    "trade": "Electricians",
+    "town": "Bicester",
+    "county": "Oxfordshire",
+    "phone": "0800 772 3124",
+    "phone_tel": "08007723124",
+    "email": "info@lktelectricalservices.co.uk",
+    "hours": "24 hour emergency call outs",
+    "company_line": "LKT Electrical Services Limited · Company no. 06224476"
+  },
+  "seo": {
+    "title": "LKT Electrical Services – Electricians & EV Charge Points in Bicester, Oxfordshire",
+    "description": "Family-run electricians in Bicester, set up in 2007. NICEIC-approved and Part-P registered. Domestic, commercial and industrial electrics, EICRs and EV charge points, with 24 hour emergency call outs."
+  },
+  "hero": {
+    "eyebrow": "Bicester · Oxfordshire",
+    "h1": "Electrical services",
+    "h1_accent": "& EV charging.",
+    "lead": "First-class, reliable services for all your electrical needs, placing an emphasis on high quality and exceptional customer care. Fast friendly service, fully qualified & fully insured.",
+    "image": "https://images.unsplash.com/photo-1660330589693-99889d60181e?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Electrician using a screwdriver on an electrical panel"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "NICEIC-approved",
+    "Family-run since 2007",
+    "24 hour call outs"
+  ],
+  "marquee": [
+    "Domestic wiring",
+    "Commercial works",
+    "Industrial works",
+    "EICRs",
+    "EV chargers",
+    "Fuseboard replacements",
+    "Fire alarms",
+    "Intruder alarms",
+    "Landscape lighting",
+    "LED lighting",
+    "Heating installations",
+    "Kitchens & bathrooms"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Homes, businesses",
+      "and EV chargers."
+    ],
+    "intro": "Six qualified electricians and two electrical apprentices, working for homeowners, builders, estate agents, developers, local government and small businesses.",
+    "items": [
+      {
+        "title": "Domestic wiring",
+        "text": "Rewires, fuseboard replacements, sockets, lighting and repairs.",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1682888813913-e13f18692019?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Kitchen with lighting over an island"
+      },
+      {
+        "title": "EV charge points",
+        "text": "Electric vehicle charge point installations at home and at work.",
+        "icon": "car",
+        "image": "https://images.unsplash.com/photo-1766507680004-1c71007aefe5?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Electric car charger on a wooden wall"
+      },
+      {
+        "title": "Commercial & industrial",
+        "text": "Commercial and industrial electrical works.",
+        "icon": "board"
+      },
+      {
+        "title": "Testing & EICRs",
+        "text": "Testing and inspections, including EICRs.",
+        "icon": "check"
+      },
+      {
+        "title": "Fire & intruder alarms",
+        "text": "Fire alarm and intruder alarm installation.",
+        "icon": "shield"
+      },
+      {
+        "title": "Lighting",
+        "text": "LED lighting, landscape lighting and energy saving bulbs.",
+        "icon": "bulb"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Alex installed our EV charger. He was very friendly and helpful. His work was completed to a great standard and he was very informative about how to use the charger. I was very happy with the whole install and process.",
+        "who": "Customer in West Northamptonshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "I had my home charger fitted today which required an internal routing and then into the garden. The work was completed really well with regular check-ins to ensure I was happy with progress. Very tidy work and done with a smile despite some unexpected challenges. Would definitely recommend them again.",
+        "who": "Customer in Warwickshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Liam arrived promptly and was courteous. He did a great job. Was clean and tidy and even waited when I had to go out and he finished.",
+        "who": "Customer in Gloucestershire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "EV charger",
+        "car"
+      ],
+      [
+        "Rewire or fuseboard",
+        "bolt"
+      ],
+      [
+        "EICR or testing",
+        "check"
+      ],
+      [
+        "Lighting",
+        "bulb"
+      ],
+      [
+        "Alarms",
+        "shield"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. LKT Electrical Services is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Who are LKT?",
+      "a": "LKT Electrical Services was set up by Lee Thomas in 2007, and is now a well-established family-run operation with 6 qualified electricians and 2 electrical apprentices."
+    },
+    {
+      "q": "Are you registered?",
+      "a": "Yes. We are NICEIC-approved installers and Part-P registered, and all our work is fully insured."
+    },
+    {
+      "q": "Do you offer emergency call outs?",
+      "a": "Yes. We offer 24 hour emergency call outs on 0800 772 3124 or 07436 932200."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We're located in Bicester and operate throughout Oxfordshire, Berkshire, Buckinghamshire, Hertfordshire, Gloucestershire, Northamptonshire & Warwickshire."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician or an EV charger?"
+  },
+  "areas": [
+    "Bicester",
+    "Oxfordshire",
+    "Berkshire",
+    "Buckinghamshire",
+    "Hertfordshire",
+    "Gloucestershire",
+    "Northamptonshire",
+    "Warwickshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@razesolar?utm_source=simonrobert_web_design&utm_medium=referral\">Raze Solar</a>, <a href=\"https://unsplash.com/@zacgudakov?utm_source=simonrobert_web_design&utm_medium=referral\">Zac Gudakov</a> and <a href=\"https://unsplash.com/@privategrid?utm_source=simonrobert_web_design&utm_medium=referral\">dcbel</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

@@ -1,0 +1,199 @@
+{
+  "slug": "mm-gas-services",
+  "mode": "preview",
+  "accent": "#D0452B",
+  "business": {
+    "name": "M&M Gas Services",
+    "short": "M&M Gas",
+    "sub": "Plumbing & Heating",
+    "logo_icon": "flame",
+    "trade": "Plumbing & heating engineers",
+    "town": "St Albans",
+    "county": "Hertfordshire",
+    "phone": "01727 826813",
+    "phone_tel": "01727826813",
+    "email": "m_m_gas@yahoo.co.uk",
+    "hours": "Mon–Fri 8am–5pm, Sat 8am–12pm",
+    "company_line": "M & M Gas Services Limited · Company no. 06622813"
+  },
+  "seo": {
+    "title": "M&M Gas Services – Plumbers & Heating Engineers in St Albans, Hertfordshire",
+    "description": "Family-run, Gas Safe registered plumbers and heating engineers in St Albans. Boilers, central heating, underfloor heating, air source heat pumps, bathrooms and plumbing."
+  },
+  "hero": {
+    "eyebrow": "St Albans · London Colney · Hertfordshire",
+    "h1": "Family-run plumbing",
+    "h1_accent": "and heating.",
+    "lead": "We are certified Gas Safe plumbers and heating engineers covering St Albans, London Colney, Hemel Hempstead, Bricket Wood and Hatfield. We cover anything from a dripping tap, to full plumbing and heating systems.",
+    "image": "https://images.unsplash.com/photo-1700124113583-81aa99ea2aa2?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Air source heat pump outside a house"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe registered",
+    "Family-run",
+    "Air source heat pumps"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler servicing",
+    "Boiler repair",
+    "Central heating",
+    "Radiators",
+    "Power flushing",
+    "Underfloor heating",
+    "Air source heat pumps",
+    "Bathrooms",
+    "Wet rooms",
+    "Unvented cylinders",
+    "Gas safety testing",
+    "Emergency plumbing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "From a dripping tap",
+      "to a heat pump."
+    ],
+    "intro": "Gas, plumbing and heating services for homes across St Albans and Hertfordshire.",
+    "items": [
+      {
+        "title": "Boilers",
+        "text": "Boiler installation, servicing and repair.",
+        "icon": "flame"
+      },
+      {
+        "title": "Air source heat pumps",
+        "text": "Air source heat pump systems, including hot water cylinders.",
+        "icon": "leaf",
+        "image": "https://images.unsplash.com/photo-1776860150250-757406c52438?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Heat pumps on the wall of a house"
+      },
+      {
+        "title": "Central & underfloor heating",
+        "text": "Radiators and central heating, underfloor heating and power flushing.",
+        "icon": "house"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Bathroom design, installation and refurbishment, wet rooms, tiling and accessible bathrooms and showers.",
+        "icon": "drop",
+        "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Modern bathroom with a shower"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Emergency plumbing, unvented cylinders, immersion heaters and water softeners.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Gas safety",
+        "text": "Gas safety testing and inspection, gas cookers, and gas fire repair and servicing.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Shaun and his team did a truly excellent job installing a new hot water system and boiler in our Victorian property. They were joys to have around the house for a few days. Thank you so much indeed.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      },
+      {
+        "text": "Heat pump failed to deliver hot water to underfloor heating system during a very cold week. Contacted M&M and spoke with Shaun who more or less diagnosed problem over the phone. He arrived the next morning and within fifteen minutes had confirmed the diagnosis and rectified the problem. Excellent, friendly and efficient service thoroughly recommend this company.",
+        "who": "Customer in Central Bedfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "We were having a heat pump system put in to replace our old storage heaters. Shaun talked us threw the whole system in easy to understand language. … The job was finished in a week and we were left with just a small amount of decorating where two old heaters were. … Totally professional and felt comfortable with the team in our house. Highly recommend them and will definitely use them for our servicing.",
+        "who": "Customer in Central Bedfordshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Heat pump",
+        "leaf"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Bathroom",
+        "drop"
+      ],
+      [
+        "Plumbing",
+        "wrench"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. M&M Gas Services is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you Gas Safe registered?",
+      "a": "Yes. We are certified Gas Safe plumbers and heating engineers."
+    },
+    {
+      "q": "Do you install heat pumps?",
+      "a": "Yes. We install air source heat pumps as well as boilers, central heating and underfloor heating."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We're based in St Albans and cover St Albans, London Colney, Hemel Hempstead, Bricket Wood and Hatfield."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01727 826813. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a plumber or heating engineer?"
+  },
+  "areas": [
+    "St Albans",
+    "London Colney",
+    "Hemel Hempstead",
+    "Bricket Wood",
+    "Hatfield"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@alpha_innotec?utm_source=simonrobert_web_design&utm_medium=referral\">alpha innotec</a> and <a href=\"https://unsplash.com/@lotusdnp?utm_source=simonrobert_web_design&utm_medium=referral\">Lotus Design N Print</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

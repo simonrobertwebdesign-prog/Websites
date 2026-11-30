@@ -1,0 +1,185 @@
+{
+  "slug": "archway-builders",
+  "mode": "preview",
+  "accent": "#8A5A3B",
+  "business": {
+    "name": "Archway Builders",
+    "short": "Archway",
+    "sub": "Builders",
+    "logo_icon": "hammer",
+    "trade": "Builders",
+    "town": "Gloucester",
+    "county": "Gloucestershire",
+    "phone": "07804 025499",
+    "phone_tel": "07804025499",
+    "email": "andy@archwaybuildersltd.co.uk",
+    "hours": "Mon–Sat 8am–5pm",
+    "company_line": "Archway Builders Ltd · Company no. 11270985"
+  },
+  "seo": {
+    "title": "Archway Builders – Family Run Builders in Gloucester",
+    "description": "A family run building business in Gloucester. Extensions, garage and loft conversions, conservatories, brickwork, groundwork and underpinning, patios and driveways."
+  },
+  "hero": {
+    "eyebrow": "Gloucester · Gloucestershire",
+    "h1": "Building work with",
+    "h1_accent": "attention to detail.",
+    "lead": "We are a family run business that provides a high attention to detail service on all our work.",
+    "image": "https://images.unsplash.com/photo-1593786267440-550458cc882a?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Brick house extension being built"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family run",
+    "Extensions & conversions",
+    "Patios & driveways"
+  ],
+  "marquee": [
+    "Extensions",
+    "Garage conversions",
+    "Loft conversions",
+    "Conservatories",
+    "Brickwork",
+    "Foundations",
+    "Underpinning",
+    "Patios",
+    "Driveways",
+    "Natural stone",
+    "Fencing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "From foundations",
+      "to finishing."
+    ],
+    "intro": "As a small business we take care over every job, from extensions and conversions to patios and garden walls.",
+    "items": [
+      {
+        "title": "Extensions",
+        "text": "House extensions and general building services.",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1593012671976-1422185230fb?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Inside a house extension during building work"
+      },
+      {
+        "title": "Conversions",
+        "text": "Garage conversions and loft conversions.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Brickwork",
+        "text": "Bricklaying and brick walls.",
+        "icon": "board",
+        "image": "https://images.unsplash.com/photo-1585750629386-33bdc1431574?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Close-up of a brick wall"
+      },
+      {
+        "title": "Groundwork",
+        "text": "Foundations and underpinning.",
+        "icon": "shield"
+      },
+      {
+        "title": "Patios & driveways",
+        "text": "Patio and driveway installation, including natural stone.",
+        "icon": "check"
+      },
+      {
+        "title": "Conservatories & fencing",
+        "text": "Conservatories and fencing.",
+        "icon": "leaf"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We had a conservatory that was suffering subsidence and movement. Underpinning and rebuilding of the the base walls on one side whilst retaining the UPVC glazing above and inner walls was required. Andy attended onsite and took a look and was on the same page immediately. He and his team performed the work within the promised time frame, to a good standard and were punctual and tidied up afterwards. … We now feel we finally after a lot of searching have a builder we can trust to call upon for any future works we may have.",
+        "who": "Customer in Gloucestershire",
+        "label": "Which? review"
+      },
+      {
+        "text": "We called Andy to carry out remedial work on our garden which was severely damaged following extensive groundwork on site. This included renewing concrete paths, building a step, decorative wall and patio, laying a new lawn and gravelling where necessary. … The end result was a well-thought-out and well-executed garden renovation along with a perfect lawn, all of which surpassed our expectations. … Andy is extremely friendly, accommodating, punctual and trustworthy, qualities greatly appreciated when someone is doing major or any work, on your property.",
+        "who": "Customer in Gloucestershire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Extension",
+        "house"
+      ],
+      [
+        "Conversion",
+        "hammer"
+      ],
+      [
+        "Brickwork",
+        "board"
+      ],
+      [
+        "Underpinning",
+        "shield"
+      ],
+      [
+        "Patio or driveway",
+        "check"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Archway Builders is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "What kind of work do you do?",
+      "a": "Extensions, garage and loft conversions, conservatories, brickwork, foundations and underpinning, patios, driveways and fencing."
+    },
+    {
+      "q": "Can you do the garden as well as the building work?",
+      "a": "Yes. Alongside building work we lay patios and driveways, including natural stone, and put up fencing."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07804 025499. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Planning some building work?"
+  },
+  "areas": [
+    "Gloucester",
+    "Gloucestershire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@brett_jordan?utm_source=simonrobert_web_design&utm_medium=referral\">Brett Jordan</a> and <a href=\"https://unsplash.com/@gareth_david?utm_source=simonrobert_web_design&utm_medium=referral\">Gareth David</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}
