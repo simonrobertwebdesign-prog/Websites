@@ -1,0 +1,196 @@
+{
+  "slug": "paul-williams-plumbing",
+  "mode": "preview",
+  "accent": "#A0522D",
+  "business": {
+    "name": "Paul Williams Plumbing & Heating",
+    "short": "Paul Williams",
+    "sub": "Plumbing & Heating",
+    "logo_icon": "flame",
+    "trade": "Plumbing & heating engineers",
+    "town": "Cinderford",
+    "county": "Gloucestershire",
+    "phone": "01594 829138",
+    "phone_tel": "01594829138",
+    "email": "info@paulwilliamsplumbing.co.uk",
+    "hours": "",
+    "company_line": "Paul Williams Plumbing & Heating Limited · Company no. 08237971"
+  },
+  "seo": {
+    "title": "Paul Williams Plumbing & Heating – Gas, Oil & LPG Heating in the Forest of Dean",
+    "description": "Worcester Bosch accredited partners with over 20 years' experience. Boiler upgrades, servicing and repairs for gas, LPG and oil, central heating and plumbing across the Forest of Dean."
+  },
+  "hero": {
+    "eyebrow": "Cinderford · Forest of Dean · Gloucestershire",
+    "h1": "Boiler upgrades are",
+    "h1_accent": "what we specialise in.",
+    "lead": "Cost effective, reliable heating and plumbing engineers for domestic and business customers: central heating systems, gas, LPG & oil services and plumbing.",
+    "image": "https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Heating engineer working on a hot water cylinder"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Worcester Bosch accredited partners",
+    "Over 20 years’ experience",
+    "Gas, LPG & oil"
+  ],
+  "marquee": [
+    "Boiler installations",
+    "Boiler servicing",
+    "Boiler repairs",
+    "Gas",
+    "LPG",
+    "Oil",
+    "Central heating",
+    "Radiators",
+    "Power flushing",
+    "Unvented cylinders",
+    "Landlord safety certificates",
+    "Emergency plumbing",
+    "Gas cookers"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Gas, LPG and oil",
+      "heating and plumbing."
+    ],
+    "intro": "With over 20 years' experience, we have the knowledge and expertise to look after your heating and plumbing.",
+    "items": [
+      {
+        "title": "Boiler upgrades",
+        "text": "Boiler upgrades is what we specialise in, as Worcester Bosch accredited partners.",
+        "icon": "flame"
+      },
+      {
+        "title": "Servicing & repairs",
+        "text": "Gas, LPG & oil boiler servicing and repairs.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Central heating",
+        "text": "Radiators and central heating, power flushing and under floor heating.",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1669725341213-7379ff6c90d5?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "White radiator under a window"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Emergency plumbing, burst pipes, leaks and unvented cylinders.",
+        "icon": "drop"
+      },
+      {
+        "title": "Gas appliances",
+        "text": "Gas cooker installation, hob & gas oven fitting and gas water heaters.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Landlords",
+        "text": "Landlord safety certificates and gas & oil safety inspections.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We desperately needed a replacement Worcester Bosch boiler for our oil fueled system. Paul provided us with a detailed estimate and a date for completion. On the day of the fitting he arrived before 8am and worked solidly and efficiently to get the job completed in good time. … Highly recommended.",
+        "who": "Customer in Gloucestershire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Excellent service from initial contact via Bosch. New boiler and controls fitted and fully explained to me. Paul arrived at 8 45am, work completed and up and running by 12.30pm. No mess to clean up afterwards. Would thoroughly recommend him.",
+        "who": "Customer in Herefordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "I've used Paul's plumbing and heating services for years. Whether repairing and servicing my boiler or responding to an emergency plumbing problem, he is always prompt, reliable, trustworthy, knowledgeable, efficient and safe. … He's an unsung gem who'll happily go the extra mile to make sure you're never without heat or water.",
+        "who": "Customer in Gloucestershire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "New boiler",
+        "flame"
+      ],
+      [
+        "Service or repair",
+        "wrench"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Plumbing",
+        "drop"
+      ],
+      [
+        "Landlord certificate",
+        "shield"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Paul Williams Plumbing & Heating is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you work on oil and LPG as well as gas?",
+      "a": "Yes. We cater to central heating systems, gas, LPG & oil services and plumbing requirements."
+    },
+    {
+      "q": "Are you Worcester Bosch accredited?",
+      "a": "Yes. We are Worcester Bosch accredited partners."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We provide gas & central heating services to homes and businesses across the Forest of Dean and the surrounding areas."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01594 829138 for a free estimate or quotation."
+    }
+  ],
+  "cta": {
+    "heading": "Need a heating engineer?"
+  },
+  "areas": [
+    "Cinderford",
+    "Forest of Dean",
+    "Gloucestershire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@shaker_jpg?utm_source=simonrobert_web_design&utm_medium=referral\">Timur Shakerzianov</a> and <a href=\"https://unsplash.com/@e_heizung_24?utm_source=simonrobert_web_design&utm_medium=referral\">e24</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

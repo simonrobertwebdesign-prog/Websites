@@ -1,0 +1,189 @@
+{
+  "slug": "rj-mitchell-and-son",
+  "mode": "preview",
+  "accent": "#8B2E3C",
+  "business": {
+    "name": "R.J. Mitchell & Son",
+    "short": "RJ Mitchell",
+    "sub": "& Son",
+    "logo_icon": "flame",
+    "trade": "Heating engineers",
+    "town": "Bath",
+    "county": "Somerset",
+    "phone": "01225 424089",
+    "phone_tel": "01225424089",
+    "email": "info@plumbersofbath.co.uk",
+    "hours": "",
+    "company_line": "R.J. Mitchell And Son Limited · Company no. 04685599"
+  },
+  "seo": {
+    "title": "R.J. Mitchell & Son – Heating Engineers & Plumbers in Bath",
+    "description": "Family-run heating engineers in Bath for over 40 years. Worcester Accredited Installers for boiler installation, servicing and repairs, plus central heating, air conditioning and plumbing."
+  },
+  "hero": {
+    "eyebrow": "Bath · Somerset",
+    "h1": "Over 40 years of",
+    "h1_accent": "keeping Bath warm.",
+    "lead": "As a family-run business, we believe in doing things properly, with honesty, reliability, and the highest standards of workmanship. That’s the Mitchell way.",
+    "image": "https://images.unsplash.com/photo-1618840626133-54463084a141?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Close-up of metal heating pipework"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family-run",
+    "Over 40 years",
+    "Worcester Accredited Installers"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler servicing",
+    "Boiler repairs",
+    "Central heating",
+    "Radiators",
+    "Underfloor heating",
+    "Power flushing",
+    "Immersion heaters",
+    "Unvented cylinders",
+    "Water softeners",
+    "Air conditioning"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Heating, air conditioning",
+      "and plumbing."
+    ],
+    "intro": "Expert heating and plumbing services to homes across Bath and the surrounding areas.",
+    "items": [
+      {
+        "title": "Boiler installation",
+        "text": "Efficient, high-performance boilers to keep your home warm and your energy bills low, fitted by Worcester Accredited Installers.",
+        "icon": "flame"
+      },
+      {
+        "title": "Servicing & repairs",
+        "text": "Expert servicing and responsive repairs to keep your system running safely and efficiently.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Air conditioning",
+        "text": "Worcester Bosch air conditioning systems that cool your home in summer and provide energy-efficient heating in colder months.",
+        "icon": "sparkle",
+        "image": "https://images.unsplash.com/photo-1762341123870-d706f257a12e?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Air conditioning unit on a wall"
+      },
+      {
+        "title": "Central heating",
+        "text": "New installations and upgrades, troubleshooting and balancing.",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1669725341213-7379ff6c90d5?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "White radiator under a window"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Unvented cylinders, immersion heaters and water softeners.",
+        "icon": "drop"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "John arrived at the exact time he had told me he would arrive, and proceeded in a quietly efficient manner to install a new boiler in place of the old one. I would recommend him to anyone because he did a very good job quietly, and was very tidy and considerate in his comings and goings through the house.",
+        "who": "Customer in Bath and North East Somerset",
+        "label": "Which? review"
+      },
+      {
+        "text": "Nothing but the highest praise for this company. Had John in to replace an old boiler and couldn't be happier with the experience. Arrived on time. Protected the house and kept it clean. … One of life's challenges is finding tradesmen you can trust and who are competent. R.J Mitchell are one such company.",
+        "who": "Customer in Bath and North East Somerset",
+        "label": "Which? review"
+      },
+      {
+        "text": "After 15 years my existing boiler was nearing its end. John fitted a new Combi boiler and we are delighted with every aspect of his work. … John was professional, helpful and reliable.",
+        "who": "Customer in Bath and North East Somerset",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "New boiler",
+        "flame"
+      ],
+      [
+        "Service or repair",
+        "wrench"
+      ],
+      [
+        "Air conditioning",
+        "sparkle"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Plumbing",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. R.J. Mitchell & Son is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "How long have you been going?",
+      "a": "We’ve been delivering expert heating and plumbing services to homes across Bath and the surrounding areas for over 40 years."
+    },
+    {
+      "q": "Are your engineers Gas Safe?",
+      "a": "Yes. Our engineers are Gas Safe and industry-accredited, and we are Worcester Accredited Installers."
+    },
+    {
+      "q": "Do you install air conditioning?",
+      "a": "Yes. We install Worcester Bosch air conditioning systems designed to cool your home during summer while also providing energy-efficient heating in colder months."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01225 424089. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a heating engineer?"
+  },
+  "areas": [
+    "Bath",
+    "Surrounding areas"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@tama66?utm_source=simonrobert_web_design&utm_medium=referral\">Peter Herrmann</a>, <a href=\"https://unsplash.com/@zulfugarkarimov?utm_source=simonrobert_web_design&utm_medium=referral\">Zulfugar Karimov</a> and <a href=\"https://unsplash.com/@e_heizung_24?utm_source=simonrobert_web_design&utm_medium=referral\">e24</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

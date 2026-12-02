@@ -1,0 +1,192 @@
+{
+  "slug": "carringtons-tree-surgery",
+  "mode": "preview",
+  "accent": "#3E6B2F",
+  "business": {
+    "name": "Carringtons Tree Surgery",
+    "short": "Carringtons",
+    "sub": "Tree Surgery",
+    "logo_icon": "leaf",
+    "trade": "Tree surgeons",
+    "town": "Benfleet",
+    "county": "Essex",
+    "phone": "01268 565030",
+    "phone_tel": "01268565030",
+    "email": "nigelstrees@aol.com",
+    "hours": "",
+    "company_line": "Carringtons Tree Surgery Limited · Company no. 13955157"
+  },
+  "seo": {
+    "title": "Carringtons Tree Surgery – Tree Surgeons in Benfleet, Essex",
+    "description": "Tree surgery for homeowners and commercial clients throughout Essex since 2003. Work to BS3998:2010, qualified workforce, £5m public liability. Crown reductions, pollarding, stump grinding and more."
+  },
+  "hero": {
+    "eyebrow": "Benfleet · Essex",
+    "h1": "Tree surgery in Essex",
+    "h1_accent": "since 2003.",
+    "lead": "Carrington’s Tree Surgery Ltd have successfully undertaken all aspects of tree surgery operations for both the homeowner & for commercial clients throughout Essex.",
+    "image": "https://images.unsplash.com/photo-1754322449185-31f56117ed87?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Tree surgeon cutting a branch high in a tree"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Since 2003",
+    "Work to BS3998:2010",
+    "£5m public liability"
+  ],
+  "marquee": [
+    "Crown reduction",
+    "Crown lifting",
+    "Pollarding",
+    "Stump grinding",
+    "Tree removal",
+    "Tree planting",
+    "Tree reports",
+    "Tree preservation orders",
+    "Hedge trimming",
+    "Shrub pruning",
+    "Garden clearance"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "The tree's health",
+      "comes first."
+    ],
+    "intro": "All pruning or limb removal is carried out with the well-being of the tree of paramount importance.",
+    "items": [
+      {
+        "title": "Crown reduction & lifting",
+        "text": "Reducing, lifting or reshaping the crown of a tree, always back to growing points or branch junctions.",
+        "icon": "leaf",
+        "image": "https://images.unsplash.com/photo-1657730391002-bf55ff069a80?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Tree surgeon climbing a tree with ropes"
+      },
+      {
+        "title": "Tree removal",
+        "text": "From removing a single limb to dismantling trees over greenhouses, sheds and other awkward spots.",
+        "icon": "scissors"
+      },
+      {
+        "title": "Pollarding & thinning",
+        "text": "Pollarding and tree thinning, for example when a tree has outgrown the space it was planted in.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Stump grinding",
+        "text": "Stump grinding once a tree has been taken down.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Tree reports & TPOs",
+        "text": "Tree reports, tree preservation orders, and advice on pests & diseases.",
+        "icon": "check"
+      },
+      {
+        "title": "Hedges & shrubs",
+        "text": "Hedge trimming, hedgerows, shrub pruning and garden clearance.",
+        "icon": "house"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Nigel and his team came bang on time, all polite and professional. They cut back a 25 foot overgrown tree and left it with a nice shape. … They took pride in leaving the garden looking spotless, no mess to be seen, and regularly checked with me that I was happy.",
+        "who": "Customer in Essex",
+        "label": "Which? review"
+      },
+      {
+        "text": "During the initial consultation, Nigel’s expertise and friendly approach gave us complete confidence in choosing them. On the day, the team arrived on time, carried out the work professionally, and left our garden spotless, which we greatly appreciated.",
+        "who": "Customer in Southend-on-Sea",
+        "label": "Which? review"
+      },
+      {
+        "text": "Nigel and team reduced height and tidied a range of deciduous and evergreen trees in my garden. Advice was given on what was best to do and when to undertake with weather and wildlife considerations. The work was completed to a very high standard and all areas tidied on completion.",
+        "who": "Customer in Essex",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Crown reduction",
+        "leaf"
+      ],
+      [
+        "Tree removal",
+        "scissors"
+      ],
+      [
+        "Stump grinding",
+        "wrench"
+      ],
+      [
+        "Hedges",
+        "sparkle"
+      ],
+      [
+        "Tree report",
+        "check"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Carringtons Tree Surgery is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you insured?",
+      "a": "Yes. We carry £5m Public Liability and £10m Employers Liability, and Carringtons are a registered green waste carrier."
+    },
+    {
+      "q": "What standards do you work to?",
+      "a": "Carrington's ensure working standards adhere to BS3998:2010 Recommendations for Tree Work. Risk assessments are carried out at the initial meeting & repeated on the day the work is undertaken."
+    },
+    {
+      "q": "What happens at the first visit?",
+      "a": "You can arrange a free consultation. The initial visit is followed by a written specification and costing for the work to be carried out."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01268 565030. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a tree surgeon?"
+  },
+  "areas": [
+    "Benfleet",
+    "Essex"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@masters25?utm_source=simonrobert_web_design&utm_medium=referral\">Zack Masters</a> and <a href=\"https://unsplash.com/@thomaskinto?utm_source=simonrobert_web_design&utm_medium=referral\">Thomas Kinto</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

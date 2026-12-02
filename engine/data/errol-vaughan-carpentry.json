@@ -1,0 +1,191 @@
+{
+  "slug": "errol-vaughan-carpentry",
+  "mode": "preview",
+  "accent": "#6B4F2A",
+  "business": {
+    "name": "Errol Vaughan Carpentry",
+    "short": "Errol Vaughan",
+    "sub": "Carpentry & Joinery",
+    "logo_icon": "hammer",
+    "trade": "Carpenters",
+    "town": "Pinner",
+    "county": "Middlesex",
+    "phone": "07958 482668",
+    "phone_tel": "07958482668",
+    "email": "errol@errolvaughan.co.uk",
+    "hours": "",
+    "company_line": "E Vaughan Limited · Company no. 03355865"
+  },
+  "seo": {
+    "title": "Errol Vaughan Carpentry – Carpenter & Joiner in Pinner, Middlesex",
+    "description": "Carpentry and joinery in the home and office. Bespoke kitchens and bedroom furniture designed, built and installed, plus doors, fire doors, windows and fitted storage across Greater London."
+  },
+  "hero": {
+    "eyebrow": "Pinner · Harrow · Greater London",
+    "h1": "Carpentry and joinery,",
+    "h1_accent": "made to measure.",
+    "lead": "We specialise in all aspects of carpentry and joinery in the home and office, and can design, build and install bespoke kitchens and bedroom furniture to suit your taste, style and budget.",
+    "image": "https://images.unsplash.com/photo-1683115099860-5379ac101bce?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Carpenter cutting wood with a circular saw"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Bespoke kitchens & bedrooms",
+    "Doors & fire doors",
+    "Homes & offices"
+  ],
+  "marquee": [
+    "Bespoke kitchens",
+    "Kitchen fitting",
+    "Bedroom furniture",
+    "Fitted storage",
+    "Internal doors",
+    "Fire doors",
+    "Bi-fold doors",
+    "French doors",
+    "Double glazing",
+    "Windows",
+    "Floors",
+    "Worktops"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Bespoke work,",
+      "fitted properly."
+    ],
+    "intro": "Bespoke carpentry, a new kitchen or made-to-measure furniture, designed around your style, requirements and budget.",
+    "items": [
+      {
+        "title": "Bespoke kitchens",
+        "text": "Kitchens designed, built and installed to suit your taste, style and budget, or your ready made kitchen fitted.",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1701421047804-956d0988a237?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Kitchen with white cabinets"
+      },
+      {
+        "title": "Bedroom furniture",
+        "text": "Bespoke and made-to-measure bedroom furniture, or your ready made furniture installed.",
+        "icon": "board"
+      },
+      {
+        "title": "Doors",
+        "text": "Internal, timber, fire, patio, French and bi-fold doors.",
+        "icon": "shield"
+      },
+      {
+        "title": "Windows & double glazing",
+        "text": "UPVC, aluminium and timber double-glazed windows and doors.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "General carpentry",
+        "text": "Carpentry, joinery and partitioning for homes and offices.",
+        "icon": "hammer",
+        "image": "https://images.unsplash.com/photo-1683115099191-51e617fc5ff1?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Woodworking tools hanging on a wall"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We recently hired Errol to build fitted alcove storage (cabinets with bookcase on top) on either side of our chimney breast, and we couldn’t be happier with the outcome. … The quality of his work is fantastic, and he left the area clean and tidy when he finished.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      },
+      {
+        "text": "Errol came and fitted a batch of new internal doors to our house. He did an excellent job, kept disruption to a minimum, and made sure we were happy with everything when potential issues came up. … Would highly recommend Errol based on our experience and will use him again in the future for any of our carpentry needs!",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      },
+      {
+        "text": "We had various quotes but as Errol had done some work for us previously we knew his work was of high quality. He arrived early and worked all day until the job was completed. … The wardrobes look great and he managed to get them to fit exactly in the space even though it is an old building and not completely level.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Kitchen",
+        "house"
+      ],
+      [
+        "Bedroom furniture",
+        "board"
+      ],
+      [
+        "Doors",
+        "shield"
+      ],
+      [
+        "Windows",
+        "sparkle"
+      ],
+      [
+        "Fitted storage",
+        "hammer"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Errol Vaughan Carpentry is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Can you fit a kitchen I've already bought?",
+      "a": "Yes. We can also install your ready made kitchen or bedroom furniture."
+    },
+    {
+      "q": "Do you do windows and doors?",
+      "a": "Yes. Alongside carpentry and joinery we supply and install UPVC, aluminium and timber double-glazed windows and doors."
+    },
+    {
+      "q": "Where do you work?",
+      "a": "We're based in Pinner and work for homes and offices across Greater London."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07958 482668. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Planning some carpentry work?"
+  },
+  "areas": [
+    "Pinner",
+    "Harrow",
+    "Greater London"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@ryno_marais?utm_source=simonrobert_web_design&utm_medium=referral\">Ryno Marais</a> and <a href=\"https://unsplash.com/@tilemerchant?utm_source=simonrobert_web_design&utm_medium=referral\">Tile Merchant Ireland</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

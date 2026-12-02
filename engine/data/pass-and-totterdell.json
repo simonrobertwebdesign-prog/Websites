@@ -1,0 +1,204 @@
+{
+  "slug": "pass-and-totterdell",
+  "mode": "preview",
+  "accent": "#1F5FA8",
+  "business": {
+    "name": "Pass & Totterdell",
+    "short": "Pass & Totterdell",
+    "sub": "Plumbing, Heating & Gas",
+    "logo_icon": "flame",
+    "trade": "Plumbing & heating engineers",
+    "town": "Yate",
+    "county": "South Gloucestershire",
+    "phone": "01454 800114",
+    "phone_tel": "01454800114",
+    "email": "info@patplumbing.co.uk",
+    "hours": "",
+    "company_line": "Pass And Totterdell Limited · Company no. 08434536"
+  },
+  "seo": {
+    "title": "Pass & Totterdell – Plumbing, Heating & Gas Services in Yate, Bristol",
+    "description": "Gas Safe, OFTEC and REFCOM registered plumbing, heating, gas and air conditioning engineers in Yate, working throughout Bristol, South Gloucestershire and the surrounding areas."
+  },
+  "hero": {
+    "eyebrow": "Yate · Bristol · South Gloucestershire",
+    "h1": "No job too large",
+    "h1_accent": "or too small.",
+    "lead": "We cover everything from a dripping tap to full central heating system installations, for domestic and business customers throughout Bristol, South Gloucestershire and the surrounding areas.",
+    "image": "https://images.unsplash.com/photo-1650551182991-b07558247564?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Pipes and valves on a heating system"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe registered",
+    "OFTEC registered",
+    "Free quotations"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler servicing",
+    "Boiler repair",
+    "Central heating",
+    "Power flushing",
+    "Bathrooms",
+    "Landlords gas safety",
+    "Air conditioning",
+    "Natural gas",
+    "LPG",
+    "Oil",
+    "Unvented cylinders"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Plumbing, heating, gas",
+      "and air conditioning."
+    ],
+    "intro": "Being Gas Safe and OFTEC registered, we can work on all natural gas, LPG and oil appliances.",
+    "items": [
+      {
+        "title": "Boilers",
+        "text": "Boiler installation, servicing and repair for natural gas, LPG and oil.",
+        "icon": "flame"
+      },
+      {
+        "title": "Central heating",
+        "text": "Central heating installations, radiators, power flushing and upgrades.",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1669725341213-7379ff6c90d5?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "White radiator under a window"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Bathroom installations and refurbishments.",
+        "icon": "drop"
+      },
+      {
+        "title": "Air conditioning",
+        "text": "We are REFCOM registered for air conditioning work.",
+        "icon": "sparkle",
+        "image": "https://images.unsplash.com/photo-1759772238012-9d5ad59ae637?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Air conditioning unit on a wall"
+      },
+      {
+        "title": "Landlords",
+        "text": "Landlords gas safety inspections and servicing.",
+        "icon": "shield"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Emergency plumbing, unvented cylinders and water softeners.",
+        "icon": "wrench"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We met Geoff initially, who came to give a quote; he seemed more knowledgeable than other people who quoted and highlighted things others hadn't picked up on. … we couldn't ask for a better service from Geoff & Mark and their whole team who delivered a first-class service.",
+        "who": "Customer in South Gloucestershire",
+        "label": "Which? review"
+      },
+      {
+        "text": "We received excellent service from requesting a quote for a replacement boiler in our 3-storey house, to the job being completed! … Even the brickwork to block the previous vent outlet was chosen to match almost exactly, such was the attention to detail. Based on this, I wouldn’t hesitate to recommend Pass and Totterdell.",
+        "who": "Customer in Bristol City",
+        "label": "Which? review"
+      },
+      {
+        "text": "I've been so impressed by this company. From initial viewing and quote to complete transformation of shower room everything was done efficiently and well. Nothing was too much trouble and I was always kept informed too. I am delighted with my new shower room. Thank you Pass & Totterdell.",
+        "who": "Customer in South Gloucestershire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Bathroom",
+        "drop"
+      ],
+      [
+        "Air conditioning",
+        "sparkle"
+      ],
+      [
+        "Gas safety check",
+        "shield"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Pass & Totterdell is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Which fuels do you work with?",
+      "a": "Being Gas Safe Registered and OFTEC registered we can work on all Natural Gas, LPG and Oil appliances."
+    },
+    {
+      "q": "Do you install air conditioning?",
+      "a": "Yes. We are also REFCOM registered for Air Conditioning work."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We work throughout Bristol, South Gloucestershire and the surrounding areas, covering all of GL, BS and further."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01454 800114 for a free quotation."
+    }
+  ],
+  "cta": {
+    "heading": "Need a plumber or heating engineer?"
+  },
+  "areas": [
+    "Yate",
+    "Bristol",
+    "Thornbury",
+    "Wotton Under Edge",
+    "Almondsbury",
+    "Portishead",
+    "Dursley",
+    "Clevedon",
+    "Weston Super Mare",
+    "Stroud"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@tinkerman?utm_source=simonrobert_web_design&utm_medium=referral\">Immo Wegmann</a>, <a href=\"https://unsplash.com/@e_heizung_24?utm_source=simonrobert_web_design&utm_medium=referral\">e24</a> and <a href=\"https://unsplash.com/@fili_ja?utm_source=simonrobert_web_design&utm_medium=referral\">Illia Horokhovsky</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

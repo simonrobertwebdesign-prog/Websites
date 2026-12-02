@@ -1,0 +1,192 @@
+{
+  "slug": "drh-plumbing",
+  "mode": "preview",
+  "accent": "#C2462E",
+  "business": {
+    "name": "DRH Plumbing & Heating",
+    "short": "DRH",
+    "sub": "Plumbing & Heating",
+    "logo_icon": "drop",
+    "trade": "Plumbing & heating engineers",
+    "town": "Bristol",
+    "county": "Avon",
+    "phone": "07921 858277",
+    "phone_tel": "07921858277",
+    "email": "drhplumbing@icloud.com",
+    "hours": "",
+    "company_line": "DRH Plumbing & Heating Limited · Company no. 06391340"
+  },
+  "seo": {
+    "title": "DRH Plumbing & Heating – Local Plumber & Heating Engineer in Bristol",
+    "description": "Dave and the DRH team: reliable plumbing and heating for Bristol homes. Boiler servicing, repairs and installations, landlord certificates, radiators, and bathroom and kitchen plumbing."
+  },
+  "hero": {
+    "eyebrow": "Bristol",
+    "h1": "Your trusted local",
+    "h1_accent": "plumber in Bristol.",
+    "lead": "We keep homes warm, safe, and running smoothly with reliable plumbing and heating services delivered by a friendly local expert.",
+    "image": "https://images.unsplash.com/photo-1676210134188-4c05dd172f89?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Plumber working on pipework in a wall"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Fully qualified & insured",
+    "Clear, upfront pricing",
+    "Vaillant, Worcester & Baxi"
+  ],
+  "marquee": [
+    "Boiler servicing",
+    "Boiler repairs",
+    "Boiler installations",
+    "Landlord certificates",
+    "Radiators",
+    "Smart heating",
+    "Bathroom plumbing",
+    "Kitchen plumbing",
+    "Leaks & drips",
+    "Unvented cylinders"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Plumbing and heating",
+      "you can rely on."
+    ],
+    "intro": "From small fixes to full system upgrades, we handle every job with care, clarity, and professionalism.",
+    "items": [
+      {
+        "title": "Boiler servicing",
+        "text": "Annual checks to keep your system running safely.",
+        "icon": "flame"
+      },
+      {
+        "title": "Boiler repairs & installations",
+        "text": "Quick diagnosis and reliable fixes, and energy-efficient upgrades tailored to your home.",
+        "icon": "wrench",
+        "image": "https://images.unsplash.com/photo-1650551182991-b07558247564?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Pipes and valves on a heating system"
+      },
+      {
+        "title": "Radiators & heating",
+        "text": "Bleeding, flushing, balancing, replacements and smart heating.",
+        "icon": "house"
+      },
+      {
+        "title": "Bathroom plumbing",
+        "text": "Taps, toilets, sinks, showers, baths, installations and repairs.",
+        "icon": "drop",
+        "image": "https://images.unsplash.com/photo-1639751898256-e80ef909ea8d?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Bathroom with a shower, basin and mirror"
+      },
+      {
+        "title": "Kitchen plumbing",
+        "text": "Taps, waste pipes, water pressure issues and appliance installations.",
+        "icon": "board"
+      },
+      {
+        "title": "Landlord certificates",
+        "text": "An annual check to ensure your rental property is safe for tenants.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "I emailed David at 15:29 and received his quote at 19:16. … On the day, David turned up on time (15 minutes early) and explained what he was going to do. … David was affable, competent and thorough. He did the work and tided-up afterwards. To top it off, he charged us less than his quote.",
+        "who": "Customer in Bristol City",
+        "label": "Which? review"
+      },
+      {
+        "text": "Dave and Brandon fitted my new boiler and completely serviced my heating system. They were totally reliable, worked cleanly and efficiently and explained everything they did. I would definitely recommend them.",
+        "who": "Customer in Bristol City",
+        "label": "Which? review"
+      },
+      {
+        "text": "We had an old gas back boiler in the chimney which needed replacing. David’s quote was very reasonable and we were impressed by his knowledge and attention to detail. … He minimised the disruption as much as possible and tidied everything up as he went along.",
+        "who": "Customer in Bath and North East Somerset",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler service",
+        "flame"
+      ],
+      [
+        "Boiler repair",
+        "wrench"
+      ],
+      [
+        "New boiler",
+        "sparkle"
+      ],
+      [
+        "Radiators",
+        "house"
+      ],
+      [
+        "Bathroom or kitchen",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. DRH Plumbing & Heating is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you qualified and insured?",
+      "a": "Yes. We're fully qualified & insured, with Public Liability Insurance and Employers’ Liability Insurance."
+    },
+    {
+      "q": "Which boiler brands do you work with?",
+      "a": "We work with leading brands Vaillant, Worcester, Baxi and more."
+    },
+    {
+      "q": "Do you do landlord certificates?",
+      "a": "Yes. An annual check to ensure your rental property is safe for tenants."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07921 858277. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a plumber or heating engineer?"
+  },
+  "areas": [
+    "Bristol"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@shaker_jpg?utm_source=simonrobert_web_design&utm_medium=referral\">Timur Shakerzianov</a>, <a href=\"https://unsplash.com/@tinkerman?utm_source=simonrobert_web_design&utm_medium=referral\">Immo Wegmann</a> and <a href=\"https://unsplash.com/@lotusdnp?utm_source=simonrobert_web_design&utm_medium=referral\">Lotus Design N Print</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

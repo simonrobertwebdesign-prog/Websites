@@ -1,0 +1,184 @@
+{
+  "slug": "vears-decorating",
+  "mode": "preview",
+  "accent": "#2F6B5E",
+  "business": {
+    "name": "Vears Decorating",
+    "short": "Vears",
+    "sub": "Decorating",
+    "logo_icon": "brush",
+    "trade": "Painters & decorators",
+    "town": "Bristol",
+    "county": "Avon",
+    "phone": "07770 636395",
+    "phone_tel": "07770636395",
+    "email": "decorating@vears.co.uk",
+    "hours": "",
+    "company_line": "Vears Decorating Ltd · Company no. 04946263"
+  },
+  "seo": {
+    "title": "Vears Decorating – Painters & Decorators in Bristol",
+    "description": "Established in 1993. Interior and exterior decorating of all types and styles of properties, from one room to entire properties, wallpaper hanging and commercial work."
+  },
+  "hero": {
+    "eyebrow": "Bristol · Since 1993",
+    "h1": "Decorating every type",
+    "h1_accent": "of property.",
+    "lead": "Vears Decorating Limited was established in 1993 and since then has gained extensive experience with decorating all types and styles of properties, external and internal.",
+    "image": "https://images.unsplash.com/photo-1789841417999-67a24a247c90?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Person painting a pale wall with a roller"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Established in 1993",
+    "Interior & exterior",
+    "Commercial work too"
+  ],
+  "marquee": [
+    "Interior decorating",
+    "Exterior decorating",
+    "Wallpaper",
+    "Muraspec wall coverings",
+    "Eco friendly paints",
+    "Period properties",
+    "Barn conversions",
+    "Commercial work"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "One room or",
+      "the whole property."
+    ],
+    "intro": "We can carry out decoration of one room or entire properties, inside and out.",
+    "items": [
+      {
+        "title": "Interior decorating",
+        "text": "Decoration of one room or entire properties.",
+        "icon": "brush",
+        "image": "https://images.unsplash.com/photo-1652829069862-87874e119527?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Paint roller close-up"
+      },
+      {
+        "title": "Exterior decorating",
+        "text": "External decoration of all types and styles of properties.",
+        "icon": "house"
+      },
+      {
+        "title": "Wallpaper",
+        "text": "Our staff are fully trained to hang all types of wallpaper, with extensive experience in hanging Muraspec wall coverings.",
+        "icon": "board"
+      },
+      {
+        "title": "Your choice of paint",
+        "text": "Eco friendly and organic paints as well as the more conventional oil based paints.",
+        "icon": "leaf"
+      },
+      {
+        "title": "Commercial",
+        "text": "We also carry out works for the commercial sector, both external and internal.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Richard painted the woodwork, walls and ceilings in every room. … I am very impressed with the quality of workmanship. The house is now decorated to a very high standard. He cleaned up completely after the work was completed. I would have no hesitation in recommending Vears Decorating.",
+        "who": "Customer in Bristol City",
+        "label": "Which? review"
+      },
+      {
+        "text": "First time using a professional decorator and amazed by the difference compared to DIY. Rich is a pleasure to deal with - friendly, reliable, knowledgeable and very professional. … The attention to detail and quality of finish has been of the highest standard.",
+        "who": "Customer in North Somerset",
+        "label": "Which? review"
+      },
+      {
+        "text": "Richard and his team fully decorated our two bedroom property before we moved in. He was very helpful when it came to suggesting finishes on the colours that we had chosen. The job was completed on time and we are delighted with the final result. I would definitely use Vears again and recommend them highly.",
+        "who": "Customer in Bristol City",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "One room",
+        "brush"
+      ],
+      [
+        "Whole house",
+        "house"
+      ],
+      [
+        "Exterior",
+        "sparkle"
+      ],
+      [
+        "Wallpaper",
+        "board"
+      ],
+      [
+        "Commercial",
+        "shield"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Vears Decorating is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "How long have you been decorating?",
+      "a": "Vears Decorating Limited was established in 1993."
+    },
+    {
+      "q": "Do you hang wallpaper?",
+      "a": "Yes. Our staff are fully trained to hang all types of wallpaper, and we have extensive experience in hanging Muraspec wall coverings."
+    },
+    {
+      "q": "Can you use eco friendly paints?",
+      "a": "Yes. We have the knowledge and experience required to use eco friendly and organic paints as well as the more conventional oil based paints."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07770 636395. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Planning some decorating?"
+  },
+  "areas": [
+    "Bristol",
+    "Surrounding areas"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@bgoodpic?utm_source=simonrobert_web_design&utm_medium=referral\">Barney Goodman</a> and <a href=\"https://unsplash.com/@inkyhills?utm_source=simonrobert_web_design&utm_medium=referral\">Callum Hill</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}
