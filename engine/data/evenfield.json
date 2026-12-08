@@ -1,0 +1,193 @@
+{
+  "slug": "evenfield",
+  "mode": "preview",
+  "accent": "#3E6B2F",
+  "business": {
+    "name": "Evenfield",
+    "short": "Evenfield",
+    "sub": "Landscapes & Building",
+    "logo_icon": "leaf",
+    "trade": "Landscapers & builders",
+    "town": "Bridgnorth",
+    "county": "Shropshire",
+    "phone": "07813 811501",
+    "phone_tel": "07813811501",
+    "email": "richard@evenfield.co.uk",
+    "hours": "",
+    "company_line": "Evenfield Limited · Company no. 07365543"
+  },
+  "seo": {
+    "title": "Evenfield – Landscaping, Building & Fencing in Bridgnorth, Shropshire",
+    "description": "Established in September 2006. Landscape design and build, residential building projects, paving and fencing across Shropshire, the Midlands and surrounding counties."
+  },
+  "hero": {
+    "eyebrow": "Bridgnorth · Shropshire",
+    "h1": "Outdoor spaces,",
+    "h1_accent": "designed and built.",
+    "lead": "Established in September 2006, Evenfield has designed and constructed outdoor spaces of varying size and scale, from small courtyards to large woodland and parkland areas.",
+    "image": "https://images.unsplash.com/photo-1711098256574-7b497260cdc9?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Landscaped garden patio with furniture and plants"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Established in 2006",
+    "Landscaping & building",
+    "Fencing & gates"
+  ],
+  "marquee": [
+    "Landscape design",
+    "Patios",
+    "Paving",
+    "Decking",
+    "Turfing",
+    "Ponds",
+    "Fencing",
+    "Gates",
+    "Driveways",
+    "Extensions",
+    "Conversions",
+    "New builds"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Landscaping, building",
+      "and fencing."
+    ],
+    "intro": "A wide range of land and garden services, so we can tailor our service to each client’s specific needs.",
+    "items": [
+      {
+        "title": "Landscape design & build",
+        "text": "A bespoke landscape design and build service for all outdoor spaces.",
+        "icon": "leaf"
+      },
+      {
+        "title": "Patios & paving",
+        "text": "Patios, natural stone, driveways and paving.",
+        "icon": "board"
+      },
+      {
+        "title": "Fencing & gates",
+        "text": "Any type of fencing and gate installation, from garden panel to post & rail, plus all agricultural applications.",
+        "icon": "shield",
+        "image": "https://images.unsplash.com/photo-1601042860368-debed90085e0?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Wooden garden fence with white flowers"
+      },
+      {
+        "title": "Building projects",
+        "text": "Restorations, conversions, extensions and complete new builds.",
+        "icon": "house"
+      },
+      {
+        "title": "Decking & garden structures",
+        "text": "Decking, garden structures, sheds and shed bases.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Ponds & water gardens",
+        "text": "Pond construction and water gardens.",
+        "icon": "drop"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We gave Richard and his team at Evenfield Ltd a challenge to re-landscape our rear terraced garden that had been created in the 1980s and was looking a little bit tired and dated. … Great communication, any issues discussed and sorted without hesitation. They arrived when they said they would and Richard kept us in the loop for any deviations from the plan. Brilliant job guys, highly recommended.",
+        "who": "Customer in Shropshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Richard and his team did a fantastic job of removing beams, taking out the chimney and putting the steel supports up. They were exceptionally professional and left everything clean and tidy - absolutely would not hesitate to recommend Richard",
+        "who": "Customer in Staffordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Nothing but good words and positive feedback to say about the whole team connected with Evenfield. Richard Hobbs project managed his fantastic team of very skilled and reliable tradesman on our 10 month farmhouse renovation project. … They are a skilled and reliable team who I couldn’t recommend more highly.",
+        "who": "Customer in Shropshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Garden design",
+        "leaf"
+      ],
+      [
+        "Patio or paving",
+        "board"
+      ],
+      [
+        "Fencing or gates",
+        "shield"
+      ],
+      [
+        "Building work",
+        "house"
+      ],
+      [
+        "Decking",
+        "hammer"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Evenfield is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you take on larger projects?",
+      "a": "Yes. As well as projects for private individuals, Evenfield designs and builds gardens for larger communities such as schools and care homes, the largest being the Sensory Garden at Sunfield Children’s Home (2010-2011)."
+    },
+    {
+      "q": "Do you do building work as well as gardens?",
+      "a": "Yes. Evenfield focuses on residential building projects across all of the Midlands and surrounding counties: restorations, conversions, extensions and complete new builds."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07813 811501. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Planning a garden or building project?"
+  },
+  "areas": [
+    "Bridgnorth",
+    "Shrewsbury",
+    "Oswestry",
+    "Coventry",
+    "Shropshire",
+    "West Midlands"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@elise_flauntdigital?utm_source=simonrobert_web_design&utm_medium=referral\">Elise Brown</a> and <a href=\"https://unsplash.com/@paladin_community?utm_source=simonrobert_web_design&utm_medium=referral\">Daniel Janzen</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

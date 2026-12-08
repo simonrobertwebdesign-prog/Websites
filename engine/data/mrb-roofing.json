@@ -1,0 +1,192 @@
+{
+  "slug": "mrb-roofing",
+  "mode": "preview",
+  "accent": "#B23A2E",
+  "business": {
+    "name": "MRB Roofing",
+    "short": "MRB",
+    "sub": "Roofing",
+    "logo_icon": "roof",
+    "trade": "Roofers",
+    "town": "Stevenage",
+    "county": "Hertfordshire",
+    "phone": "07971 360744",
+    "phone_tel": "07971360744",
+    "email": "michael.borrill@yahoo.co.uk",
+    "hours": "",
+    "company_line": "MRB Roofing Ltd · Company no. 07554082"
+  },
+  "seo": {
+    "title": "MRB Roofing – Roofers in Stevenage, Hertfordshire",
+    "description": "Established in 2003 by Michael Borrill. Roofing teams serving Stevenage, Hatfield, St Albans, Potters Bar, Welwyn Garden City, Essex, North London and the surrounding areas."
+  },
+  "hero": {
+    "eyebrow": "Stevenage · Hertfordshire",
+    "h1": "Tried and trusted",
+    "h1_accent": "roofing since 2003.",
+    "lead": "We are dedicated to old fashioned customer service and the application of tried and trusted roofing methods to give you complete peace of mind when it comes to your property.",
+    "image": "https://images.unsplash.com/photo-1726589004565-bedfba94d3a2?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Roofer at work on a house roof"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Established in 2003",
+    "SMAS approved",
+    "Free quotations"
+  ],
+  "marquee": [
+    "Roofing",
+    "Tiling",
+    "Flat roofing",
+    "Rubber roofing",
+    "Chimneys",
+    "Guttering",
+    "Fascias & soffits",
+    "Velux windows",
+    "Emergency roofing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Roofing services,",
+      "small or large."
+    ],
+    "intro": "MRB Roofing Ltd offer a range of services to suit all our roofing customers, with quality aftercare for all projects, small or large.",
+    "items": [
+      {
+        "title": "Roofing",
+        "text": "New tiling, roof replacement and roof repairs.",
+        "icon": "roof",
+        "image": "https://images.unsplash.com/photo-1518736346281-76873166a64a?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Dark grey roof tiles in sunlight"
+      },
+      {
+        "title": "Flat & rubber roofing",
+        "text": "Flat roofing, including rubber roofing.",
+        "icon": "shield"
+      },
+      {
+        "title": "Chimneys",
+        "text": "Chimney repairs.",
+        "icon": "house"
+      },
+      {
+        "title": "Guttering, fascias & soffits",
+        "text": "Guttering, downpipes, fascias and soffits.",
+        "icon": "drop"
+      },
+      {
+        "title": "Velux & skylights",
+        "text": "Roof windows and skylights.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Emergency roofing",
+        "text": "An emergency roofing service.",
+        "icon": "clock"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Michael has done all the roofing jobs for my family for more than 10 years. The latest work included new tiling, chimney repairs, guttering, soffits and fascias. … The reason that I rate MRB roofing is that Michael is so helpful, reliable and honest and he really does try to provide the best value for money and experience for his customers.",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "I would highly recommend MRB Roofing. They delivered a very professional and efficient service to repair my extension roof. They attended to quote when they said they would, forwarded a quote very quickly and explained exactly what they intended to do. … I would heartily recommend them.",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "We had a relatively small job involving the replacement of a downpipe which included a spur to a water butt. It was the sort of job which many tradesmen would not have taken on because it was so small. MRB Roofing responded quickly to our enquiry and Michael came out to assess what needed to be done. … MRB could not have been more helpful and the work they did was excellent.",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Roof repair",
+        "roof"
+      ],
+      [
+        "New roof",
+        "house"
+      ],
+      [
+        "Flat roof",
+        "shield"
+      ],
+      [
+        "Chimney",
+        "check"
+      ],
+      [
+        "Guttering",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. MRB Roofing is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "How long have you been going?",
+      "a": "MRB Roofing Ltd was established in 2003 by Michael Borrill, who started out in London as a trainee apprentice for one of the oldest roofing companies in London at the time."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "Our roofing teams serve Hertfordshire (Stevenage, Hatfield, St Albans, Potters Bar and Welwyn Garden City), Essex, North London and all surrounding areas."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07971 360744. We're here to help you with a no-obligation free quotation."
+    }
+  ],
+  "cta": {
+    "heading": "Need a roofer?"
+  },
+  "areas": [
+    "Stevenage",
+    "Hatfield",
+    "St Albans",
+    "Potters Bar",
+    "Welwyn Garden City",
+    "Essex",
+    "North London"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@lassman?utm_source=simonrobert_web_design&utm_medium=referral\">Christer Lässman</a> and <a href=\"https://unsplash.com/@jasmund?utm_source=simonrobert_web_design&utm_medium=referral\">Michael Jasmund</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

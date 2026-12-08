@@ -1,0 +1,195 @@
+{
+  "slug": "maytrics",
+  "mode": "preview",
+  "accent": "#0F6E6E",
+  "business": {
+    "name": "Maytrics",
+    "short": "Maytrics",
+    "sub": "Electrical",
+    "logo_icon": "bolt",
+    "trade": "Electricians",
+    "town": "Blackwater",
+    "county": "Surrey",
+    "phone": "01252 266277",
+    "phone_tel": "01252266277",
+    "email": "info@maytrics.co.uk",
+    "hours": "",
+    "company_line": "Maytrics Limited · Company no. 09355194"
+  },
+  "seo": {
+    "title": "Maytrics – Electricians in Blackwater, Surrey",
+    "description": "NICEIC Approved Contractors based in Blackwater, Surrey, carrying out domestic and commercial electrical work across Berkshire, Hampshire and Surrey."
+  },
+  "hero": {
+    "eyebrow": "Blackwater · Surrey",
+    "h1": "Safe, professional",
+    "h1_accent": "electrical work.",
+    "lead": "Hi, I’m Darren. I started my electrical apprenticeship straight from school and have over 20 years’ experience in the industry. Since establishing Maytrics in 2015, the business has grown through repeat customers and recommendations.",
+    "image": "https://images.unsplash.com/photo-1758101755915-462eddc23f57?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Electrician testing a panel with a multimeter"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "NICEIC Approved Contractor",
+    "City & Guilds qualified",
+    "DBS checked"
+  ],
+  "marquee": [
+    "Fault finding",
+    "Consumer unit upgrades",
+    "EICRs",
+    "Rewires",
+    "Electric showers",
+    "EV charging",
+    "Outdoor electrics",
+    "Landlord certificates",
+    "Repairs"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Domestic and commercial",
+      "electrical work."
+    ],
+    "intro": "Whether it’s a small repair, fault finding, consumer unit upgrade, EICR or complete rewire, we take pride in clear communication and professional workmanship.",
+    "items": [
+      {
+        "title": "Repairs & fault finding",
+        "text": "Small repairs, fault finding and electrical emergencies.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Consumer units",
+        "text": "Fuse board and consumer unit upgrades.",
+        "icon": "shield"
+      },
+      {
+        "title": "EICRs & certificates",
+        "text": "Electrical testing, EICRs and landlord safety certificates.",
+        "icon": "search"
+      },
+      {
+        "title": "Rewires & installations",
+        "text": "Complete rewires and new electrical installations.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Showers & EV charging",
+        "text": "Electric showers and electric vehicle charging points.",
+        "icon": "car"
+      },
+      {
+        "title": "Outdoor electrics",
+        "text": "Outdoor electrical wiring.",
+        "icon": "bulb"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "I was very pleased with the work that Darren and his apprentice did in installing ceiling lights in a house I moved into recently. Darren was easy to get hold of and kept me informed of when they would arrive. They worked efficiently and in a friendly manner. I was happy with the price quoted, considering the level of qualifications, dbs check, and being a Which recommended provider.",
+        "who": "Customer in Hampshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Nice job - fixed my wall lights. Professional, quiet, tidy, quick work. Efficient booking system. Helpfully notified me in advance of arrival. Darren discovered I had an extra light switch outside the room as well as inside - useful on dark evenings... V pleased to see he has an apprentice too. Absolutely recommend 100%.",
+        "who": "Customer in Hampshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Darren replaced our smoke / heat detectors and installed an extraction fan. The initial quote came in quickly and when the work was done Darren and his apprentice were tidy, polite and completed the work as per the quote. Perfect job!",
+        "who": "Customer in Berkshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Repair / fault",
+        "wrench"
+      ],
+      [
+        "Consumer unit",
+        "shield"
+      ],
+      [
+        "EICR",
+        "search"
+      ],
+      [
+        "Rewire",
+        "bolt"
+      ],
+      [
+        "EV charger",
+        "car"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Maytrics is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Who will do the work?",
+      "a": "Our team is Darren, an apprentice and, where required, trusted subcontractors."
+    },
+    {
+      "q": "Are you accredited?",
+      "a": "Yes. We are NICEIC Approved Contractors, Which? Trusted Traders, City & Guilds qualified, DBS checked and fully insured."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "Based in Blackwater, Surrey, we cover Berkshire, Hampshire and Surrey."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01252 266277 for a free, no-obligation quote."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician?"
+  },
+  "areas": [
+    "Blackwater",
+    "Camberley",
+    "Sandhurst",
+    "Yateley",
+    "Farnborough",
+    "Fleet",
+    "Crowthorne",
+    "Wokingham"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@toolmash?utm_source=simonrobert_web_design&utm_medium=referral\">Toolmash Expo</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

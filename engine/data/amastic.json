@@ -1,0 +1,194 @@
+{
+  "slug": "amastic",
+  "mode": "preview",
+  "accent": "#33475B",
+  "business": {
+    "name": "Amastic Roofing & Building",
+    "short": "Amastic",
+    "sub": "Roofing, Building & Scaffolding",
+    "logo_icon": "roof",
+    "trade": "Roofers & builders",
+    "town": "North London",
+    "county": "Essex",
+    "phone": "020 7609 2833",
+    "phone_tel": "02076092833",
+    "email": "amastic@mail.com",
+    "hours": "",
+    "company_line": "Amastic Roofing, Building & Scaffolding Services Ltd · Company no. 08782212"
+  },
+  "seo": {
+    "title": "Amastic – Roofing, Building & Scaffolding in North London & Essex",
+    "description": "A family business started in 1970, covering all aspects of building, roofing and scaffolding works across North, Central and East London and Essex, with a 24 hour service."
+  },
+  "hero": {
+    "eyebrow": "North London · Essex · Since 1970",
+    "h1": "Roofing, building",
+    "h1_accent": "and scaffolding.",
+    "lead": "Amastic is a family business, started in 1970. We offer a wide range of skills and abilities covering all aspects of building, roofing and scaffolding works, which makes us a 1 stop shop for you, the customer.",
+    "image": "https://images.unsplash.com/photo-1777984947115-05de206fd91d?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Worker on scaffolding next to a brick house"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family business since 1970",
+    "24 hour service",
+    "Listed buildings experience"
+  ],
+  "marquee": [
+    "Roofing",
+    "Flat roofing",
+    "Chimneys",
+    "Lead work",
+    "Guttering",
+    "Scaffolding",
+    "Extensions",
+    "Loft conversions",
+    "Garage conversions",
+    "Refurbishments",
+    "Brickwork"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Building, roofing and",
+      "scaffolding works."
+    ],
+    "intro": "We have a great knowledge of period and modern properties in London and the South East.",
+    "items": [
+      {
+        "title": "Roofing",
+        "text": "Roofing, flat roofing, lead work, chimneys and roof windows, plus an emergency roofing service.",
+        "icon": "roof",
+        "image": "https://images.unsplash.com/photo-1566515610329-94f02c3707d6?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Street of Victorian terraced houses in London"
+      },
+      {
+        "title": "Guttering",
+        "text": "Guttering, fascias and soffits, and guttering repairs.",
+        "icon": "drop"
+      },
+      {
+        "title": "Scaffolding",
+        "text": "Scaffolding works as part of our building and roofing service.",
+        "icon": "board"
+      },
+      {
+        "title": "Extensions & conversions",
+        "text": "Extensions, loft conversions and garage conversions.",
+        "icon": "house"
+      },
+      {
+        "title": "Refurbishments",
+        "text": "Property refurbishment and brickwork.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Listed & period buildings",
+        "text": "We have worked on grade 1 and 2 listed buildings, including Tower Bridge, Mansion House and Lambeth Palace for the Corporation of London.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Thoroughly recommend this company. Ken, Tony and team were brilliant, understanding and very helpful. Completed a great job as quoted with quality workmanship. They also do other work as well as roofing and we will definitely be using Amastic again.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      },
+      {
+        "text": "We couldn't be more pleased with the work Amastic did for us on the back of our house. They helped to transform our dining room, patio and entrance to the garden by putting in new bi-fold doors, Velux windows, and laying York Stone. … They are a genuine family firm and this really makes a difference. The work was of the highest standard, completed to budget, and it still looks fabulous several months later.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      },
+      {
+        "text": "Amastic have just replaced the slate roof on my house. They were considerate and careful, and my new (reconditioned Welsh) slate roof looks beautiful. I really appreciated Ken's expert advice on checking and disposal of the previous modern composite slate roof, which contained asbestos, and the options for replacement. Their quote was significantly cheaper, like for like, than the other quote I received and while the Welsh slate and the asbestos removal added significantly to the price, there were no surprises.",
+        "who": "Customer in Essex",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Roof",
+        "roof"
+      ],
+      [
+        "Guttering",
+        "drop"
+      ],
+      [
+        "Extension",
+        "house"
+      ],
+      [
+        "Conversion",
+        "hammer"
+      ],
+      [
+        "Emergency",
+        "clock"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Amastic is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you offer a 24 hour service?",
+      "a": "Yes. We run a 24 hour service, so you can contact us with any problem at any time."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We have offices in North London and Essex, and cover North, Central and East London as well as Essex."
+    },
+    {
+      "q": "Do you work on listed buildings?",
+      "a": "Yes. We have worked on grade 1 and 2 listed buildings, as well as numerous other residential and commercial building projects."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 020 7609 2833. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a roofer or builder?"
+  },
+  "areas": [
+    "North London",
+    "Central London",
+    "East London",
+    "Essex"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@ries_bosch?utm_source=simonrobert_web_design&utm_medium=referral\">Ries Bosch</a> and <a href=\"https://unsplash.com/@martin_sepion?utm_source=simonrobert_web_design&utm_medium=referral\">Martin Sepion</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

@@ -1,0 +1,192 @@
+{
+  "slug": "huckin-and-co",
+  "mode": "preview",
+  "accent": "#2F5D3A",
+  "business": {
+    "name": "Huckin & Co",
+    "short": "Huckin & Co",
+    "sub": "Plumbing, Heating & Construction",
+    "logo_icon": "flame",
+    "trade": "Plumbing, heating & building",
+    "town": "Kidlington",
+    "county": "Oxfordshire",
+    "phone": "07460 177744",
+    "phone_tel": "07460177744",
+    "email": "huckinandco@gmail.com",
+    "hours": "",
+    "company_line": "Huckin & Co Ltd · Company no. 13349318"
+  },
+  "seo": {
+    "title": "Huckin & Co – Plumbing, Heating & Building in Kidlington, Oxfordshire",
+    "description": "A plumbing & heating and construction company covering the whole of Oxfordshire, carrying out anything from tap changes to loft conversions for domestic and business customers."
+  },
+  "hero": {
+    "eyebrow": "Kidlington · Oxfordshire",
+    "h1": "From tap changes",
+    "h1_accent": "to loft conversions.",
+    "lead": "A plumbing & heating and construction company that cares about what they do. We always ensure all work is carried out to the best of our ability and to the highest of British Standards.",
+    "image": "https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Plumber fixing a wall-mounted water heater"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Covering all of Oxfordshire",
+    "Plumbing & heating",
+    "Construction"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler servicing",
+    "Boiler repair",
+    "Central heating",
+    "Underfloor heating",
+    "Power flushing",
+    "Unvented cylinders",
+    "Bathrooms",
+    "Wet rooms",
+    "Kitchens",
+    "LPG",
+    "Drainage"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Plumbing, heating",
+      "and building."
+    ],
+    "intro": "We specialise in all aspects of plumbing, heating and construction, with competitive prices for both businesses and domestic customers.",
+    "items": [
+      {
+        "title": "Boilers",
+        "text": "Boiler installation, servicing and repair.",
+        "icon": "flame"
+      },
+      {
+        "title": "Central heating",
+        "text": "Radiators, central heating systems, underfloor heating and power flushing.",
+        "icon": "house"
+      },
+      {
+        "title": "Bathrooms & wet rooms",
+        "text": "Bathroom installation and refurbishment, and wet rooms.",
+        "icon": "drop",
+        "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Modern bathroom with a shower and vanity unit"
+      },
+      {
+        "title": "Kitchens",
+        "text": "Kitchen installation and refurbishment.",
+        "icon": "board"
+      },
+      {
+        "title": "Gas & emergencies",
+        "text": "Gas safety testing, gas cookers and fires, and emergency plumbing.",
+        "icon": "shield"
+      },
+      {
+        "title": "Construction",
+        "text": "Building work, from small jobs to loft conversions.",
+        "icon": "hammer"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Zac & Co installed a toilet and basin in the tiniest of cupboards in a loft extension. What they did was ingenious - and the work was of the highest standard. … The whole team pull together really well - and Zac is always hands-on when needed. He's one of the few builders I've used who will answer a text or email within hours. I can't recommend them highly enough.",
+        "who": "Customer in Oxfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "I am very impressed by the quality of work, the reliability and ease of communication by Zak and Matt. I valued their creative input as well. I will recommend them without hesitation.",
+        "who": "Customer in Oxfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "We have used Zac for several jobs over the past few years including boiler service. … The work was fairly priced, completed on time and exactly as promised. … Work done entirely to our satisfaction and they cleaned up after they had finished. He is just what we are looking for in a tradesman and we shall certainly use him again.",
+        "who": "Customer in Oxfordshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Heating",
+        "house"
+      ],
+      [
+        "Bathroom",
+        "drop"
+      ],
+      [
+        "Kitchen",
+        "board"
+      ],
+      [
+        "Building work",
+        "hammer"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Huckin & Co is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We cover the whole of Oxfordshire."
+    },
+    {
+      "q": "Do you work for businesses too?",
+      "a": "Yes. We offer competitive prices to cater both to businesses and domestic customers."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07460 177744 for a free no-obligation quote."
+    }
+  ],
+  "cta": {
+    "heading": "Need a plumber or builder?"
+  },
+  "areas": [
+    "Kidlington",
+    "Oxford",
+    "Bicester",
+    "Oxfordshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@shaker_jpg?utm_source=simonrobert_web_design&utm_medium=referral\">Timur Shakerzianov</a> and <a href=\"https://unsplash.com/@lotusdnp?utm_source=simonrobert_web_design&utm_medium=referral\">Lotus Design N Print</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

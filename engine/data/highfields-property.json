@@ -1,0 +1,193 @@
+{
+  "slug": "highfields-property",
+  "mode": "preview",
+  "accent": "#24456E",
+  "business": {
+    "name": "Highfields Property Services",
+    "short": "Highfields",
+    "sub": "Property Services",
+    "logo_icon": "house",
+    "trade": "Home improvements",
+    "town": "Northampton",
+    "county": "Northamptonshire",
+    "phone": "01604 581111",
+    "phone_tel": "01604581111",
+    "email": "info@highfields.build",
+    "hours": "",
+    "company_line": "Highfields Property Services Limited · Company no. 11239680"
+  },
+  "seo": {
+    "title": "Highfields Property Services – Home Improvements in Northampton",
+    "description": "Conversions, extensions, conservatories, windows and doors, fitted kitchens and furniture, made and fitted by our own teams and workshops in Northamptonshire."
+  },
+  "hero": {
+    "eyebrow": "Northampton · Northamptonshire",
+    "h1": "We take care",
+    "h1_accent": "of everything.",
+    "lead": "We’ll talk about your plans, what you want to achieve and your budget, and then we’ll get to work. You just sit back and relax.",
+    "image": "https://images.unsplash.com/photo-1703868669362-562283170216?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Kitchen with white cabinets and a black worktop"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Our own workshops",
+    "Our own trades teams",
+    "FENSA registered"
+  ],
+  "marquee": [
+    "Kitchens",
+    "Worktops",
+    "Windows",
+    "Doors",
+    "Bi-fold doors",
+    "Conservatories",
+    "Conservatory roofs",
+    "Conversions",
+    "Extensions",
+    "Fitted furniture",
+    "Flooring"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Home improvements,",
+      "made and fitted by us."
+    ],
+    "intro": "Our highly skilled workers design and build bespoke kitchens and fitted furniture in our well-equipped workshops in Northamptonshire.",
+    "items": [
+      {
+        "title": "Kitchens",
+        "text": "Bespoke kitchens designed and built in our workshops, plus worktops and kitchen tiling.",
+        "icon": "board"
+      },
+      {
+        "title": "Windows & doors",
+        "text": "Made-to-measure windows and doors, including bi-fold, French, patio and composite doors.",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1717749874408-e2bba52259ff?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Living room with a large glass patio door"
+      },
+      {
+        "title": "Conservatories",
+        "text": "Conservatories, orangeries and conservatory roof conversions.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Conversions & extensions",
+        "text": "Conversions and extensions, built by our own teams.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Fitted furniture",
+        "text": "Lounge, bedroom and home office furniture.",
+        "icon": "check"
+      },
+      {
+        "title": "Flooring",
+        "text": "Flooring for every room in your home.",
+        "icon": "brush"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "From the minute I contacted for a quote Paul and his team were amazing. … Once the work started, they made it really easy for us, kept the house really tidy, dust-free and cleaned up after themselves at the end of each day. … We are so happy with the end result and it has exceeded our expectations. I would recommend their services to anyone.",
+        "who": "Customer in North Northamptonshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "We cannot rate the service, team and end-result highly enough! Our kitchen was old and tired, and we were looking for a fresh new look. … All the workmen worked meticulously, cleaning and tidying at the end of each day, and the end result was exactly as envisaged. … Would highly recommend!",
+        "who": "Customer in West Northamptonshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "We recently had a double garage conversion completed by Highfields Property Services who came highly recommended by a friend. The transformation from an old garage to a stunning new bedroom, lounge & ensuite is fantastic & I would recommend Highfields to all. The office staff, tradesman & customer service was excellent throughout. A special mention to Stuart who ran the project for us & Claire for the end of week updates throughout the project. Thank you for an amazing job TEAM Highfields we will be back soon for our warm roof conservatory project in the summer.",
+        "who": "Customer in West Northamptonshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Kitchen",
+        "board"
+      ],
+      [
+        "Windows or doors",
+        "house"
+      ],
+      [
+        "Conservatory",
+        "sparkle"
+      ],
+      [
+        "Extension or conversion",
+        "hammer"
+      ],
+      [
+        "Fitted furniture",
+        "check"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Highfields is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you use subcontractors?",
+      "a": "We prefer to employ our own staff who are all specialists in their respective fields: builders, plasterers, plumbers, carpenters, joiners, kitchen fitters, window fitters, paving and flooring specialists."
+    },
+    {
+      "q": "Are you registered with trade bodies?",
+      "a": "Yes. We are registered with all of the respective trade bodies including FENSA."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "Northamptonshire and Buckinghamshire."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01604 581111. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Planning a home improvement?"
+  },
+  "areas": [
+    "Northampton",
+    "Northamptonshire",
+    "Buckinghamshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@wwarby?utm_source=simonrobert_web_design&utm_medium=referral\">William Warby</a> and <a href=\"https://unsplash.com/@madeline_sd?utm_source=simonrobert_web_design&utm_medium=referral\">Madeline Liu</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

@@ -1,0 +1,197 @@
+{
+  "slug": "bryan-loveday",
+  "mode": "preview",
+  "accent": "#9C3B1B",
+  "business": {
+    "name": "Bryan Loveday Services",
+    "short": "Bryan Loveday",
+    "sub": "Stoves, Chimneys & Roofing",
+    "logo_icon": "flame",
+    "trade": "Stove installers, chimney sweeps & roofers",
+    "town": "Warminster",
+    "county": "Wiltshire",
+    "phone": "01985 301104",
+    "phone_tel": "01985301104",
+    "email": "enquiries@bryanlovedayservicesltd.co.uk",
+    "hours": "",
+    "company_line": "Bryan Loveday Services Limited · Company no. 09125796"
+  },
+  "seo": {
+    "title": "Bryan Loveday Services – Stoves, Chimneys & Roofing in Warminster, Wiltshire",
+    "description": "Chimney and roofing specialists, solid fuel suppliers and installers, with a showroom of wood burning and multi-fuel stoves on Crusader Park in Warminster, Wiltshire."
+  },
+  "hero": {
+    "eyebrow": "Warminster · Wiltshire",
+    "h1": "Stoves, chimneys",
+    "h1_accent": "and roofing.",
+    "lead": "We are a chimney and roofing specialist, solid fuel supplier and installers, with a showroom displaying a range of wood burning and multi-fuel stoves on Crusader Park in Warminster.",
+    "image": "https://images.unsplash.com/photo-1605357625516-575fec3e086b?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Black wood burning stove next to a brick wall"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "HETAS registered installers",
+    "Institute of Chimney Sweeps members",
+    "Started in 2009"
+  ],
+  "marquee": [
+    "Wood burning stoves",
+    "Multi-fuel stoves",
+    "Stove installation",
+    "Chimney sweeping",
+    "Chimney lining",
+    "Roofing",
+    "Flat roofing",
+    "Rubber roofing",
+    "Lead work",
+    "Guttering",
+    "Building work"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Stoves, chimneys,",
+      "roofs and more."
+    ],
+    "intro": "From chimney sweeping and stove installation to a complete new roof, plus general building services.",
+    "items": [
+      {
+        "title": "Stove showroom",
+        "text": "Our showroom on Crusader Park is kept warm with live stoves, and there is a range of accessories to support the stoves.",
+        "icon": "flame"
+      },
+      {
+        "title": "Stove installation",
+        "text": "Wood burning and multi-fuel stoves fitted by HETAS registered installers.",
+        "icon": "house"
+      },
+      {
+        "title": "Chimneys",
+        "text": "Chimney sweeping, chimney liners and chimney building.",
+        "icon": "brush",
+        "image": "https://images.unsplash.com/photo-1790757895908-e82ce11dfebe?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Red brick chimney stack on a house"
+      },
+      {
+        "title": "Roofing",
+        "text": "A comprehensive roofing service, from single tile replacement to a complete new build.",
+        "icon": "roof",
+        "image": "https://images.unsplash.com/photo-1605450099279-533bd3ce379a?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Close-up of brown clay roof tiles"
+      },
+      {
+        "title": "Flat roofing",
+        "text": "The Techno rubber roof system, supplied in most cases as a single piece with no joints. Insulation can be fitted too.",
+        "icon": "shield"
+      },
+      {
+        "title": "Building services",
+        "text": "Extensions, conversions, plastering and decorating.",
+        "icon": "hammer"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Having had to use another alleged roofer after relatively minor pre-Christmas storm damage, we received several quotes from another roofer who cited ridge tile seepage with an appropriate quote. I turned to Bryan's company to seek a second opinion. After using a drone and visiting the property, he found minimal damage and certainly none that needed immediate or expensive attention. Despite my offer, he declined to bill for the work carried out. Great to find an honest and trustworthy local tradesman.",
+        "who": "Customer in Wiltshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "We chose our wood burner from Bryan Loveday. Nigel was very helpful when deciding on which one to get. Bryan fitted it a couple of days ago. Excellent work - very professional and friendly team. Bryan obviously takes great pride in his work. Would have no hesitation in recommending this company. thank you very much to all at Lovedays.",
+        "who": "Carol and Martin in Wiltshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "After experiencing flue problems with my 25year old wood burner I approached Bryan Loveday along with two other companies to address the problem and quote for the work to remedy the issues. … The team went to great lengths to protect my property and carried out all of the work in a very professional manner. The work included relining the chimney, installing flue insulation, and a new wood burning stove to HETAS standards. The work was completed on time and on budget. … Excellent customer service and a great work force makes this trader stand out.",
+        "who": "Customer in Wiltshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Stove",
+        "flame"
+      ],
+      [
+        "Chimney sweep",
+        "brush"
+      ],
+      [
+        "Roofing",
+        "roof"
+      ],
+      [
+        "Flat roof",
+        "shield"
+      ],
+      [
+        "Building work",
+        "hammer"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Bryan Loveday Services is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Can I see the stoves first?",
+      "a": "Yes. We have a showroom displaying a range of wood burning and multi-fuel stoves on Crusader Park in Warminster, Wiltshire, kept warm with live stoves."
+    },
+    {
+      "q": "Are you HETAS registered?",
+      "a": "Yes. Our team are certified and registered HETAS installers and members of the Institute of Chimney Sweeps (ICS). Bryan is also a member of the National Association of Chimney Sweeps (NACS), and Nigel, our surveyor, is a Registered HETAS Retailer."
+    },
+    {
+      "q": "How long have you been going?",
+      "a": "The business started in 2009 with Bryan providing a chimney sweeping and general household maintenance service. Nigel joined in 2014."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01985 301104. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Thinking about a stove or a new roof?"
+  },
+  "areas": [
+    "Warminster",
+    "Wiltshire",
+    "Somerset",
+    "Dorset",
+    "Hampshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@mattseymour?utm_source=simonrobert_web_design&utm_medium=referral\">Matt Seymour</a>, <a href=\"https://unsplash.com/@philhearing?utm_source=simonrobert_web_design&utm_medium=referral\">Phil Hearing</a> and <a href=\"https://unsplash.com/@sstoppo?utm_source=simonrobert_web_design&utm_medium=referral\">ROCCO STOPPOLONI</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

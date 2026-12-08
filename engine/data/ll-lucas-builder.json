@@ -1,0 +1,194 @@
+{
+  "slug": "ll-lucas-builder",
+  "mode": "preview",
+  "accent": "#5B4A8A",
+  "business": {
+    "name": "L&L Lucas Builder",
+    "short": "L&L Lucas",
+    "sub": "Builder",
+    "logo_icon": "house",
+    "trade": "Builders",
+    "town": "Greenwich",
+    "county": "London",
+    "phone": "07986 286418",
+    "phone_tel": "07986286418",
+    "email": "lucaslalik68@gmail.com",
+    "hours": "",
+    "company_line": "L&L Lucas Builder Ltd · Company no. 09589700"
+  },
+  "seo": {
+    "title": "L&L Lucas Builder – Builder in Greenwich, South East London",
+    "description": "A builder with more than 20 years' experience: extensions, loft and garage conversions, kitchens, bathrooms and full interior and exterior renovations, with no subcontractors."
+  },
+  "hero": {
+    "eyebrow": "Greenwich · South East London",
+    "h1": "One builder",
+    "h1_accent": "for the whole job.",
+    "lead": "With more than 20 years as a builder, we cover all the work ourselves and don't use any subcontractors, from extensions and loft conversions to full interior and exterior renovations.",
+    "image": "https://images.unsplash.com/photo-1692890659047-079b769ee3e6?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Room being renovated with tools on the floor"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "More than 20 years’ experience",
+    "No subcontractors",
+    "Competitive quotations"
+  ],
+  "marquee": [
+    "Extensions",
+    "Loft conversions",
+    "Garage conversions",
+    "Kitchens",
+    "Bathrooms",
+    "Full renovations",
+    "Basement conversions",
+    "Conservatories",
+    "New builds",
+    "Electrics",
+    "Plumbing",
+    "Driveways"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "General building,",
+      "start to finish."
+    ],
+    "intro": "When you choose L&L Lucas Builder Ltd you don't need another builder, because we cover all the work.",
+    "items": [
+      {
+        "title": "Extensions",
+        "text": "Extensions of any size.",
+        "icon": "house",
+        "image": "https://images.unsplash.com/photo-1593786267440-550458cc882a?ixlib=rb-4.1.0&auto=format&fit=crop&w=1400&q=80",
+        "image_alt": "Brick house extension being built"
+      },
+      {
+        "title": "Conversions",
+        "text": "Loft conversions, garage conversions and basement conversions.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Kitchens & bathrooms",
+        "text": "Kitchen and bathroom fitting.",
+        "icon": "drop"
+      },
+      {
+        "title": "Full renovations",
+        "text": "Full interior renovation and exterior renovation.",
+        "icon": "brush"
+      },
+      {
+        "title": "New builds",
+        "text": "New house builds.",
+        "icon": "board"
+      },
+      {
+        "title": "Outside",
+        "text": "Gardening, driveways and much more.",
+        "icon": "leaf"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Lucas did an excellent job on our full house renovation. He did everything from ripping out the ceilings/walls, re-plastering, sanding our floorboards, fitting bathrooms and kitchen, tiling and electrics. Could not recommend him more highly.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      },
+      {
+        "text": "This was the first time I've done a home renovation and I heard horror stories of dodgy builders and contractors, works going on for months, etc. I was so relieved and pleased with the work that Lucas and his team did for me. The estimate was reasonable and the work finished on time. … I would recommend Lucas wholeheartedly to friends and anyone considering building work.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      },
+      {
+        "text": "Lucas and his team did a great job in demolishing my old, dilapidated garage and rebuilding a new one. He finished the job on time, and kept me informed about any changes throughout the construction. Highly recommended.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Extension",
+        "house"
+      ],
+      [
+        "Conversion",
+        "hammer"
+      ],
+      [
+        "Kitchen or bathroom",
+        "drop"
+      ],
+      [
+        "Renovation",
+        "brush"
+      ],
+      [
+        "New build",
+        "board"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. L&L Lucas Builder is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you use subcontractors?",
+      "a": "No. We cover all the work ourselves and don't use any subcontractors."
+    },
+    {
+      "q": "How much experience do you have?",
+      "a": "More than 20 years working as a builder."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We're based in Greenwich and work across South East London and Kent."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07986 286418. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Planning building work?"
+  },
+  "areas": [
+    "Greenwich",
+    "South East London",
+    "Kent"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@brett_jordan?utm_source=simonrobert_web_design&utm_medium=referral\">Brett Jordan</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}
