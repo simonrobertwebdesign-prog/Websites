@@ -1,0 +1,184 @@
+{
+  "slug": "allied-builders",
+  "mode": "preview",
+  "accent": "#8C3B2B",
+  "business": {
+    "name": "Allied Builders UK",
+    "short": "Allied Builders",
+    "sub": "Building & Roofing",
+    "logo_icon": "roof",
+    "trade": "Builders & roofers",
+    "town": "Towcester",
+    "county": "Northamptonshire",
+    "phone": "01327 362720",
+    "phone_tel": "01327362720",
+    "email": "enquiries@alliedbuildersuk.co.uk",
+    "hours": "",
+    "company_line": "Allied Builders UK Limited · Company no. 06125790"
+  },
+  "seo": {
+    "title": "Allied Builders UK – Building & Roofing in Towcester, Northamptonshire",
+    "description": "A small family run building and roofing business in Towcester with over 30 years in the trade, covering Northamptonshire and the surrounding areas."
+  },
+  "hero": {
+    "eyebrow": "Towcester · Northamptonshire",
+    "h1": "Building and roofing,",
+    "h1_accent": "30 years in the trade.",
+    "lead": "We are a small family run business situated in Towcester, Northamptonshire. With over 30 years in the trade we bring competent in-depth knowledge to all aspects of our work.",
+    "image": "https://images.unsplash.com/photo-1726589004565-bedfba94d3a2?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Roofer at work on a house roof"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family run business",
+    "Over 30 years in the trade",
+    "Free estimates"
+  ],
+  "marquee": [
+    "Roofing",
+    "Flat roofing",
+    "Rubber roofing",
+    "Chimneys",
+    "Lead work",
+    "Guttering",
+    "Fascias & soffits",
+    "Conservatory roofs",
+    "Extensions",
+    "Garage conversions",
+    "Groundworks",
+    "Plastering"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "All aspects of building",
+      "and roofing works."
+    ],
+    "intro": "Allied Builders UK specialise in all aspects of roofing and building services, with all the skills and experience to carry out whatever works you need completing on your home.",
+    "items": [
+      {
+        "title": "Roofing",
+        "text": "Roof repairs, tiling, chimneys, lead work and an emergency roofing service.",
+        "icon": "roof"
+      },
+      {
+        "title": "Flat & rubber roofing",
+        "text": "Flat roofing, GRP and rubber (EPDM) roofing.",
+        "icon": "shield"
+      },
+      {
+        "title": "Guttering & roofline",
+        "text": "Guttering, fascias and soffits.",
+        "icon": "drop"
+      },
+      {
+        "title": "Conservatory roofs",
+        "text": "Repair or replace your existing conservatory roof, or a tiled conservatory roof.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "General building",
+        "text": "Extensions, garage and loft conversions, porches and plastering.",
+        "icon": "house"
+      },
+      {
+        "title": "Groundworks",
+        "text": "Professional and efficient groundwork.",
+        "icon": "hammer"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "I recently had my rather large conservatory roof replaced by Allied Builders. I was happy with the price as l'd previously been quoted double. The guys were conscientious, punctual, and worked around my needs without question. … I would recommend this company 100%",
+        "who": "Customer in West Northamptonshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Allied Builders, aka Joe Snr & Joe Jnr, repaired our 4 dormers, replaced the facias & soffits to both house and garage, repaired the roof tiles, removed the moss growth, repointed the chimneys and checked fixtures. … They were reliable, honest, experienced, professional, competent & friendly. … It was a pleasure to work with Joe & Joe and their team.",
+        "who": "Business Customer in West Northamptonshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Roof repair",
+        "roof"
+      ],
+      [
+        "Flat roof",
+        "shield"
+      ],
+      [
+        "Guttering",
+        "drop"
+      ],
+      [
+        "Conservatory roof",
+        "sparkle"
+      ],
+      [
+        "Building work",
+        "house"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Allied Builders UK is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "How long have you been going?",
+      "a": "Allied Builders UK is an established and reliable company with over 30 years’ experience in the building trade."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "Based in Towcester, we cover Northamptonshire and the surrounding areas, including Northampton."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01327 362720 to set up a free, no obligation survey."
+    }
+  ],
+  "cta": {
+    "heading": "Need a builder or roofer?"
+  },
+  "areas": [
+    "Towcester",
+    "Northampton",
+    "Northamptonshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@lassman?utm_source=simonrobert_web_design&utm_medium=referral\">Christer Lässman</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

@@ -1,0 +1,187 @@
+{
+  "slug": "sheldons-electrical-plumbing",
+  "mode": "preview",
+  "accent": "#2E5E3E",
+  "business": {
+    "name": "Sheldon’s Electrical & Plumbing",
+    "short": "Sheldon’s",
+    "sub": "Electrical & Plumbing",
+    "logo_icon": "flame",
+    "trade": "Heating engineers, plumbers & electricians",
+    "town": "Atherstone",
+    "county": "Warwickshire",
+    "phone": "01827 247050",
+    "phone_tel": "01827247050",
+    "email": "mark@sep-electricalplumbing.co.uk",
+    "hours": "",
+    "company_line": "Sheldons Electrical & Plumbing Limited · Company no. 07618623"
+  },
+  "seo": {
+    "title": "Sheldon’s Electrical & Plumbing – Boilers, Heating & Electrics in Atherstone, Warwickshire",
+    "description": "A small family run business offering electrical, plumbing, heating, air conditioning and renewable energy solutions. Gas Safe & OFTEC registered, NICEIC Approved Contractor."
+  },
+  "hero": {
+    "eyebrow": "Atherstone · Warwickshire",
+    "h1": "The complete electrical,",
+    "h1_accent": "plumbing & heating solution.",
+    "lead": "SEP is a small family run business who aim to provide a friendly, speedy and efficient service to all customers, at very competitive prices.",
+    "image": "https://images.unsplash.com/photo-1732660513320-a6b489f3fece?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Tradesman working on underfloor heating pipes"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe & OFTEC registered",
+    "NICEIC Approved Contractor",
+    "Worcester Bosch Accredited Installer"
+  ],
+  "marquee": [
+    "Gas boilers",
+    "LPG boilers",
+    "Oil boilers",
+    "Boiler servicing",
+    "Boiler repairs",
+    "Air source heat pumps",
+    "Air conditioning",
+    "Underfloor heating",
+    "Electrical installations",
+    "Electrical testing",
+    "Plumbing",
+    "Water softeners"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Electrical, plumbing,",
+      "heating and renewables."
+    ],
+    "intro": "Whatever your project we strive to make it run smoothly with minimal disruption.",
+    "items": [
+      {
+        "title": "Boilers",
+        "text": "Gas, LPG and oil boiler installation, servicing and repair. Worcester Bosch Accredited Installer.",
+        "icon": "flame"
+      },
+      {
+        "title": "Heat pumps",
+        "text": "MCS compliant air source heat pumps, as an Alto Energy Partner Installer.",
+        "icon": "leaf"
+      },
+      {
+        "title": "Air conditioning",
+        "text": "Refcom F-Gas certified for all your air conditioning requirements.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Electrical",
+        "text": "Electrical installations, testing and emergency call-outs, as a NICEIC Approved Contractor.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Plumbing, unvented cylinders and water softeners.",
+        "icon": "drop"
+      },
+      {
+        "title": "Underfloor heating",
+        "text": "Underfloor heating installation.",
+        "icon": "house"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "WOULD HIGHLY RECOMMEND !!! Mark and Elliott are expert professionals in plumbing and electrical work and can turn their hand to varied and complex jobs. … Sheldon’s carried out all of the plumbing & electrical work for us - and to a very high standard. Always punctual and always polite and respectful.",
+        "who": "Customer in Leicestershire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Mark did a great job installing my new boiler. Everything was first class, he arrived exactly when he promised, he did exactly what he said he would do and, left the job clean, tidy and working. Great to have around and always very helpful both pre and post installation - First class",
+        "who": "Customer in Warwickshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Mark and his colleague provided an excellent job throughout from start to finish. Everything was professionally done including the extra remedial work required for the installation. … We will be using Mark again for many more years to come to carry out the routine annual service …",
+        "who": "Customer in Warwickshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Heat pump",
+        "leaf"
+      ],
+      [
+        "Air conditioning",
+        "sparkle"
+      ],
+      [
+        "Electrical",
+        "bolt"
+      ],
+      [
+        "Plumbing",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Sheldon’s Electrical & Plumbing is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you registered?",
+      "a": "Yes. Mark Sheldon is Gas Safe & OFTEC registered and a Worcester Bosch Accredited Installer, a fully qualified electrician and NICEIC Approved Contractor, and Refcom F-Gas certified for air conditioning."
+    },
+    {
+      "q": "Do you install heat pumps?",
+      "a": "Yes. As an Alto Energy Partner Installer we provide MCS compliant air source heat pumps."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01827 247050. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a heating engineer or electrician?"
+  },
+  "areas": [
+    "Atherstone",
+    "Warwickshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@der_zeman?utm_source=simonrobert_web_design&utm_medium=referral\">Marc Zeman</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

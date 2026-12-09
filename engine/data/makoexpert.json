@@ -1,0 +1,186 @@
+{
+  "slug": "makoexpert",
+  "mode": "preview",
+  "accent": "#6B4E9B",
+  "business": {
+    "name": "MakoExpert",
+    "short": "MakoExpert",
+    "sub": "Painting, Decorating & Refurbishment",
+    "logo_icon": "brush",
+    "trade": "Painters & decorators",
+    "town": "London",
+    "county": "Greater London",
+    "phone": "07445 258725",
+    "phone_tel": "07445258725",
+    "email": "info@makoexpert.com",
+    "hours": "",
+    "company_line": "MakoExpert Ltd · Company no. 10631160"
+  },
+  "seo": {
+    "title": "MakoExpert – Painting, Decorating & Refurbishment in London",
+    "description": "Premium interior and exterior painting and decorating, bespoke decorative finishes and property refurbishment, with 20 years of professional experience."
+  },
+  "hero": {
+    "eyebrow": "London · Painting & Decorating",
+    "h1": "Every property deserves",
+    "h1_accent": "an exceptional finish.",
+    "lead": "From a single room to a grand country estate, a historic castle or an exclusive luxury penthouse, MakoExpert Ltd brings exceptional care and craftsmanship to every project.",
+    "image": "https://images.unsplash.com/photo-1562259949-e8e7689d7828?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Paint roller applying blue paint to a white wall"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "20 years of professional experience",
+    "450 completed projects",
+    "Bespoke decorative finishes"
+  ],
+  "marquee": [
+    "Interior decorating",
+    "Exterior decorating",
+    "Wallpapering",
+    "Venetian plaster",
+    "Marmorino",
+    "Microcement",
+    "Marble effects",
+    "Feature walls",
+    "Plastering",
+    "Refurbishment",
+    "Carpentry",
+    "Flooring"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Premium painting",
+      "and decorating."
+    ],
+    "intro": "We specialise in premium interior and exterior painting and decorating, combining meticulous preparation, skilled workmanship and a genuine passion for beautiful, lasting finishes.",
+    "items": [
+      {
+        "title": "Interior decorating",
+        "text": "Professional painting contracts and complete redecoration.",
+        "icon": "brush"
+      },
+      {
+        "title": "Exterior decorating",
+        "text": "Exterior painting and decorating.",
+        "icon": "house"
+      },
+      {
+        "title": "Decorative finishes",
+        "text": "Venetian plaster, Marmorino, microcement, marble effects and artistic feature walls.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Plastering",
+        "text": "Skimming, flat ceilings, rendering, lime plastering and coving.",
+        "icon": "board"
+      },
+      {
+        "title": "Refurbishment",
+        "text": "Property refurbishment, extensions and loft conversions.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Carpentry & flooring",
+        "text": "Carpentry, laminate flooring and tiling.",
+        "icon": "check"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Mario restored our bathroom ceiling to a very high level, it was in a very poor state after a bathroom renovation. He and Costa re plastered and painted it. … They protected everything and cleaned up thoroughly every day. … They are punctual, hard working and communication was excellent. Very professional service and we are very pleased with the result.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      },
+      {
+        "text": "Mario did plastering, painting, and limewash painting for us. He was very reliable and tidy. We lived in the flat while he did all the works, and he was very considerate to cause minimal disruption for us. … We used Bauwerk limewash paint for our bedroom, which requires special technique and more diligence. He did it amazingly.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      },
+      {
+        "text": "MakoExpert are a professional team who provided an estimate for works needed, quickly and at a very reasonable cost. All work was carried out to a high standard. Workers were on time and reliable, extremely helpful polite and friendly, completing additional work in discussion and agreement with us. We are very happy with MakoExpert and would recommend the company without reservation.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Interior painting",
+        "brush"
+      ],
+      [
+        "Exterior painting",
+        "house"
+      ],
+      [
+        "Decorative finish",
+        "sparkle"
+      ],
+      [
+        "Plastering",
+        "board"
+      ],
+      [
+        "Refurbishment",
+        "hammer"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. MakoExpert is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "What decorative finishes do you offer?",
+      "a": "Bespoke decorative finishes including Venetian plaster, Marmorino, microcement, marble effects and artistic feature walls."
+    },
+    {
+      "q": "How much experience do you have?",
+      "a": "20 years of professional experience and 450 successfully completed projects."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07445 258725. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Planning a redecoration?"
+  },
+  "areas": [
+    "London"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@themephotos?utm_source=simonrobert_web_design&utm_medium=referral\">Theme Photos</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

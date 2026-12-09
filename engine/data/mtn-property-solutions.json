@@ -1,0 +1,182 @@
+{
+  "slug": "mtn-property-solutions",
+  "mode": "preview",
+  "accent": "#1F6F8B",
+  "business": {
+    "name": "MTN Property Solutions Group",
+    "short": "MTN",
+    "sub": "Plumbing & Bathrooms",
+    "logo_icon": "drop",
+    "trade": "Plumbers & bathroom fitters",
+    "town": "Newent",
+    "county": "Gloucestershire",
+    "phone": "07745 308648",
+    "phone_tel": "07745308648",
+    "email": "info@mtnpropertygroup.co.uk",
+    "hours": "",
+    "company_line": "MTN Property Solutions Group Ltd · Company no. 15505770"
+  },
+  "seo": {
+    "title": "MTN Property Solutions Group – Plumbing & Bathrooms in Gloucestershire",
+    "description": "A Gloucestershire based plumbing and maintenance business with over 25 years’ experience: plumbing repairs, leaks, bathrooms, wet rooms and heating."
+  },
+  "hero": {
+    "eyebrow": "Newent · Gloucestershire",
+    "h1": "Plumbing and bathrooms,",
+    "h1_accent": "done to a high standard.",
+    "lead": "We are a Gloucestershire based business, with over 25 years’ experience, and an excellent reputation in all areas of Plumbing and Maintenance.",
+    "image": "https://images.unsplash.com/photo-1696987007764-7f8b85dd3033?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Bathroom with two sinks and a walk-in shower"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Over 25 years’ experience",
+    "Gloucestershire based",
+    "Full written quotations"
+  ],
+  "marquee": [
+    "Taps",
+    "Showers",
+    "Leak repairs",
+    "Blockages",
+    "Bathrooms",
+    "Wet rooms",
+    "Tiling",
+    "Shower panels",
+    "Radiators",
+    "Unvented cylinders",
+    "Water softeners",
+    "Emergency plumbing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "All plumbing works,",
+      "big and small."
+    ],
+    "intro": "We undertake all plumbing works, from the replacement of taps and showers to trace, access and repair of leaks and blockages.",
+    "items": [
+      {
+        "title": "Plumbing repairs",
+        "text": "Taps, showers, leaks and blockages traced, accessed and repaired.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "We design and install bathrooms and complete the look with shower panel or tiles to suit you.",
+        "icon": "drop"
+      },
+      {
+        "title": "Wet rooms & accessible bathrooms",
+        "text": "Wet rooms, and accessible bathrooms and showers.",
+        "icon": "check"
+      },
+      {
+        "title": "Heating",
+        "text": "Heating system installation and radiators.",
+        "icon": "flame"
+      },
+      {
+        "title": "Cylinders & softeners",
+        "text": "Unvented cylinder installation and maintenance, and water softeners.",
+        "icon": "shield"
+      },
+      {
+        "title": "Emergency plumbing",
+        "text": "Emergency plumbing services.",
+        "icon": "clock"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Martin and his team provided a first class service, replacing all radiators in our home. We are delighted 🤩 Audrey was extremely helpful and kept us fully updated leading up to the job. The pipe work is so neat and the new radiators look fabulous - exceeded expectations - thank you.",
+        "who": "Customer in Gloucestershire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Brilliant from start to finish. Excellent front desk experience from the administrator (Audrey) who is an expert in customer relations, right through installation (thanks Andy!), to invoicing. Completely reliable, punctual and experts in their field, great value for money too. A pleasure to employ!",
+        "who": "Customer in Gloucestershire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Plumbing repair",
+        "wrench"
+      ],
+      [
+        "Bathroom",
+        "drop"
+      ],
+      [
+        "Wet room",
+        "check"
+      ],
+      [
+        "Heating / radiators",
+        "flame"
+      ],
+      [
+        "Leak or blockage",
+        "search"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. MTN Property Solutions Group is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you give written quotes?",
+      "a": "Yes. We will happily provide you with a full written quotation of works required and liaise with you throughout to ensure that all work meets with your requirements."
+    },
+    {
+      "q": "How much experience do you have?",
+      "a": "We are a Gloucestershire based business with over 25 years’ experience."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07745 308648. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a plumber?"
+  },
+  "areas": [
+    "Newent",
+    "Gloucestershire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@claybanks?utm_source=simonrobert_web_design&utm_medium=referral\">Clay Banks</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}
