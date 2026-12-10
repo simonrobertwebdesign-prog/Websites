@@ -1,0 +1,190 @@
+{
+  "slug": "ft-gearing",
+  "mode": "preview",
+  "accent": "#2F6B3A",
+  "business": {
+    "name": "FT Gearing Landscape Services",
+    "short": "FT Gearing",
+    "sub": "Landscaping & Gardens",
+    "logo_icon": "leaf",
+    "trade": "Landscapers",
+    "town": "Stevenage",
+    "county": "Hertfordshire",
+    "phone": "01438 369321",
+    "phone_tel": "01438369321",
+    "email": "sales@ft-gearing.co.uk",
+    "hours": "",
+    "company_line": "F. T. Gearing Landscape Services Limited · Company no. 01280116"
+  },
+  "seo": {
+    "title": "FT Gearing Landscape Services – Landscaping in Stevenage, Hertfordshire",
+    "description": "A family run landscape business established in 1961: garden maintenance, landscaping, fencing, patios, driveways and tree work across Herts, Beds and Cambs."
+  },
+  "hero": {
+    "eyebrow": "Stevenage · Hertfordshire",
+    "h1": "Landscaping and gardens,",
+    "h1_accent": "family run since 1961.",
+    "lead": "Gearing Landscape Services is an established, family run local business, providing a full range of hard and soft all-year-round landscaping services.",
+    "image": "https://images.unsplash.com/photo-1711098256574-7b497260cdc9?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Landscaped garden patio with furniture and plants"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family run since 1961",
+    "ISO 9001 & 14001 certified",
+    "Domestic & commercial"
+  ],
+  "marquee": [
+    "Garden maintenance",
+    "Garden clearance",
+    "Turfing",
+    "Fencing",
+    "Sheds",
+    "Pergolas",
+    "Summer-houses",
+    "Driveways",
+    "Patios",
+    "Concrete bases",
+    "Stump grinding",
+    "Tree work"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Hard and soft landscaping,",
+      "all year round."
+    ],
+    "intro": "From garden maintenance and clearance to new patios, driveways and fencing, we take on projects however small or large.",
+    "items": [
+      {
+        "title": "Garden maintenance",
+        "text": "Hedge trimming, grass cutting, lawn care, weed control and shrub planting.",
+        "icon": "leaf"
+      },
+      {
+        "title": "Patios & driveways",
+        "text": "Patios, driveways, paths, steps and concrete bases.",
+        "icon": "board"
+      },
+      {
+        "title": "Fencing & garden buildings",
+        "text": "Fencing, sheds, pergolas and summer-houses.",
+        "icon": "house"
+      },
+      {
+        "title": "Turfing & clearance",
+        "text": "Garden clearance, turfing and seeding.",
+        "icon": "check"
+      },
+      {
+        "title": "Tree work",
+        "text": "Tree removal, reductions, thinning, planting and stump grinding.",
+        "icon": "scissors"
+      },
+      {
+        "title": "Commercial grounds",
+        "text": "Grounds maintenance for commercial sites, hotel and housing association estates and schools.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "F T Gearing have done an excellent job of replacing a very dilapidated fence. The whole job was done in a very professional way all the way from responding promptly to my initial contact, coming to see the job, the quotation and the men turning up on time and thoroughly cleaning up afterwards. … The new fence is neat and looks good. …",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "I really appreciated how from the moment we met to quote, to the moment the work was completed I felt that the only thing that mattered was doing a good job that met my needs.",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "FT Gearing Landscape Services Ltd have given us a beautiful patio, very attractive paving and two large steps - one outside our living room and one outside our music room. … We would certainly employ FT Gearing Landscape Services Ltd again. They did excellent work - with promptness, politeness and efficiency.",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Garden maintenance",
+        "leaf"
+      ],
+      [
+        "Patio or driveway",
+        "board"
+      ],
+      [
+        "Fencing",
+        "house"
+      ],
+      [
+        "Turfing",
+        "check"
+      ],
+      [
+        "Tree work",
+        "scissors"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. FT Gearing Landscape Services is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "How long have you been going?",
+      "a": "Gearing Landscape Services is a family owned business established in 1961."
+    },
+    {
+      "q": "Who do you work for?",
+      "a": "Our customers include domestic customers as well as local businesses, business parks, local authorities, hotels, housing associations, care homes and schools."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01438 369321 to discuss your project and arrange a free no obligation quote."
+    }
+  ],
+  "cta": {
+    "heading": "Planning work in your garden?"
+  },
+  "areas": [
+    "Stevenage",
+    "Hertfordshire",
+    "Bedfordshire",
+    "Cambridgeshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@elise_flauntdigital?utm_source=simonrobert_web_design&utm_medium=referral\">Elise Brown</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

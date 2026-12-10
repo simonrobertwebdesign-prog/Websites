@@ -1,0 +1,192 @@
+{
+  "slug": "j-child-plumbing",
+  "mode": "preview",
+  "accent": "#1D5C8C",
+  "business": {
+    "name": "J Child Plumbing",
+    "short": "J Child",
+    "sub": "Plumbing, Heating & Gas",
+    "logo_icon": "flame",
+    "trade": "Plumbers & heating engineers",
+    "town": "Renhold",
+    "county": "Bedfordshire",
+    "phone": "01462 413413",
+    "phone_tel": "01462413413",
+    "email": "info@jchildplumbing.co.uk",
+    "hours": "",
+    "company_line": "J Child Mechanical Plumbing Gas Ltd · Company no. 09024745"
+  },
+  "seo": {
+    "title": "J Child Plumbing – Plumbing, Heating & Gas in Bedford",
+    "description": "Gas Safe registered plumbing and heating engineers based in Renhold, looking after homes and businesses across Bedford, Milton Keynes and the surrounding towns since 2000."
+  },
+  "hero": {
+    "eyebrow": "Renhold · Bedford",
+    "h1": "Plumbing and heating,",
+    "h1_accent": "done properly.",
+    "lead": "From a dripping tap to a full bathroom refit or a new boiler, our Gas Safe registered engineers handle every job with the same level of care, from our base in Renhold since 2000.",
+    "image": "https://images.unsplash.com/photo-1650551182991-b07558247564?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Heating pipes and valves in a plant room"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe registered (548390)",
+    "Since 2000",
+    "Domestic & commercial"
+  ],
+  "marquee": [
+    "Boiler replacement",
+    "Boiler servicing",
+    "Boiler repair",
+    "Central heating",
+    "Radiators",
+    "Underfloor heating",
+    "Air source heat pumps",
+    "Air conditioning",
+    "Bathrooms",
+    "Unvented cylinders",
+    "Water softeners",
+    "Plant rooms"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Plumbing and heating,",
+      "domestic and commercial."
+    ],
+    "intro": "Gas engineers and plumbers specialising in maintenance, servicing and construction of plumbing, heating, ventilation, gas and other mechanical services, at home and at work.",
+    "items": [
+      {
+        "title": "Boiler replacement",
+        "text": "Vaillant-approved boiler installations, with free estimates and no pressure sales.",
+        "icon": "flame"
+      },
+      {
+        "title": "Servicing & repairs",
+        "text": "Annual boiler servicing to keep your boiler running safely, plus boiler repairs.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Central heating & controls",
+        "text": "Smart thermostats, radiator upgrades and full heating system installations.",
+        "icon": "house"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Repairs, replacements, sealing and full bathroom refits handled in-house.",
+        "icon": "drop"
+      },
+      {
+        "title": "Heat pumps & underfloor heating",
+        "text": "Air source heat pump and underfloor heating design and installation.",
+        "icon": "leaf"
+      },
+      {
+        "title": "Air conditioning",
+        "text": "Servicing, repairs and new installations for homes and businesses.",
+        "icon": "sparkle"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "They're my go-to plumbers. They service my gas heating every year, and recently replaced my shower and kitchen tap. … They do the extra mile when necessary, staying on to sort out a problem. I have no hesitation in recommending them.",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "The team displayed excellent customer service and went the extra mile to get out to us and fix our heating and hot water issues knowing we had a new baby in the house too. … Prompt and efficient service. Thank you! Would highly recommend",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "The initial survey was informative and Alan and Mickey carried out a very professional job, seemingly never stopping for a break to get the work done to schedule (new boiler and radiators). … Definitely recommended.",
+        "who": "Customer in Bedford",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Boiler service",
+        "wrench"
+      ],
+      [
+        "Heating",
+        "house"
+      ],
+      [
+        "Bathroom",
+        "drop"
+      ],
+      [
+        "Air conditioning",
+        "sparkle"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. J Child is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you Gas Safe registered?",
+      "a": "Yes, our registration number is 548390. We are Domestic and Commercial Gas Safe registered."
+    },
+    {
+      "q": "Do you do commercial plumbing and heating?",
+      "a": "Yes. Alongside our domestic work we handle commercial plumbing and heating for pubs, offices, schools and care homes, with planned maintenance contracts and one-off jobs."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01462 413413, and we will get back to you with a free written estimate."
+    }
+  ],
+  "cta": {
+    "heading": "Need a plumber or heating engineer?"
+  },
+  "areas": [
+    "Bedford",
+    "Milton Keynes",
+    "Stevenage",
+    "Hitchin",
+    "Letchworth Garden City",
+    "Cambridge"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@tinkerman?utm_source=simonrobert_web_design&utm_medium=referral\">Immo Wegmann</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

@@ -1,0 +1,191 @@
+{
+  "slug": "agl-upvc-sprayers",
+  "mode": "preview",
+  "accent": "#3D4A5C",
+  "business": {
+    "name": "AGL uPVC Sprayers",
+    "short": "AGL",
+    "sub": "uPVC Spraying",
+    "logo_icon": "brush",
+    "trade": "uPVC sprayers",
+    "town": "Stevenage",
+    "county": "Hertfordshire",
+    "phone": "01438 487101",
+    "phone_tel": "01438487101",
+    "email": "upvc@aglupvc.co.uk",
+    "hours": "",
+    "company_line": "AGL uPVC Sprayers Limited · Company no. 10703735"
+  },
+  "seo": {
+    "title": "AGL uPVC Sprayers – uPVC Spraying in Stevenage & Hertfordshire",
+    "description": "Family run uPVC spraying for windows, doors, fascias, soffits, guttering, cladding and garage doors, based in Stevenage and Hitchin."
+  },
+  "hero": {
+    "eyebrow": "Stevenage & Hitchin · Hertfordshire",
+    "h1": "uPVC spraying with a durable,",
+    "h1_accent": "factory like finish.",
+    "lead": "We spray uPVC windows, doors, fascias, soffits, guttering, cladding, bifold doors and garage doors, with colours matched to Farrow & Ball, Dulux and RAL ranges.",
+    "image": "https://images.unsplash.com/photo-1560184897-ae75f418493e?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "House porch with a black front door"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family run, founded in 2010",
+    "TrustMark member",
+    "No subcontractors"
+  ],
+  "marquee": [
+    "uPVC windows",
+    "Front doors",
+    "Bifold doors",
+    "Garage doors",
+    "Fascias",
+    "Soffits",
+    "Guttering",
+    "Cladding",
+    "Colour matching",
+    "Roofline",
+    "Flooring",
+    "Refurbishment"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "A new colour,",
+      "without new windows."
+    ],
+    "intro": "AGL uPVC Sprayers provide property refurbishment services to homeowners: uPVC spraying, roof line supply and installation, flooring, and general refurbishment and building works.",
+    "items": [
+      {
+        "title": "Windows & doors",
+        "text": "uPVC windows, front doors and bifold doors sprayed to a durable, factory like finish.",
+        "icon": "brush"
+      },
+      {
+        "title": "Garage doors",
+        "text": "Garage doors sprayed to a new colour.",
+        "icon": "car"
+      },
+      {
+        "title": "Roofline spraying",
+        "text": "Fascias, soffits, guttering and cladding sprayed to match.",
+        "icon": "roof"
+      },
+      {
+        "title": "Colour matching",
+        "text": "Colours matched to a wide range of manufacturers, including Farrow & Ball, Dulux and RAL.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Roofline fitting",
+        "text": "Supply and installation of fascias, soffits and guttering in various colours and styles.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Flooring",
+        "text": "Supply and fitting of LVT, carpet, carpet tiles, wood, laminate and vinyl flooring.",
+        "icon": "board"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Absolutely brilliant service and I couldn’t be happier with the finished result. We have had our front door, garage door and meter box sprayed and they all look amazing — such a transformation. … I would 100% use them again and wouldn’t hesitate to recommend them to anyone looking to have their UPVC sprayed.",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "We had two first-floor white UPVC windows that didn't match the new anthracite origin bi-fold doors on the ground floor. AGL did a fantastic job spray painting the frames - a complete transformation - it's incredible! The guys on the job were really efficient and AGL provided a professional, friendly service all round. Highly recommended.",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Excellent job completed on my UPvc door. The colour was matched perfectly and the work was quick, efficient and tidy with good consideration to my property.",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Windows",
+        "brush"
+      ],
+      [
+        "Front door",
+        "house"
+      ],
+      [
+        "Garage door",
+        "car"
+      ],
+      [
+        "Roofline",
+        "roof"
+      ],
+      [
+        "Flooring",
+        "board"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. AGL uPVC Sprayers is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "What colours can you do?",
+      "a": "Colours can be matched to a wide range of manufacturers, including Farrow & Ball, Dulux and RAL colour ranges."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We are based in Stevenage & Hitchin, covering Hertfordshire, Cambridgeshire, parts of Essex, parts of Bedfordshire and the surrounding areas & villages."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01438 487101. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Want a new colour for your windows or doors?"
+  },
+  "areas": [
+    "Stevenage",
+    "Hitchin",
+    "Hertfordshire",
+    "Cambridgeshire",
+    "Bedfordshire",
+    "Essex"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@fromitaly?utm_source=simonrobert_web_design&utm_medium=referral\">Francesca Tosolini</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

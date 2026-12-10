@@ -1,0 +1,189 @@
+{
+  "slug": "wtf-electrical",
+  "mode": "preview",
+  "accent": "#C2410C",
+  "business": {
+    "name": "WTF Electrical Services",
+    "short": "WTF Electrical",
+    "sub": "Electrical Services",
+    "logo_icon": "bolt",
+    "trade": "Electricians",
+    "town": "Southampton",
+    "county": "Hampshire",
+    "phone": "023 8030 8683",
+    "phone_tel": "02380308683",
+    "email": "hello@wtfelectrical.com",
+    "hours": "",
+    "company_line": "WTF Electrical Services Ltd · Company no. 13396193"
+  },
+  "seo": {
+    "title": "WTF Electrical Services – Electrician in Southampton & the New Forest",
+    "description": "A local family business serving the New Forest, Southampton and Hampshire. NICEIC Approved Contractor, Which? Trusted Trader and TrustMark accredited."
+  },
+  "hero": {
+    "eyebrow": "Southampton · New Forest · Hampshire",
+    "h1": "Straight talking solutions,",
+    "h1_accent": "no jargon.",
+    "lead": "WTF Electrical Services Ltd is a local family business founded in 2021, serving the New Forest, Southampton and Hampshire, for private and business customers alike.",
+    "image": "https://images.unsplash.com/photo-1758101755915-462eddc23f57?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Electrician testing an electrical panel with a multimeter"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "NICEIC Approved Contractor",
+    "TrustMark accredited",
+    "ECA Member"
+  ],
+  "marquee": [
+    "Rewires",
+    "New circuits",
+    "Fuse boards",
+    "Fault finding",
+    "EICRs",
+    "Landlord certificates",
+    "Electric showers",
+    "Outdoor wiring",
+    "Outdoor lighting",
+    "CCTV",
+    "PAT testing",
+    "Emergency lighting"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Anything electrical,",
+      "done right."
+    ],
+    "intro": "Straight talking advice and the right solution at a competitive price to suit your budget.",
+    "items": [
+      {
+        "title": "Installations & new circuits",
+        "text": "From simple like-for-like replacements to new circuits.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Rewires & fuse boards",
+        "text": "Rewires and fuse board upgrades.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Fault finding",
+        "text": "Tracking down and fixing those nuisance problems.",
+        "icon": "search"
+      },
+      {
+        "title": "Inspections & EICRs",
+        "text": "Periodic inspections, EICRs and landlord safety certificates.",
+        "icon": "shield"
+      },
+      {
+        "title": "Outdoor electrics",
+        "text": "Outdoor wiring, sockets and lighting.",
+        "icon": "bulb"
+      },
+      {
+        "title": "CCTV & testing",
+        "text": "CCTV, PAT testing and emergency lighting.",
+        "icon": "check"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Danny came when he said he would, equipped to do the work, which was done to our satisfaction. He was pleasant and tidied up after himself. … He did not push us to spend money unnecessarily.",
+        "who": "Customer in Southampton",
+        "label": "Which? review"
+      },
+      {
+        "text": "Danny went above and beyond to accommodate my requests - from the big jobs to the little - as he performed an EICR and various electrical jobs around the home. He was punctual and communicated throughout in a friendly and extremely clear way, both in person and via email. … We highly recommend Danny.",
+        "who": "Customer in Hampshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Danny was polite, very professional arrived when he said he would and always thoroughly explained what he needed to do to complete the necessary electrical repairs. We would not hesitate in thoroughly recommending him.",
+        "who": "Customer in Southampton",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Installation",
+        "bolt"
+      ],
+      [
+        "Rewire / fuse board",
+        "wrench"
+      ],
+      [
+        "Fault finding",
+        "search"
+      ],
+      [
+        "EICR",
+        "shield"
+      ],
+      [
+        "Outdoor",
+        "bulb"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. WTF Electrical Services is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you qualified?",
+      "a": "Yes. I am City and Guilds qualified to Level 3 NVQ with ongoing CPD training, and a regularly assessed NICEIC Approved Contractor/Domestic Installer, so I can notify Part P building control on my work."
+    },
+    {
+      "q": "Do you offer a warranty?",
+      "a": "Yes. We offer a two-year non-insurance backed no quibble warranty on installations and supplied non consumable parts."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 023 8030 8683. We offer free, no obligation surveys and advice for quotations."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician?"
+  },
+  "areas": [
+    "Southampton",
+    "New Forest",
+    "Hampshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@toolmash?utm_source=simonrobert_web_design&utm_medium=referral\">Toolmash Expo</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

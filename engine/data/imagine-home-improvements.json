@@ -1,0 +1,188 @@
+{
+  "slug": "imagine-home-improvements",
+  "mode": "preview",
+  "accent": "#5B3C88",
+  "business": {
+    "name": "Imagine Home Improvements",
+    "short": "Imagine",
+    "sub": "Windows, Doors & Home Improvements",
+    "logo_icon": "house",
+    "trade": "Windows, doors & home improvements",
+    "town": "Southampton",
+    "county": "Hampshire",
+    "phone": "07570 150663",
+    "phone_tel": "07570150663",
+    "email": "imaginehomeimprovements@outlook.com",
+    "hours": "",
+    "company_line": "Imagine Home Improvements Ltd · Company no. 11632700"
+  },
+  "seo": {
+    "title": "Imagine Home Improvements – Windows, Doors & Bathrooms in Southampton",
+    "description": "A family-run business founded by cousins Brad and Jay: windows, doors, conservatories, fascias, bathrooms and building works across Hampshire."
+  },
+  "hero": {
+    "eyebrow": "Southampton · Hampshire",
+    "h1": "Quality you deserve,",
+    "h1_accent": "dependability you can count on.",
+    "lead": "A family-run business founded by cousins Brad and Jay, with over 40 years of combined experience in the window and building industry.",
+    "image": "https://images.unsplash.com/photo-1566664981274-ef2008590fe5?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Doorway into a garden conservatory"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family-run business",
+    "A* rated glass as standard",
+    "We cover all of Hampshire"
+  ],
+  "marquee": [
+    "Windows",
+    "Doors",
+    "Bi-fold doors",
+    "Composite doors",
+    "Conservatories",
+    "Conservatory roofs",
+    "Fascias & soffits",
+    "Guttering",
+    "Cladding",
+    "Decking",
+    "Bathrooms",
+    "Building works"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Windows, doors",
+      "and so much more."
+    ],
+    "intro": "From start to finish, we take pride in delivering the highest standards of craftsmanship and reliability, on projects large or small.",
+    "items": [
+      {
+        "title": "Windows",
+        "text": "Design, supply and fit of windows, bay windows and vertical sliders, double and triple glazed.",
+        "icon": "check"
+      },
+      {
+        "title": "Doors",
+        "text": "Composite and uPVC doors, French doors, sliding patio doors and bespoke bi-fold doors.",
+        "icon": "house"
+      },
+      {
+        "title": "Conservatories",
+        "text": "Bespoke conservatories designed and built to fit your exact requirements, and roof conversions.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Fascias, soffits & gutters",
+        "text": "Fascias, soffits, guttering and cladding.",
+        "icon": "roof"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "A complete bespoke service to help you have the beautiful bathroom you’ve always wanted.",
+        "icon": "drop"
+      },
+      {
+        "title": "Building works",
+        "text": "Building works, decking and balustrades.",
+        "icon": "hammer"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Recently had 6 windows & our front door replaced by Brad & Jay. They were brilliant from start to finish, very professional, rectified product issues we hadn't even noticed, completed the job to a high standard within the time frame & budget agreed.",
+        "who": "Customer in Southampton",
+        "label": "Which? review"
+      },
+      {
+        "text": "Imagine Homes have built us a bathroom which is better than we could have ever imagined! Jay and Brad and their team, are all highly skilled professionals who produce high quality workmanship. … They are tidy, friendly, respectful and honest and keep you well informed at all stages of the project. …",
+        "who": "Customer in Southampton",
+        "label": "Which? review"
+      },
+      {
+        "text": "New patio door and Windows installed and old defective ones removed Very helpful with guiding us through choice of replacement Excellent work carried out and Very diligent clearing up afterwards Very competitive price Very courteous Would highly recommend",
+        "who": "Customer in Southampton",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Windows",
+        "check"
+      ],
+      [
+        "Doors",
+        "house"
+      ],
+      [
+        "Conservatory",
+        "sparkle"
+      ],
+      [
+        "Fascias & gutters",
+        "roof"
+      ],
+      [
+        "Bathroom",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Imagine Home Improvements is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Who runs the business?",
+      "a": "Imagine Home Improvements is a family-run business founded by cousins Brad and Jay, with over 40 years of combined experience in the window and building industry."
+    },
+    {
+      "q": "What glass do you use?",
+      "a": "We always use A* rated glass as standard, for energy efficiency and durability."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07570 150663 for a free quote. We cover all areas within Hampshire."
+    }
+  ],
+  "cta": {
+    "heading": "Thinking about new windows or doors?"
+  },
+  "areas": [
+    "Southampton",
+    "Hampshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@bel2000a?utm_source=simonrobert_web_design&utm_medium=referral\">Belinda Fewings</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

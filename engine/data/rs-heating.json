@@ -1,0 +1,190 @@
+{
+  "slug": "rs-heating",
+  "mode": "preview",
+  "accent": "#B4441E",
+  "business": {
+    "name": "RS Heating",
+    "short": "RS Heating",
+    "sub": "Heating & Plumbing",
+    "logo_icon": "flame",
+    "trade": "Heating engineers",
+    "town": "Ware",
+    "county": "Hertfordshire",
+    "phone": "01920 460250",
+    "phone_tel": "01920460250",
+    "email": "office@rsheatingltd.com",
+    "hours": "",
+    "company_line": "RS Heating Ltd · Company no. 06538582"
+  },
+  "seo": {
+    "title": "RS Heating – Boilers & Central Heating in Ware, Hertfordshire",
+    "description": "A family run business with 30 years heating and plumbing experience. Level 3 accredited Worcester installers with Gas Safe registered engineers, based in Herts."
+  },
+  "hero": {
+    "eyebrow": "Ware · Hertfordshire",
+    "h1": "Heating and plumbing,",
+    "h1_accent": "with a personal service.",
+    "lead": "A family run business with 30 years heating and plumbing experience behind us, offering a bespoke service tailored to your home and workmanship you can rely on.",
+    "image": "https://images.unsplash.com/photo-1658758904121-ee49fc5e205c?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Close-up of heating pipework and controls"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Worcester accredited installer",
+    "Gas Safe registered engineers",
+    "Interest free finance available"
+  ],
+  "marquee": [
+    "New boilers",
+    "Boiler servicing",
+    "Boiler repairs",
+    "Central heating",
+    "Radiators",
+    "Heating controls",
+    "Power flushing",
+    "Underfloor heating",
+    "Unvented cylinders",
+    "Water softeners",
+    "Immersion heaters",
+    "Gas safety checks"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Quality heating services",
+      "across Hertfordshire."
+    ],
+    "intro": "We cater to all domestic and business customers’ central heating systems and gas services requirements.",
+    "items": [
+      {
+        "title": "Boiler installations",
+        "text": "Modern condensing boilers from Worcester Bosch, with a free home survey and a bespoke quote.",
+        "icon": "flame"
+      },
+      {
+        "title": "Servicing & repairs",
+        "text": "Boiler servicing and repairs by Gas Safe registered engineers.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Central heating",
+        "text": "Central heating installation and servicing, radiators and power flushing.",
+        "icon": "house"
+      },
+      {
+        "title": "Heating controls",
+        "text": "Worcester accredited wireless heating controls.",
+        "icon": "bulb"
+      },
+      {
+        "title": "Hot water",
+        "text": "Unvented cylinders, immersion heaters and water softeners.",
+        "icon": "drop"
+      },
+      {
+        "title": "Gas safety",
+        "text": "Gas safety testing and inspection.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Have used RS Heating several times over the last seven years (boiler replacement and servicing, general repairs, and more recently a HWC replacement from a vented to an unvented system. Scott and the team have always delivered high-quality work at a competitive price, plus they are very reliable. I wouldn't use anyone else.",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "New boiler fit. Scott responded quickly with a visit then produced an accurate quote. The job went well on the day, and the work was completed as promised within the day. All very neat and all packaging etc. was removed from the flat at the end. Good support from the office as well. Very happy with the whole process.",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "… My old boiler completely broke down and RS were able to bring the work forward at very short notice, so I was only without heat for two days. An excellent job, carried out with the minimum of disruption, by a very pleasant engineer. The office is easy to contact and everyone has been very helpful.",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "New boiler",
+        "flame"
+      ],
+      [
+        "Boiler service",
+        "wrench"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Hot water",
+        "drop"
+      ],
+      [
+        "Gas safety",
+        "shield"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. RS Heating is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Can I spread the cost of a new boiler?",
+      "a": "Yes. 0% interest free credit is available on selected Worcester Bosch boilers."
+    },
+    {
+      "q": "Are you accredited?",
+      "a": "Yes. We are level 3 accredited Worcester installers, and our engineers are Gas Safe registered."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01920 460250. A Gas Safe accredited engineer will survey your home and provide a bespoke quote."
+    }
+  ],
+  "cta": {
+    "heading": "Looking for a new boiler?"
+  },
+  "areas": [
+    "Ware",
+    "Welwyn",
+    "Broxbourne",
+    "Hertfordshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@tinkerman?utm_source=simonrobert_web_design&utm_medium=referral\">Immo Wegmann</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

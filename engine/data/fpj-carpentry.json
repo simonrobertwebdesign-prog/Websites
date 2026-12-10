@@ -1,0 +1,189 @@
+{
+  "slug": "fpj-carpentry",
+  "mode": "preview",
+  "accent": "#8A5A2B",
+  "business": {
+    "name": "FPJ Carpentry",
+    "short": "FPJ",
+    "sub": "Carpentry & Building",
+    "logo_icon": "hammer",
+    "trade": "Carpenters & builders",
+    "town": "Waterlooville",
+    "county": "Hampshire",
+    "phone": "07966 458816",
+    "phone_tel": "07966458816",
+    "email": "paul@fpjcarpentry.co.uk",
+    "hours": "",
+    "company_line": "FPJ Carpentry Limited · Company no. 08437127"
+  },
+  "seo": {
+    "title": "FPJ Carpentry – Carpentry & Building in Waterlooville, Hampshire",
+    "description": "A family owned carpentry and building business, completing projects throughout Hampshire and the South West, from bespoke carpentry to kitchens and loft conversions."
+  },
+  "hero": {
+    "eyebrow": "Waterlooville · Hampshire",
+    "h1": "Bespoke carpentry",
+    "h1_accent": "and building work.",
+    "lead": "As a family owned limited company of over 40 years, our focus on quality and service has seen our business thrive and grow, solely through recommendation.",
+    "image": "https://images.unsplash.com/photo-1659930087003-2d64e33181f7?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Carpenter marking a line on a wooden board"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family owned",
+    "Level 3 NVQ in carpentry & joinery",
+    "Free quotes"
+  ],
+  "marquee": [
+    "Carpentry",
+    "Joinery",
+    "Fitted wardrobes",
+    "Doors",
+    "Kitchens",
+    "Loft conversions",
+    "Extensions",
+    "Porches",
+    "Garage conversions",
+    "Conservatories",
+    "Roofing",
+    "Double glazing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "All aspects of building",
+      "and carpentry."
+    ],
+    "intro": "We have completed countless projects throughout Hampshire and the South West, and we put dedication and passion into our work every day.",
+    "items": [
+      {
+        "title": "Carpentry & joinery",
+        "text": "All carpentry to a high standard, from bespoke wardrobes to new doors.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Kitchens",
+        "text": "Kitchen design, installation, worktops and tiling.",
+        "icon": "board"
+      },
+      {
+        "title": "Conversions & extensions",
+        "text": "Loft conversions, garage conversions, extensions and porches.",
+        "icon": "house"
+      },
+      {
+        "title": "Conservatories",
+        "text": "Conservatory repairs, maintenance and roof replacement.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Roofing & double glazing",
+        "text": "Roofing, warm roofs, and double glazing installation and repairs.",
+        "icon": "roof"
+      },
+      {
+        "title": "Bedrooms & bathrooms",
+        "text": "Fitted bedrooms and wardrobes, and bathroom installation.",
+        "icon": "drop"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "I was a little worried when I placed the order with FPJ without ever having met him. But he turned up as agreed and the Howdens units were delivered as promised. Paul and his colleague George then put in four days hard work and the result is stunning. They were punctual, polite and helpful. …",
+        "who": "Which? Trusted Traders customer",
+        "label": "Which? review"
+      },
+      {
+        "text": "Paul installed 2 Velux windows for us. The work was carried out very professionally and on time. Both he and Harrison were very pleasant and gave us confidence that we had made the right choices of windows for the rooms. …",
+        "who": "John in Hampshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Work done excellent. Complete re-roofing in two days. Flexible due to weather conditions. Comment from neighbour \"Looks like a new Conservatory\"",
+        "who": "Richard - Customer in Hampshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Carpentry",
+        "hammer"
+      ],
+      [
+        "Kitchen",
+        "board"
+      ],
+      [
+        "Conversion",
+        "house"
+      ],
+      [
+        "Conservatory",
+        "sparkle"
+      ],
+      [
+        "Roofing",
+        "roof"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. FPJ Carpentry is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "How long have you been going?",
+      "a": "We are a family owned limited company of over 40 years, and the business has grown solely through recommendation and a very loyal client base."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We have completed countless projects throughout Hampshire and the South West."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07966 458816 for a free quote."
+    }
+  ],
+  "cta": {
+    "heading": "Planning some carpentry or building work?"
+  },
+  "areas": [
+    "Waterlooville",
+    "Hampshire",
+    "South West"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@craftkitties?utm_source=simonrobert_web_design&utm_medium=referral\">Craft Kitties</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

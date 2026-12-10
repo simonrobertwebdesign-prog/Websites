@@ -1,0 +1,192 @@
+{
+  "slug": "silver-sparks",
+  "mode": "preview",
+  "accent": "#475569",
+  "business": {
+    "name": "Silver Sparks",
+    "short": "Silver Sparks",
+    "sub": "Electrical Engineers",
+    "logo_icon": "bolt",
+    "trade": "Electricians",
+    "town": "New Milton",
+    "county": "Hampshire",
+    "phone": "01425 620243",
+    "phone_tel": "01425620243",
+    "email": "phil@silversparks.net",
+    "hours": "",
+    "company_line": "Silver Sparks Ltd · Company no. 06470149"
+  },
+  "seo": {
+    "title": "Silver Sparks – Electricians in New Milton & the New Forest",
+    "description": "A local family business, established in 2002 and NICEIC Approved, covering the New Forest, south Hampshire and the eastern edge of Dorset."
+  },
+  "hero": {
+    "eyebrow": "New Milton · New Forest",
+    "h1": "Everything electrical,",
+    "h1_accent": "from a socket to a rewire.",
+    "lead": "We are a local family business serving the New Forest, Christchurch and Lymington areas, offering everything electrical from a new socket or light fitting to a complete rewire.",
+    "image": "https://images.unsplash.com/photo-1660330589693-99889d60181e?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Electrician working on an electrical panel"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "NICEIC Approved",
+    "Established in 2002",
+    "TrustMark registered"
+  ],
+  "marquee": [
+    "Rewires",
+    "Fuse boards",
+    "Sockets",
+    "Lighting",
+    "Electric showers",
+    "EICRs",
+    "Landlord certificates",
+    "Outdoor wiring",
+    "Underfloor heating",
+    "Storage heaters",
+    "Electrical heating",
+    "Emergency call-outs"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Electrical work",
+      "for the New Forest."
+    ],
+    "intro": "Our goal is to provide you with the best service and installation of electrical services, and to build long term relationships with our clients.",
+    "items": [
+      {
+        "title": "Electrical installations",
+        "text": "A full range of electrical installations, including rewires, lighting and fuse boards.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Electrical inspections",
+        "text": "EICRs for commercial and domestic customers, and landlord safety certificates.",
+        "icon": "search"
+      },
+      {
+        "title": "Heating & hot water",
+        "text": "Installation and repair of electrical heating, including underfloor heating and storage heaters.",
+        "icon": "flame"
+      },
+      {
+        "title": "Repairs",
+        "text": "Electrical repairs and emergency call-outs.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Outdoor electrics",
+        "text": "Outdoor wiring and lighting.",
+        "icon": "bulb"
+      },
+      {
+        "title": "Electric showers",
+        "text": "Electric shower installation.",
+        "icon": "drop"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We asked Phil to fit new kitchen downlighters as the ones we had were not working at all well. Shortly before he was due to attend the outside PIR lights came on permanently and we asked him to deal with this as well. This was not a problem for him and both jobs were completed on the same day. We found him easy to speak to and obviously capable and competent.",
+        "who": "Customer in Hampshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Had excellent service by Phil. We had a light moved and socket moved out the way for new doors and windows and also had 4 lights exchanged for new ones. Phil was very accommodating as we needed a few visits to get the work done. Always timely and kept me updated throughout. Would highly recommend. Thanks again.",
+        "who": "Customer in Hampshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "… We have used Phil on a number of occasions, at two of our homes, and as usual he was efficient, tidy, thorough, polite and reasonably priced. All done promptly and to our satisfaction.",
+        "who": "Customer in Hampshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Installation",
+        "bolt"
+      ],
+      [
+        "Inspection / EICR",
+        "search"
+      ],
+      [
+        "Heating",
+        "flame"
+      ],
+      [
+        "Repair",
+        "wrench"
+      ],
+      [
+        "Outdoor",
+        "bulb"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Silver Sparks is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We cover the New Forest area, south Hampshire, and the eastern edge of Dorset, including Christchurch and Lymington."
+    },
+    {
+      "q": "Are you accredited?",
+      "a": "Yes. We are NICEIC Approved, a Which? Trusted Trader and TrustMark registered."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01425 620243. We offer free advice and surveys for quotations."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician in the New Forest?"
+  },
+  "areas": [
+    "New Milton",
+    "New Forest",
+    "Christchurch",
+    "Lymington",
+    "South Hampshire",
+    "East Dorset"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@razesolar?utm_source=simonrobert_web_design&utm_medium=referral\">Raze Solar</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

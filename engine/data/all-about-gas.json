@@ -1,0 +1,190 @@
+{
+  "slug": "all-about-gas",
+  "mode": "preview",
+  "accent": "#1E3A8A",
+  "business": {
+    "name": "All About Gas",
+    "short": "All About Gas",
+    "sub": "Gas, Heating & Plumbing",
+    "logo_icon": "flame",
+    "trade": "Gas, heating & plumbing engineers",
+    "town": "Havant",
+    "county": "Hampshire",
+    "phone": "07834 069488",
+    "phone_tel": "07834069488",
+    "email": "admin@allaboutgas.uk.com",
+    "hours": "",
+    "company_line": "All About Gas, Heating And Plumbing Services Limited · Company no. 06304205"
+  },
+  "seo": {
+    "title": "All About Gas – Heating & Plumbing in Havant, Hampshire",
+    "description": "Over 30 years' experience in the gas and plumbing industry, working in domestic and commercial premises across Portsmouth, Hampshire, West Sussex and Surrey."
+  },
+  "hero": {
+    "eyebrow": "Havant · Hampshire",
+    "h1": "Gas, heating and plumbing,",
+    "h1_accent": "done reliably.",
+    "lead": "All About Gas, Heating and Plumbing Services Ltd have over 30 years' experience in the gas and plumbing industry, working in both domestic and commercial premises.",
+    "image": "https://images.unsplash.com/photo-1618840626133-54463084a141?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Close-up of metal pipework"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe registered (223016)",
+    "Vaillant & Worcester accredited",
+    "Since 2007"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler repairs",
+    "Boiler servicing",
+    "Central heating",
+    "Radiators",
+    "Gas safety checks",
+    "Gas cookers",
+    "Gas fires",
+    "Unvented cylinders",
+    "Power flushing",
+    "Emergency plumbing",
+    "Commercial heating"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Heating and plumbing,",
+      "home and business."
+    ],
+    "intro": "From emergency boiler breakdowns to complete system upgrades, for homes and commercial premises.",
+    "items": [
+      {
+        "title": "Boiler installations",
+        "text": "New boilers fitted by Vaillant and Worcester accredited installers.",
+        "icon": "flame"
+      },
+      {
+        "title": "Repairs & servicing",
+        "text": "Boiler repairs and servicing to keep your heating running safely.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Central heating & hot water",
+        "text": "Central heating and hot water repairs, radiators and unvented cylinders.",
+        "icon": "house"
+      },
+      {
+        "title": "Gas safety checks",
+        "text": "Gas safety testing and inspection, including gas cookers and gas fires.",
+        "icon": "shield"
+      },
+      {
+        "title": "Power flushing",
+        "text": "Power flushing and descaling for your heating system.",
+        "icon": "drop"
+      },
+      {
+        "title": "Commercial heating",
+        "text": "Commercial boiler services and industrial heating.",
+        "icon": "check"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Just used them for a couple of plumbing jobs and as usual a very good service. I have used them in the past to service my boiler and other heating jobs as well. Appointments always kept, technicians certainly know their stuff, and the work is done to a high standard. Would certainly recommend!",
+        "who": "Customer in Hampshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Four old radiators were replaced & pipework adjusted, system refilled & checked. Engineer arrived promptly & worked quickly, tidied up & hoovered when done. Invoice was as agreed. Have used this firm several times, all their engineers are prompt, helpful and competent. Highly recommended.",
+        "who": "Customer in Hampshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "All About Gas is an outstanding company. They have been servicing my boiler and heating system for the last ten years and I have been hugely impressed with the service they provide. … In summary, I would not hesitate to recommend this company - their staff and the quality of their work is excellent.",
+        "who": "Customer in Portsmouth",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "New boiler",
+        "flame"
+      ],
+      [
+        "Boiler repair / service",
+        "wrench"
+      ],
+      [
+        "Heating",
+        "house"
+      ],
+      [
+        "Gas safety check",
+        "shield"
+      ],
+      [
+        "Plumbing",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. All About Gas is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "How long have you been going?",
+      "a": "All About Gas, Heating and Plumbing Services Ltd has been delivering heating and plumbing services since 2007, with over 30 years' experience in the gas and plumbing industry."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "Portsmouth, Hampshire, West Sussex and Surrey."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07834 069488. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a gas engineer?"
+  },
+  "areas": [
+    "Havant",
+    "Portsmouth",
+    "Hampshire",
+    "West Sussex",
+    "Surrey"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@tama66?utm_source=simonrobert_web_design&utm_medium=referral\">Peter Herrmann</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}
