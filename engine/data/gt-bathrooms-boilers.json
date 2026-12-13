@@ -1,0 +1,192 @@
+{
+  "slug": "gt-bathrooms-boilers",
+  "mode": "preview",
+  "accent": "#2F4858",
+  "business": {
+    "name": "GT Bathrooms & Boilers",
+    "short": "GT",
+    "sub": "Bathrooms & Boilers",
+    "logo_icon": "drop",
+    "trade": "Plumbing, heating & bathrooms",
+    "town": "Coalpit Heath",
+    "county": "Bristol",
+    "phone": "01454 527357",
+    "phone_tel": "01454527357",
+    "email": "info@gt-plumbing-heating.co.uk",
+    "hours": "",
+    "company_line": "GT Bathrooms & Boilers Limited · Company no. 11730601"
+  },
+  "seo": {
+    "title": "GT Bathrooms & Boilers – Plumbing, Heating & Bathrooms in Bristol and Bath",
+    "description": "Independent plumbing, heating, bathroom and kitchen installation company with showrooms in Coalpit Heath and Bath. Gas Safe registered heating engineers."
+  },
+  "hero": {
+    "eyebrow": "Coalpit Heath · Bristol & Bath",
+    "h1": "New bathrooms and boilers,",
+    "h1_accent": "designed with you.",
+    "lead": "GT Bathrooms and Boilers was founded by Gary Tweedie, who has over 24 years' experience. All our heating engineers are fully qualified and Gas Safe registered.",
+    "image": "https://images.unsplash.com/photo-1696987007764-7f8b85dd3033?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Bright modern bathroom with a shower"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe registered engineers",
+    "Showrooms in Coalpit Heath & Bath",
+    "Virtual Worlds 3D designs"
+  ],
+  "marquee": [
+    "New boilers",
+    "Boiler servicing",
+    "Worcester boilers",
+    "Bathrooms",
+    "Shower rooms",
+    "Kitchens",
+    "Plumbing",
+    "Heating",
+    "Heat pumps",
+    "Air conditioning",
+    "Electrics",
+    "Commercial work"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Bathrooms, kitchens",
+      "and heating."
+    ],
+    "intro": "We use Virtual Worlds to help our customers visualise their new bathrooms and kitchens before any work starts.",
+    "items": [
+      {
+        "title": "Boilers",
+        "text": "New boiler installations and boiler servicing in Bristol and Bath.",
+        "icon": "flame"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Bathroom and shower room renovations, designed in our showrooms.",
+        "icon": "drop"
+      },
+      {
+        "title": "Kitchens",
+        "text": "Kitchen installations, designed with Virtual Worlds.",
+        "icon": "house"
+      },
+      {
+        "title": "Plumbing & heating",
+        "text": "Plumbing and heating work by Gas Safe registered engineers.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Heat pumps & air conditioning",
+        "text": "Heat pump and air conditioning installations.",
+        "icon": "leaf"
+      },
+      {
+        "title": "Commercial",
+        "text": "Commercial work across Bristol, Bath and further afield.",
+        "icon": "check"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "As usual the boiler failed on a Friday. Contacted GT office Friday afternoon, Gary arrived Saturday morning and sorted it out straight away. Highly recommended",
+        "who": "Customer in Bristol City",
+        "label": "Which? review"
+      },
+      {
+        "text": "… Gary himself came a couple of times to help me decide what was needed, then installed a new boiler and hot water system himself. At the showroom, Adam was very patient and helpful in doing item selection and the CAD design work for renewing my bathroom, shower room and downstairs loo. … I can thoroughly recommend them.",
+        "who": "Customer in South Gloucestershire",
+        "label": "Which? review"
+      },
+      {
+        "text": "GT Bathrooms & Boilers recently renovated our shower room. … The whole process, from visiting their showroom to the guys carrying out the installation was completely painless. It was very obvious that everybody we dealt with knew what they were doing and were without exception, easy to deal with.",
+        "who": "Which? Trusted Traders Consumer",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "New boiler",
+        "flame"
+      ],
+      [
+        "Boiler service",
+        "wrench"
+      ],
+      [
+        "Bathroom",
+        "drop"
+      ],
+      [
+        "Kitchen",
+        "house"
+      ],
+      [
+        "Heat pump / air con",
+        "leaf"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. GT Bathrooms & Boilers is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Can I visit a showroom?",
+      "a": "Yes. We have two showrooms and offices, one in Coalpit Heath and one in Bath."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "Bristol, Emersons Green, Lyde Green, Yate, Thornbury, Wotton-under-Edge, Bath and the surrounding areas."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01454 527357 (Bristol) or 01225 667827 (Bath) for a free boiler quote or bathroom survey."
+    }
+  ],
+  "cta": {
+    "heading": "Planning a new bathroom or boiler?"
+  },
+  "areas": [
+    "Bristol",
+    "Coalpit Heath",
+    "Emersons Green",
+    "Yate",
+    "Thornbury",
+    "Bath"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@claybanks?utm_source=simonrobert_web_design&utm_medium=referral\">Clay Banks</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

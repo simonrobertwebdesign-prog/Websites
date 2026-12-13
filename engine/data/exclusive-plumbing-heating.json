@@ -1,0 +1,188 @@
+{
+  "slug": "exclusive-plumbing-heating",
+  "mode": "preview",
+  "accent": "#1F4E8C",
+  "business": {
+    "name": "Exclusive Plumbing & Heating",
+    "short": "Exclusive",
+    "sub": "Plumbing & Heating",
+    "logo_icon": "drop",
+    "trade": "Plumbers & heating engineers",
+    "town": "Birmingham",
+    "county": "West Midlands",
+    "phone": "07904 125209",
+    "phone_tel": "07904125209",
+    "email": "exclusiveplumbingandheating8@gmail.com",
+    "hours": "",
+    "company_line": "Exclusive Plumbing and Heating Ltd · Company no. 10325327"
+  },
+  "seo": {
+    "title": "Exclusive Plumbing & Heating – Plumbing, Heating & Gas in Birmingham",
+    "description": "Long-established plumbing, heating and gas engineers in Edgbaston, Birmingham: boilers, repairs, servicing, landlord gas safety certificates and power flushing."
+  },
+  "hero": {
+    "eyebrow": "Edgbaston · Birmingham",
+    "h1": "Plumbing, heating and gas,",
+    "h1_accent": "done properly.",
+    "lead": "Exclusive Plumbing and Heating Ltd provide a full range of plumbing, heating and gas services, from repairs and servicing to new boilers, for homes, landlords and property developers.",
+    "image": "https://images.unsplash.com/photo-1751486289950-5c4898a4c773?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Insulated heating pipes with a pressure gauge"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe registered",
+    "Domestic & commercial",
+    "Recommended by 100% of customers"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler repairs",
+    "Boiler servicing",
+    "Gas repairs",
+    "Landlord gas safety certificates",
+    "Home buyer surveys",
+    "Power flushing",
+    "Unvented cylinders",
+    "Underfloor heating",
+    "Bathrooms",
+    "Wet rooms",
+    "Emergency plumbing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Plumbing, heating and gas,",
+      "home and business."
+    ],
+    "intro": "Our client list is long and varied, ranging from first time buyers and home owners to property developers and estate agents.",
+    "items": [
+      {
+        "title": "Boiler installations",
+        "text": "New boiler installations, plus servicing and repair work.",
+        "icon": "flame"
+      },
+      {
+        "title": "Servicing & repairs",
+        "text": "Servicing, emergency repairs and maintenance for plumbing and heating.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Gas safety certificates",
+        "text": "Landlords gas safety checks and certificates for all appliances.",
+        "icon": "shield"
+      },
+      {
+        "title": "Power flushing",
+        "text": "Removes sludge and debris from your heating system.",
+        "icon": "drop"
+      },
+      {
+        "title": "Unvented cylinders",
+        "text": "Unvented hot water cylinder installation and maintenance.",
+        "icon": "house"
+      },
+      {
+        "title": "Underfloor heating",
+        "text": "All types of underfloor heating systems.",
+        "icon": "sparkle"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Illy and John replaced my ancient boiler with a new Worcester Bosch within the day. Very happy with the price, the quality, the attention to detail. Their work exceeded my expectations; new boiler is quiet, the radiators work better and the hot water is hotter! Wonderful!",
+        "who": "Customer in West Midlands",
+        "label": "Which? review"
+      },
+      {
+        "text": "Ilie was prompt and efficient. He kept me informed and turned up on time. He diagnosed the fault which three previous plumbers had failed to do. He completed the work quickly to a high standard and cleaned up after the job thoroughly.",
+        "who": "Customer in West Midlands",
+        "label": "Which? review"
+      },
+      {
+        "text": "Ilie and the team were nothing but polite and informative throughout. They kept the house spotless and worked professionally and quickly. … The price was competitive and we couldn’t have asked for more. Wouldn’t hesitate to use them again!",
+        "who": "Customer in Worcestershire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Repair",
+        "wrench"
+      ],
+      [
+        "Gas safety certificate",
+        "shield"
+      ],
+      [
+        "Power flush",
+        "drop"
+      ],
+      [
+        "Bathroom",
+        "house"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Exclusive Plumbing and Heating is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you work for landlords?",
+      "a": "Yes. We carry out landlords gas safety checks and certificates, and our clients include property developers and estate agents."
+    },
+    {
+      "q": "Are you accredited?",
+      "a": "Our engineers are Gas Safe registered, and we are Baxi approved, Vaillant Advance and Worcester accredited installers."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07904 125209 or 0121 244 6126 for advice, guidance and a no obligation quote."
+    }
+  ],
+  "cta": {
+    "heading": "Need a plumber in Birmingham?"
+  },
+  "areas": [
+    "Birmingham",
+    "Edgbaston",
+    "West Midlands"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@fabiankleiser?utm_source=simonrobert_web_design&utm_medium=referral\">Fabian Kleiser</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

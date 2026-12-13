@@ -1,0 +1,187 @@
+{
+  "slug": "ecoflame-west-midlands",
+  "mode": "preview",
+  "accent": "#B4471B",
+  "business": {
+    "name": "Ecoflame",
+    "short": "Ecoflame",
+    "sub": "Heating, Plumbing & Bathrooms",
+    "logo_icon": "flame",
+    "trade": "Heating & gas engineers",
+    "town": "Solihull",
+    "county": "West Midlands",
+    "phone": "0121 247 9739",
+    "phone_tel": "01212479739",
+    "email": "ecoflame.westmids@gmail.com",
+    "hours": "",
+    "company_line": "Ecoflame West Midlands Ltd · Company no. 14669930"
+  },
+  "seo": {
+    "title": "Ecoflame – Boilers, Heating & Plumbing in Solihull",
+    "description": "Gas Safe heating engineers in Solihull with over 30 years' experience in gas repair, installation and servicing, plus kitchen and bathroom installations."
+  },
+  "hero": {
+    "eyebrow": "Solihull · West Midlands",
+    "h1": "Warm homes, new boilers,",
+    "h1_accent": "no job too small.",
+    "lead": "Ecoflame has 3 highly trained heating engineers with over 30 years experience as gas repair, install and service engineers, and over 20 years in kitchens and bathrooms.",
+    "image": "https://images.unsplash.com/photo-1758038097288-3ab26c5421aa?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Close-up of a copper pipe"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe engineers",
+    "0% finance on Worcester boilers",
+    "30+ years' experience"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler servicing",
+    "Boiler repair",
+    "Central heating",
+    "Radiators",
+    "Gas fires",
+    "Gas cookers",
+    "Power flushing",
+    "Unvented cylinders",
+    "Bathrooms",
+    "Kitchens",
+    "Emergency plumbing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Heating, plumbing",
+      "and bathrooms."
+    ],
+    "intro": "We offer a prompt, courteous service and respect your property as if it was our own. Large enough to cope, small enough to care.",
+    "items": [
+      {
+        "title": "New boilers",
+        "text": "Boiler installations, with 0% finance available on Worcester boilers.",
+        "icon": "flame"
+      },
+      {
+        "title": "Servicing & repairs",
+        "text": "Annual boiler services and repairs to keep your boiler working efficiently.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Heating systems",
+        "text": "Full and part central heating installations and radiators.",
+        "icon": "house"
+      },
+      {
+        "title": "Gas fires & cookers",
+        "text": "Gas fire installation, repair and servicing, and gas cookers.",
+        "icon": "shield"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Plumbing repairs, emergency plumbing and unvented cylinders.",
+        "icon": "drop"
+      },
+      {
+        "title": "Kitchens & bathrooms",
+        "text": "Over 20 years' experience in kitchen and bathroom installations.",
+        "icon": "sparkle"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Ecoflame were excellent from start to finish. Dan was very tidy, neat and thorough throughout the work. He managed to fit the new boiler where I wanted it and clean up the pipe work from the old one. Very happy with the work - would highly recommend!",
+        "who": "Customer in West Midlands",
+        "label": "Which? review"
+      },
+      {
+        "text": "Highly recommend fast, efficient and friendly service. Dan is always punctual, helpful and tidies up after any work. One happy customer!",
+        "who": "Customer in West Midlands",
+        "label": "Which? review"
+      },
+      {
+        "text": "Helpful and courteous and very pleased with the work done. Have no hesitation in having them again.",
+        "who": "Customer in West Midlands",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "New boiler",
+        "flame"
+      ],
+      [
+        "Boiler service / repair",
+        "wrench"
+      ],
+      [
+        "Heating",
+        "house"
+      ],
+      [
+        "Gas fire",
+        "shield"
+      ],
+      [
+        "Bathroom",
+        "sparkle"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Ecoflame is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Can I spread the cost of a new boiler?",
+      "a": "Yes. We offer 0% finance on Worcester boilers."
+    },
+    {
+      "q": "Do you fit bathrooms too?",
+      "a": "Yes. Alongside heating and gas work we have over 20 years' experience in kitchen and bathroom installations."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 0121 247 9739. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a heating engineer in Solihull?"
+  },
+  "areas": [
+    "Solihull",
+    "West Midlands"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@savvas_sourmaidis?utm_source=simonrobert_web_design&utm_medium=referral\">Savvas Sourmaidis</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

@@ -1,0 +1,191 @@
+{
+  "slug": "go-green-heating",
+  "mode": "preview",
+  "accent": "#2E7D32",
+  "business": {
+    "name": "Go Green Heating",
+    "short": "Go Green",
+    "sub": "Boilers, Gas & Plumbing",
+    "logo_icon": "leaf",
+    "trade": "Boiler engineers & plumbers",
+    "town": "Melton Mowbray",
+    "county": "Leicestershire",
+    "phone": "01664 310719",
+    "phone_tel": "01664310719",
+    "email": "gogreengasservices@gmail.com",
+    "hours": "Mon–Fri 8am–6pm",
+    "company_line": "Go Green Heating Ltd · Company no. 13017441"
+  },
+  "seo": {
+    "title": "Go Green Heating – Boiler Engineers in Melton Mowbray & Leicester",
+    "description": "Gas Safe and LPG registered boiler engineers and plumbers in Melton Mowbray, serving Leicester, Grantham, Oakham and the surrounding areas."
+  },
+  "hero": {
+    "eyebrow": "Melton Mowbray · Leicestershire",
+    "h1": "Boilers, gas and plumbing,",
+    "h1_accent": "fast and reliable.",
+    "lead": "Our Gas Safe registered and LPG engineers specialise in boiler installations, air source heat pumps and plumbing, for homes and businesses around Melton Mowbray and Leicester.",
+    "image": "https://images.unsplash.com/photo-1578697413954-043f88933241?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Heating pipes connected to a wall"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe & LPG registered",
+    "BAXI accredited installer",
+    "24/7 emergency call-outs"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler servicing",
+    "Boiler repair",
+    "Gas safety checks",
+    "Gas safety inspections",
+    "LPG",
+    "Air source heat pumps",
+    "Underfloor heating",
+    "Radiators",
+    "Power flushing",
+    "Emergency plumbing",
+    "Gas fires"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Boilers and plumbing,",
+      "homes and businesses."
+    ],
+    "intro": "Expert, comprehensive boiler and plumbing services for homes and businesses, with an emergency call-out service available.",
+    "items": [
+      {
+        "title": "Boiler installation",
+        "text": "Expert boiler installations and replacements for efficient, reliable heating.",
+        "icon": "flame"
+      },
+      {
+        "title": "Boiler repairs & servicing",
+        "text": "Reliable boiler repairs and servicing to keep your heating running smoothly.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Air source heat pumps",
+        "text": "Air source heat pump installation.",
+        "icon": "leaf"
+      },
+      {
+        "title": "Gas safety checks",
+        "text": "Gas safety testing and inspection.",
+        "icon": "shield"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Burst pipes and comprehensive plumbing services.",
+        "icon": "drop"
+      },
+      {
+        "title": "Emergency calls",
+        "text": "Available 24/7 for urgent issues.",
+        "icon": "clock"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Steven was highly recommended to us and he certainly didn't disappoint. Steven is very polite and his communication before and while carrying out his work is excellent. He supplied and fitted a new boiler and pump to a very high standard and left the area spotless afterwards. … Will definitely be using Steve again and have no hesitation in recommending him",
+        "who": "Customer in Leicestershire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Yearly boiler service completed. Super easy as always especially given he knows the system so well after fitting a whole new system for me a few years ago. As always super friendly, explains anything I need and also gives advice on any other issues or projects I might have coming up!",
+        "who": "Which? Trusted Traders Consumer",
+        "label": "Which? review"
+      },
+      {
+        "text": "… Recently, I needed an urgent visit due to a carpenter drilling into my copper pipe. Steven arrived within an hour of calling him and repaired the pipe quickly and cheaply. I strongly recommend Go Green.",
+        "who": "Which? Trusted Traders Consumer",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "New boiler",
+        "flame"
+      ],
+      [
+        "Boiler service / repair",
+        "wrench"
+      ],
+      [
+        "Heat pump",
+        "leaf"
+      ],
+      [
+        "Gas safety check",
+        "shield"
+      ],
+      [
+        "Plumbing",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Go Green is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you work with LPG?",
+      "a": "Yes. We are Gas Safe and LPG registered, and a BAXI accredited installer."
+    },
+    {
+      "q": "Do you offer emergency call-outs?",
+      "a": "Yes. We are available 24/7 for emergencies. Our office hours are Monday to Friday, 8am to 6pm."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01664 310719 for a free quote."
+    }
+  ],
+  "cta": {
+    "heading": "Need a boiler engineer near Melton Mowbray?"
+  },
+  "areas": [
+    "Melton Mowbray",
+    "Leicester",
+    "Grantham",
+    "Oakham",
+    "Leicestershire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@axiel7?utm_source=simonrobert_web_design&utm_medium=referral\">Axel Lopez</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

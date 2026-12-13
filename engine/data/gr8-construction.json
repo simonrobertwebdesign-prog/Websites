@@ -1,0 +1,190 @@
+{
+  "slug": "gr8-construction",
+  "mode": "preview",
+  "accent": "#8C5A2B",
+  "business": {
+    "name": "GR8 Construction & Carpentry",
+    "short": "GR8",
+    "sub": "Construction & Carpentry",
+    "logo_icon": "hammer",
+    "trade": "Builders & carpenters",
+    "town": "Yateley",
+    "county": "Hampshire",
+    "phone": "07717 746166",
+    "phone_tel": "07717746166",
+    "email": "g8eth@hotmail.co.uk",
+    "hours": "",
+    "company_line": "GR8 Construction & Carpentry Ltd · Company no. 09378247"
+  },
+  "seo": {
+    "title": "GR8 Construction & Carpentry – Builders in Yateley",
+    "description": "Family-run construction company in Yateley providing building services to domestic customers across Hampshire, Surrey and Berkshire."
+  },
+  "hero": {
+    "eyebrow": "Yateley · Hampshire, Surrey & Berkshire",
+    "h1": "Building and carpentry,",
+    "h1_accent": "done with care.",
+    "lead": "We're an experienced, family-run construction company providing an array of building services to domestic customers in Yateley and the surrounding areas of Hampshire, Surrey and Berkshire.",
+    "image": "https://images.unsplash.com/photo-1645651964715-d200ce0939cc?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Hammer and drill on a wooden workbench"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family run",
+    "50+ years' experience between us",
+    "Domestic building"
+  ],
+  "marquee": [
+    "Garage conversions",
+    "Extensions",
+    "Loft conversions",
+    "Home renovations",
+    "Kitchen installations",
+    "Home refurbishments",
+    "Carpentry",
+    "Plastering",
+    "Bathrooms",
+    "Bespoke gates",
+    "Utility rooms",
+    "Building services"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Building work,",
+      "start to finish."
+    ],
+    "intro": "We cover all aspects of domestic construction, and with over 50 years of experience between us, we have a lot of knowledge of our craft.",
+    "items": [
+      {
+        "title": "Garage conversions",
+        "text": "Turn your garage into extra living space, a utility area or a hallway extension.",
+        "icon": "house"
+      },
+      {
+        "title": "Extensions & lofts",
+        "text": "Extensions and loft conversions for more room at home.",
+        "icon": "roof"
+      },
+      {
+        "title": "Home renovations",
+        "text": "Renovations and refurbishments, from one room to the whole house.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Kitchens",
+        "text": "Kitchen installations and refurbishments.",
+        "icon": "board"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Bathroom design and refurbishment.",
+        "icon": "drop"
+      },
+      {
+        "title": "Carpentry & joinery",
+        "text": "Carpentry and joinery, including bespoke gates.",
+        "icon": "wrench"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We are very happy to recommend Geoff at GR8 as he did a fantastic job with our Garage conversion and extended Hallway. Geoff is multi-skilled, clear in communication, and managed all elements of the project well. … I have no doubt that we would use GR8 for future projects. Thanks.",
+        "who": "Customer in Berkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Geoff and his team added a utility area inside our garage. They did a fantastic job. Right from the start Geoff was incredibly helpful. … I would definitely recommend him and his team.",
+        "who": "Customer in Hampshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Fantastic all round. Open and honest, delivered everything as stated plus more. Timekeeping excellent, tidy, kept us involved in decisions and offered advice when needed. Happy to recommend - we couldn’t be happier",
+        "who": "Customer in Bracknell Forest",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Garage conversion",
+        "house"
+      ],
+      [
+        "Extension / loft",
+        "roof"
+      ],
+      [
+        "Renovation",
+        "hammer"
+      ],
+      [
+        "Kitchen",
+        "board"
+      ],
+      [
+        "Carpentry",
+        "wrench"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. GR8 Construction & Carpentry is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "Yateley and further afield around Hampshire, Surrey and Berkshire."
+    },
+    {
+      "q": "Are you family run?",
+      "a": "Yes. We're a family-run business that always seeks to truly understand the demands of our customers, so that we can deliver them the best possible results."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07717 746166. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Planning building work?"
+  },
+  "areas": [
+    "Yateley",
+    "Camberley",
+    "Hampshire",
+    "Surrey",
+    "Berkshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@abject?utm_source=simonrobert_web_design&utm_medium=referral\">benjamin lehman</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

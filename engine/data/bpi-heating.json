@@ -1,0 +1,188 @@
+{
+  "slug": "bpi-heating",
+  "mode": "preview",
+  "accent": "#0E6B5C",
+  "business": {
+    "name": "BPI Heating",
+    "short": "BPI",
+    "sub": "Boiler Plumbing Installations",
+    "logo_icon": "flame",
+    "trade": "Plumbing & heating engineers",
+    "town": "Leicester",
+    "county": "Leicestershire",
+    "phone": "07971 176504",
+    "phone_tel": "07971176504",
+    "email": "fran@bpi-heating.com",
+    "hours": "",
+    "company_line": "Boiler Plumbing Installations Ltd · Company no. 14162813"
+  },
+  "seo": {
+    "title": "BPI Heating – Boilers, Plumbing & Heating in Leicester",
+    "description": "Gas Safe registered plumbing and heating engineers in Leicester since 2005: boiler installations, servicing and repairs, heat pumps, underfloor heating and landlord gas safety certificates."
+  },
+  "hero": {
+    "eyebrow": "Leicester · Leicestershire",
+    "h1": "Honest advice, fair prices,",
+    "h1_accent": "quality work.",
+    "lead": "Since 2005, BPI has been keeping homes across the area warm, safe and comfortable. Our team is Gas Safe registered and fully insured, so you can book with confidence.",
+    "image": "https://images.unsplash.com/photo-1560883123-04646fef95df?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Metal heating pipework"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe registered",
+    "Established 2005",
+    "Fully insured"
+  ],
+  "marquee": [
+    "New boilers",
+    "Boiler servicing",
+    "Boiler repairs",
+    "Central heating",
+    "Powerflushing",
+    "Underfloor heating",
+    "Air source heat pumps",
+    "Air conditioning",
+    "Landlord gas safety certificates",
+    "Unvented cylinders",
+    "Bathrooms",
+    "General plumbing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Boilers, plumbing",
+      "and heating."
+    ],
+    "intro": "We are accredited installers for Worcester Bosch, Vaillant and Ideal, and can offer up to 12 years warranty on selected boilers.",
+    "items": [
+      {
+        "title": "New boiler installation",
+        "text": "Boiler installations and upgrades, with up to 12 years warranty on selected boilers.",
+        "icon": "flame"
+      },
+      {
+        "title": "Servicing & repairs",
+        "text": "Boiler servicing, maintenance and repairs.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Central heating",
+        "text": "Full central heating installation and powerflushing.",
+        "icon": "house"
+      },
+      {
+        "title": "Heat pumps & underfloor heating",
+        "text": "Air source heat pumps and underfloor heating.",
+        "icon": "leaf"
+      },
+      {
+        "title": "Landlord gas safety",
+        "text": "Thorough safety inspections so gas appliances meet legal standards.",
+        "icon": "shield"
+      },
+      {
+        "title": "Plumbing & bathrooms",
+        "text": "General plumbing and heating work of every kind, plus bathrooms.",
+        "icon": "drop"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "First time I have used BPI and I found Fran professional, very thorough and nothing was too much trouble. Will definitely be using them again and I highly recommend them.",
+        "who": "Customer in Leicestershire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Reliable friendly service as always over many years. Reasonably priced and honest feedback for work done and further work/action required. Would and have highly recommend.",
+        "who": "Customer in Leicestershire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Excellent work throughout, including getting over problems encountered. I would trust them with any plumbing problems.",
+        "who": "Customer in Leicestershire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "New boiler",
+        "flame"
+      ],
+      [
+        "Boiler service / repair",
+        "wrench"
+      ],
+      [
+        "Heating",
+        "house"
+      ],
+      [
+        "Heat pump",
+        "leaf"
+      ],
+      [
+        "Gas safety certificate",
+        "shield"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. BPI is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Which boilers do you fit?",
+      "a": "We are accredited installers for Worcester Bosch, Vaillant and Ideal, and can offer up to 12 years warranty on selected boilers."
+    },
+    {
+      "q": "Are you Gas Safe registered?",
+      "a": "Yes. Our team is Gas Safe registered and fully insured."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07971 176504 to book your free quote."
+    }
+  ],
+  "cta": {
+    "heading": "Need a heating engineer in Leicester?"
+  },
+  "areas": [
+    "Leicester",
+    "Leicestershire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@zhpix?utm_source=simonrobert_web_design&utm_medium=referral\">Pascal Meier</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

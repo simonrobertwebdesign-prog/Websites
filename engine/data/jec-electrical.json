@@ -1,0 +1,190 @@
+{
+  "slug": "jec-electrical",
+  "mode": "preview",
+  "accent": "#1B5E20",
+  "business": {
+    "name": "JEC Electrical",
+    "short": "JEC",
+    "sub": "Electrical & EV Charging",
+    "logo_icon": "bolt",
+    "trade": "Electricians & EV charger installers",
+    "town": "Gloucester",
+    "county": "Gloucestershire",
+    "phone": "01452 764333",
+    "phone_tel": "01452764333",
+    "email": "rj@jecelectrical.co.uk",
+    "hours": "",
+    "company_line": "J E C Electrical Ltd · Company no. 07180383"
+  },
+  "seo": {
+    "title": "JEC Electrical – Electricians & EV Charger Installers in Gloucester",
+    "description": "Local, trusted electricians based in Gloucestershire since 1995: EV charge point installations, EICRs, inspections and the design, installation and maintenance of electrical services."
+  },
+  "hero": {
+    "eyebrow": "Gloucester · Gloucestershire",
+    "h1": "EV chargers and electrics,",
+    "h1_accent": "local and trusted.",
+    "lead": "Your local, trusted and reliable electricians in Gloucestershire. We specialise in EV charge point installations for home and business, EICRs, and the design, installation and maintenance of electrical services.",
+    "image": "https://images.unsplash.com/photo-1775259928422-779c18e32007?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Electric car charging at a modern home"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "OZEV approved installer",
+    "Founded in 1995",
+    "Home & business"
+  ],
+  "marquee": [
+    "Home EV chargers",
+    "Business EV chargers",
+    "EV grants",
+    "EICRs",
+    "Testing & inspection",
+    "Emergency lighting",
+    "Fire alarms",
+    "Access control",
+    "Security systems",
+    "Data cabling",
+    "Energy surveys",
+    "Maintenance"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "EV charging and electrics,",
+      "home and business."
+    ],
+    "intro": "We are independent, so we can offer the EV charging solution for your car or van that best suits your needs, from free, no-obligation advice right through to installation and aftersales.",
+    "items": [
+      {
+        "title": "Home EV chargers",
+        "text": "Domestic EV charge point installation, with grants claimed where applicable.",
+        "icon": "car"
+      },
+      {
+        "title": "Business EV chargers",
+        "text": "Commercial EV charge point installation for your business.",
+        "icon": "bolt"
+      },
+      {
+        "title": "EICR & testing",
+        "text": "Electrical Installation Condition Reports, periodic inspections and emergency lighting reports.",
+        "icon": "search"
+      },
+      {
+        "title": "Electrical installations",
+        "text": "Design, installation and maintenance of electrical services.",
+        "icon": "bulb"
+      },
+      {
+        "title": "Fire alarms & security",
+        "text": "Fire alarms, access control, security systems and data cabling.",
+        "icon": "shield"
+      },
+      {
+        "title": "Energy surveys",
+        "text": "Finding the parts of your premises that could benefit from energy saving solutions.",
+        "icon": "leaf"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "… Of all four contacted JEC Electrical were my preferred choice. From first contact at their local office to full installation they were friendly , professional and it was clear that nothing was too much trouble for them. … If I have any electrical work in the future they will be my first choice and I would highly recommend them.",
+        "who": "Customer in Worcestershire",
+        "label": "Which? review"
+      },
+      {
+        "text": "We had an EV charger installed. From initial contact through to advice about installation, estimating costs and the actual fitting of the charger, they could not have been more helpful. Work was completed on time and with no unexpected costs.",
+        "who": "Which? Trusted Traders Consumer",
+        "label": "Which? review"
+      },
+      {
+        "text": "The fitting of a charger was on time, at a competitive cost. The fitter was excellent, clean, tidy, very courteous and did an excellent job.",
+        "who": "Which? Trusted Traders Consumer",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Home EV charger",
+        "car"
+      ],
+      [
+        "Business EV charger",
+        "bolt"
+      ],
+      [
+        "EICR / testing",
+        "search"
+      ],
+      [
+        "Electrical work",
+        "bulb"
+      ],
+      [
+        "Alarms & security",
+        "shield"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. JEC Electrical is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Can you help with EV charger grants?",
+      "a": "Yes. As an OZEV approved installer we can claim grants where applicable, so contact us to find out what is currently available."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "Gloucestershire, Worcestershire, Herefordshire, Swindon and the surrounding areas."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01452 764333. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need an EV charger or electrician?"
+  },
+  "areas": [
+    "Gloucester",
+    "Gloucestershire",
+    "Worcestershire",
+    "Herefordshire",
+    "Swindon"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@achrislive?utm_source=simonrobert_web_design&utm_medium=referral\">Christian Rebero Twahirwa</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}
