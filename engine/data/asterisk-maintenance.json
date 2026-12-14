@@ -1,0 +1,194 @@
+{
+  "slug": "asterisk-maintenance",
+  "mode": "preview",
+  "accent": "#34495E",
+  "business": {
+    "name": "Asterisk Maintenance",
+    "short": "Asterisk",
+    "sub": "Bathrooms & Maintenance",
+    "logo_icon": "house",
+    "trade": "Bathroom fitters & maintenance",
+    "town": "Birmingham",
+    "county": "West Midlands",
+    "phone": "0121 608 6098",
+    "phone_tel": "01216086098",
+    "email": "info@asteriskmaintenance.com",
+    "hours": "",
+    "company_line": "Asterisk Maintenance Ltd · Company no. 08949333"
+  },
+  "seo": {
+    "title": "Asterisk Maintenance – Bathrooms & Maintenance in Birmingham",
+    "description": "Bathroom and kitchen fitting, plumbing, electrical, gas and general maintenance in Birmingham and Solihull since 1994, with a 24 hour emergency repair service."
+  },
+  "hero": {
+    "eyebrow": "Birmingham · Solihull",
+    "h1": "Beautiful bathrooms,",
+    "h1_accent": "since 1994.",
+    "lead": "Asterisk Maintenance have been creating and installing beautiful bathrooms and carrying out general maintenance in Birmingham and Solihull since 1994.",
+    "image": "https://images.unsplash.com/photo-1696987007764-7f8b85dd3033?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Modern bathroom with two sinks and a walk-in shower"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Established 1994",
+    "24/7 emergency repairs",
+    "In-house gas engineers & electricians"
+  ],
+  "marquee": [
+    "Bathrooms",
+    "Wet rooms",
+    "Accessible bathrooms",
+    "Kitchens",
+    "Plumbing",
+    "Electrical",
+    "Heating & gas",
+    "Boilers",
+    "Drainage",
+    "Plastering",
+    "Tiling",
+    "Painting & decorating"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Bathrooms, kitchens",
+      "and maintenance."
+    ],
+    "intro": "All of our fitters have extremely high standards of plumbing, plastering, tiling and general building maintenance. We also have our own in house gas engineers and electricians.",
+    "items": [
+      {
+        "title": "Bathrooms",
+        "text": "Bathroom installation and refurbishment, wet rooms and accessible bathrooms and showers.",
+        "icon": "drop"
+      },
+      {
+        "title": "Kitchens",
+        "text": "Kitchen installation and refurbishment.",
+        "icon": "board"
+      },
+      {
+        "title": "Plumbing & drainage",
+        "text": "Plumbing, emergency plumbing and drainage.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Electrical",
+        "text": "Electrical installations, testing, repairs, fuse boards and rewiring.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Heating & gas",
+        "text": "Boiler installation, repair and servicing, radiators and gas safety testing.",
+        "icon": "flame"
+      },
+      {
+        "title": "Plastering & decorating",
+        "text": "Plastering, tiling and painting and decorating.",
+        "icon": "brush"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We had a new shower tray and screen fitted by Asterisk Maintenance to replace our leaking one. Jon and his team—Simon, Mick, and Jake—did an excellent job, also updating some of the tiling and flooring in our bathroom. … We would wholeheartedly recommend them to anyone.",
+        "who": "Customer in West Midlands",
+        "label": "Which? review"
+      },
+      {
+        "text": "Asterisk replaced a faulty electric shower for me. Their plumber arrived promptly on the agreed day, and completed the work quickly and efficiently for a very competitive price. … Excellent service from start to finish.",
+        "who": "Customer in West Midlands",
+        "label": "Which? review"
+      },
+      {
+        "text": "Asterisk fitted a shower enclosure and tray in our bathroom also an outdoor tap. Both jobs were done with excellent results. The fitters were polite and carried out the work in the time estimated. We would recommend this company and would be happy to use them in the future.",
+        "who": "Customer in West Midlands",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Bathroom",
+        "drop"
+      ],
+      [
+        "Kitchen",
+        "board"
+      ],
+      [
+        "Plumbing",
+        "wrench"
+      ],
+      [
+        "Electrical",
+        "bolt"
+      ],
+      [
+        "Heating / gas",
+        "flame"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Asterisk Maintenance Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you do emergency repairs?",
+      "a": "Yes. If you require emergency repairs within any of our covered areas, we offer a 24 hour service 7 days a week."
+    },
+    {
+      "q": "What memberships do you hold?",
+      "a": "We are members of IKBBI, Gas Safe, NAPIT, TrustMark and Age UK, and are also Safe Contractor accredited."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 0121 608 6098. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Planning a new bathroom?"
+  },
+  "areas": [
+    "Birmingham",
+    "Solihull",
+    "Walsall",
+    "Wolverhampton",
+    "Redditch",
+    "Coventry",
+    "Bromsgrove",
+    "Dudley",
+    "West Bromwich"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@claybanks?utm_source=simonrobert_web_design&utm_medium=referral\">Clay Banks</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

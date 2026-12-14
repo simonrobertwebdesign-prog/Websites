@@ -1,0 +1,188 @@
+{
+  "slug": "abode-gas",
+  "mode": "preview",
+  "accent": "#C0392B",
+  "business": {
+    "name": "Abode Gas",
+    "short": "Abode Gas",
+    "sub": "Plumbing & Heating",
+    "logo_icon": "flame",
+    "trade": "Heating engineers & plumbers",
+    "town": "Ashford",
+    "county": "Kent",
+    "phone": "07545 461403",
+    "phone_tel": "07545461403",
+    "email": "enquiries@abodegas.co.uk",
+    "hours": "Mon–Sat 8am–9pm",
+    "company_line": "Abode Gas Ltd · Company no. 10819606"
+  },
+  "seo": {
+    "title": "Abode Gas – Heating Engineer & Plumber in Ashford, Kent",
+    "description": "Friendly and reliable Gas Safe heating engineer near Ashford, Kent with 15+ years' experience: boiler repairs and installations, servicing, plumbing and bathrooms."
+  },
+  "hero": {
+    "eyebrow": "Ashford · Kent",
+    "h1": "A friendly, reliable",
+    "h1_accent": "heating engineer.",
+    "lead": "A fully qualified and highly skilled plumbing and heating company based in Kent. Gas Safe qualified, City and Guilds trained, with 15+ years' experience in the industry.",
+    "image": "https://images.unsplash.com/photo-1618840626133-54463084a141?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Close-up of a metal pipe"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe registered",
+    "No call-out fees",
+    "Evening appointments"
+  ],
+  "marquee": [
+    "Boiler repairs",
+    "Boiler installation",
+    "Boiler servicing",
+    "Central heating repairs",
+    "Plumbing repairs",
+    "Bathrooms",
+    "Gas cookers & hobs",
+    "Gas fires",
+    "Landlord services",
+    "Unvented cylinders",
+    "Power flushing",
+    "Gas safety checks"
+  ],
+  "services": {
+    "eyebrow": "What I do",
+    "heading": [
+      "Plumbing and heating,",
+      "done right."
+    ],
+    "intro": "Customers are very important to me. I show true dedication to meeting their exact needs, and this is what keeps them returning to me for plumbing and heating work time and time again.",
+    "items": [
+      {
+        "title": "Boiler installation",
+        "text": "New boilers fitted. As a Vaillant approved installer I can offer extended manufacturer warranties.",
+        "icon": "flame"
+      },
+      {
+        "title": "Boiler repairs & servicing",
+        "text": "Boiler repairs, central heating repairs and boiler servicing.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Plumbing repairs, unvented cylinders and water softeners.",
+        "icon": "drop"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Bathroom transformations.",
+        "icon": "house"
+      },
+      {
+        "title": "Gas appliances",
+        "text": "Gas cookers, hobs and gas fires, plus gas safety testing.",
+        "icon": "shield"
+      },
+      {
+        "title": "Landlords",
+        "text": "Landlords property services.",
+        "icon": "board"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Adam fitted our new boiler for us. He was able to fit us in at reasonably short notice and arrived on time on the day. He fitted the boiler and left the space neat and tidy. … Would definitely have him back if we needed more work and would recommend him highly to anyone else.",
+        "who": "Customer in Kent",
+        "label": "Which? review"
+      },
+      {
+        "text": "We couldn't be happier! Adam from Abode gas did a fantastic job changing our hot water cylinder which had sprung a leak. … Can't recommend him highly enough!",
+        "who": "Customer in Kent",
+        "label": "Which? review"
+      },
+      {
+        "text": "Adam carried out a gas safety check / plumbing survey of a place we were going to buy. He found major issues with the boiler that wouldn't have been noticed otherwise, and he reviewed the state of the plumbing on the property. … Very professional, knowledgable, and friendly.",
+        "who": "Customer in Cambridgeshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Repair / service",
+        "wrench"
+      ],
+      [
+        "Plumbing",
+        "drop"
+      ],
+      [
+        "Bathroom",
+        "house"
+      ],
+      [
+        "Gas safety check",
+        "shield"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Abode Gas Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you charge a call-out fee?",
+      "a": "No. There are no call-out fees, and evening appointments are available."
+    },
+    {
+      "q": "Are you qualified?",
+      "a": "Yes. I am a fully qualified Gas Safe registered engineer, City and Guilds trained, and a Vaillant approved installer."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07545 461403. Quotations are free."
+    }
+  ],
+  "cta": {
+    "heading": "Need a heating engineer in Kent?"
+  },
+  "areas": [
+    "Ashford",
+    "Kent"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@tama66?utm_source=simonrobert_web_design&utm_medium=referral\">Peter Herrmann</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

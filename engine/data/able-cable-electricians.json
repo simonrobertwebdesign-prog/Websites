@@ -1,0 +1,192 @@
+{
+  "slug": "able-cable-electricians",
+  "mode": "preview",
+  "accent": "#6C3483",
+  "business": {
+    "name": "Able Cable Electricians",
+    "short": "Able Cable",
+    "sub": "Electricians · Medway",
+    "logo_icon": "bulb",
+    "trade": "Electricians",
+    "town": "Chatham",
+    "county": "Kent",
+    "phone": "01634 863350",
+    "phone_tel": "01634863350",
+    "email": "ablecableelec@aol.com",
+    "hours": "Office 9am–5:30pm · out of hours 24/7",
+    "company_line": "Able Cable Electricians Ltd · Company no. 10340104"
+  },
+  "seo": {
+    "title": "Able Cable Electricians – Electricians in Chatham & Medway",
+    "description": "Local family-run electricians in Chatham, Kent. NICEIC approved, with no call out charge and no hourly minimum, covering Medway, Maidstone and Swale."
+  },
+  "hero": {
+    "eyebrow": "Chatham · Medway & Kent",
+    "h1": "Local electricians,",
+    "h1_accent": "no call-out charge.",
+    "lead": "A local, family-run business. Fully NICEIC approved and Domestic Part P, with no call out charge and no hourly minimum.",
+    "image": "https://images.unsplash.com/photo-1600625311518-a41163c18107?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Blue and yellow electrical wires"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "NICEIC approved",
+    "No call-out, no hourly minimum",
+    "Family run"
+  ],
+  "marquee": [
+    "Electrical installations",
+    "Electrical repairs",
+    "Fuse boards",
+    "Rewiring",
+    "Electrical testing",
+    "Landlord safety certificates",
+    "Outdoor wiring",
+    "Emergency electrician",
+    "Domestic",
+    "Commercial",
+    "Industrial",
+    "Lighting"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Electrics for homes",
+      "and businesses."
+    ],
+    "intro": "Our small, family-run business works with domestic, commercial, and industrial clients, completing the highest standard of electrical services.",
+    "items": [
+      {
+        "title": "Installations",
+        "text": "Electrical installations for domestic and commercial properties.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Fuse boards & rewiring",
+        "text": "Fuse boards and rewiring.",
+        "icon": "house"
+      },
+      {
+        "title": "Testing & inspection",
+        "text": "Electrical testing, inspections and landlord safety certificates.",
+        "icon": "shield"
+      },
+      {
+        "title": "Repairs",
+        "text": "Electrical repairs for homes and business premises.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Emergencies",
+        "text": "Urgent electrical services and repairs, 24 hours a day, seven days a week.",
+        "icon": "clock"
+      },
+      {
+        "title": "Outdoor electrics",
+        "text": "Outdoor electrical wiring.",
+        "icon": "bulb"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Able Cable were absolutely excellent. They were efficient, on time, and adapted to on site new problems when they arose. It's great to come across a decent efficient company and I would recommend them for any electrical work you need to get done.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      },
+      {
+        "text": "… I had an amazing experience with AbleCable Electricians Chatham. From start to finish, their team was professional, friendly, and incredibly helpful. The consumer unit & rewiring service exceeded my expectations in every way with minimal disruption, high quality, timely delivery, and great value for money. …",
+        "who": "Customer in Medway",
+        "label": "Which? review"
+      },
+      {
+        "text": "Able Cable is brilliant - when I rang and spoke with Nicky, she was really helpful in terms of discussing my needs and the potential job, running through checks and confirming via photos etc whether I needed to upgrade my circuit board or not. … They were very efficient. Can't recommend them enough - will definitely use them again in future.",
+        "who": "Customer in Medway",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Installation",
+        "bolt"
+      ],
+      [
+        "Fuse board / rewire",
+        "house"
+      ],
+      [
+        "Testing / certificate",
+        "shield"
+      ],
+      [
+        "Repair",
+        "wrench"
+      ],
+      [
+        "Emergency",
+        "clock"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Able Cable Electricians Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you charge for a call-out?",
+      "a": "No. There is no call out charge and no hourly minimum."
+    },
+    {
+      "q": "When can I reach you?",
+      "a": "The office is open 9am to 5:30pm, and out of hours we are open 24 hours."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01634 863350. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician in Medway?"
+  },
+  "areas": [
+    "Medway",
+    "Chatham",
+    "Gillingham",
+    "Maidstone",
+    "Sittingbourne",
+    "Gravesend",
+    "West Malling"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@delfajr?utm_source=simonrobert_web_design&utm_medium=referral\">Fajrina Adella</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

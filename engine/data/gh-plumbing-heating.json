@@ -1,0 +1,192 @@
+{
+  "slug": "gh-plumbing-heating",
+  "mode": "preview",
+  "accent": "#1F6F43",
+  "business": {
+    "name": "GH Plumbing & Heating",
+    "short": "GH",
+    "sub": "Plumbing & Heating",
+    "logo_icon": "wrench",
+    "trade": "Plumbing & heating engineers",
+    "town": "Maidstone",
+    "county": "Kent",
+    "phone": "0800 211 8378",
+    "phone_tel": "08002118378",
+    "email": "gavin@gh-plumbing-heating.co.uk",
+    "hours": "",
+    "company_line": "GH Plumbing & Heating Ltd · Company no. 09056297"
+  },
+  "seo": {
+    "title": "GH Plumbing & Heating – Boilers & Plumbing near Maidstone, Kent",
+    "description": "Plumbing and heating engineer for homes in Kent and South East London: boiler installation, servicing and repair, central heating, power flushing and bathrooms."
+  },
+  "hero": {
+    "eyebrow": "Maidstone · Kent & South East London",
+    "h1": "Plumbing and heating,",
+    "h1_accent": "prompt and professional.",
+    "lead": "We are passionate about our work and we have the expertise and experience to provide an efficient and reliable service to all domestic properties in Kent and South East London.",
+    "image": "https://images.unsplash.com/photo-1599028274511-e02a767949a3?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "White radiator beside a wooden window"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Rated 5.0 on Which?",
+    "Kent & South East London",
+    "Homes, landlords & builders"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler servicing",
+    "Boiler repair",
+    "Central heating",
+    "Radiators",
+    "Power flushing",
+    "Underfloor heating",
+    "Hot water cylinders",
+    "Gas landlord certificates",
+    "Showers & wet rooms",
+    "Bathroom suites",
+    "Small plumbing repairs"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Boilers, heating",
+      "and plumbing."
+    ],
+    "intro": "Working with homeowners, builders, property management companies and housing associations. Each job receives the same high quality workmanship and customer service.",
+    "items": [
+      {
+        "title": "Boilers",
+        "text": "We install Ideal and Vaillant boilers, and are experienced in fitting Bosch, Worcester, Glow-worm and Baxi.",
+        "icon": "flame"
+      },
+      {
+        "title": "Servicing & repair",
+        "text": "We service, commission and maintain boilers, water heaters, gas fires and cookers.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Central heating",
+        "text": "Central heating installation, radiators, power flushing and underfloor heating.",
+        "icon": "house"
+      },
+      {
+        "title": "System protection",
+        "text": "A magnetic filter cleaned and serviced as part of your yearly boiler service.",
+        "icon": "shield"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Showers, wet rooms and bathroom suites.",
+        "icon": "drop"
+      },
+      {
+        "title": "Landlords",
+        "text": "Maintenance, servicing and installations, plus gas landlord certificates.",
+        "icon": "board"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Just had our old boiler replaced with a new Vaillant one by Gavin at GH Plumbing and Heating and we are very pleased with everything especially the service supplied by Gavin who arrived on time and carried out the installation with the minimum of disruption and mess and I can highly recommend him.",
+        "who": "Ken in Greater London",
+        "label": "Which? review"
+      },
+      {
+        "text": "Diagnosed the problem with the central heating and fitted a new pump the next day, fixing the issue just in time for the colder weather! Professional and efficient. Quotation given was the price paid on completion. Would recommend.",
+        "who": "Customer in Kent",
+        "label": "Which? review"
+      },
+      {
+        "text": "Excellent Company to work with. They were professional, efficient and a pleasure to deal with. They provided full details on boiler replacement and carried out the work meticulously.",
+        "who": "Customer in Kent",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Service / repair",
+        "wrench"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Bathroom",
+        "drop"
+      ],
+      [
+        "Landlord certificate",
+        "board"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. GH Plumbing & Heating Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "How do you choose the right boiler?",
+      "a": "We carry out a whole house heat loss calculation to find the correct size of boiler, so you won't waste money or energy."
+    },
+    {
+      "q": "Do you work for landlords?",
+      "a": "Yes. We work with homeowners, builders, property management companies and housing associations, and provide gas landlord certificates."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 0800 211 8378. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a plumber or heating engineer?"
+  },
+  "areas": [
+    "Maidstone",
+    "Tonbridge",
+    "Lenham",
+    "Harrietsham",
+    "Boughton Monchelsea",
+    "Kent",
+    "South East London"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@julianhochgesang?utm_source=simonrobert_web_design&utm_medium=referral\">Julian Hochgesang</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}
