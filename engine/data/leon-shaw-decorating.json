@@ -1,0 +1,191 @@
+{
+  "slug": "leon-shaw-decorating",
+  "mode": "preview",
+  "accent": "#2A83A8",
+  "business": {
+    "name": "Leon Shaw Painting & Decorating",
+    "short": "Leon Shaw",
+    "sub": "Painting & Decorating",
+    "logo_icon": "brush",
+    "trade": "Painters & decorators",
+    "town": "Nottingham",
+    "county": "Nottinghamshire",
+    "phone": "07771 694109",
+    "phone_tel": "07771694109",
+    "email": "info@leonshaw.co.uk",
+    "hours": "",
+    "company_line": "Leon Shaw Painting & Decorating Ltd · Company no. 08499091"
+  },
+  "seo": {
+    "title": "Leon Shaw Painting & Decorating – Decorators in Nottingham",
+    "description": "Painters and decorators in Nottingham for over 20 years. Interior and exterior painting, wallpapering and spray painting for homes and businesses across the East Midlands."
+  },
+  "hero": {
+    "eyebrow": "Nottingham · East Midlands",
+    "h1": "Painting and decorating,",
+    "h1_accent": "done with care.",
+    "lead": "Leon Shaw Painting and Decorating has been servicing Nottinghamshire and the surrounding area for over 20 years, with an experienced and qualified team of decorators.",
+    "image": "https://images.unsplash.com/photo-1745665777586-09381ba528d6?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Painter working on a white wall"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Over 20 years in Nottinghamshire",
+    "Fully insured",
+    "Homes & businesses"
+  ],
+  "marquee": [
+    "Interior decorating",
+    "Exterior decorating",
+    "Ceilings & walls",
+    "Woodwork painting",
+    "Wallpapering",
+    "Paper stripping",
+    "Masonry painting",
+    "Timber repairs",
+    "Render repairs",
+    "Spray painting",
+    "Scaffolding supply",
+    "Powered access"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Inside and out,",
+      "big or small."
+    ],
+    "intro": "Whether it is your bedroom that needs wallpapering, a block of flats that needs refreshing or the exterior of a factory that requires spray painting, we give the same care and attention to all.",
+    "items": [
+      {
+        "title": "Interior decorating",
+        "text": "Ceilings, walls and woodwork, with repairs where they are needed.",
+        "icon": "brush"
+      },
+      {
+        "title": "Exterior painting",
+        "text": "Masonry painting and external woodwork painting.",
+        "icon": "house"
+      },
+      {
+        "title": "Wallpapering",
+        "text": "Paper stripping and wallpapering.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Repairs",
+        "text": "Timber repairs and render repairs, so the finish is right.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Commercial",
+        "text": "Offices, pubs, churches, factories, universities, restaurants and more.",
+        "icon": "board"
+      },
+      {
+        "title": "Access sorted",
+        "text": "Scaffolding supply and powered access for work at height.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Leon visited us to assess the job and provided us with a speedy quote. The two decorators who attended my property were friendly and considerate. … Their work was meticulous. They worked quickly, No mess was left. … I would recommend this company to anyone.",
+        "who": "Customer in Nottinghamshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "My windows and other woodwork needed painting and I organised Leon Shaw Painting and Decorating to do the work on a recommendation. They have done a great job, fitted in with my schedule, were courteous and professional. …",
+        "who": "Customer in Nottinghamshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Lounge / Dining room prepared, painted and decorated. Completed within 5 days and to the agreed budget. … Work was completed by Carl to a very good/high standard, nothing was too much trouble. Very pleased.",
+        "who": "Customer in Staffordshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Interior",
+        "brush"
+      ],
+      [
+        "Exterior",
+        "house"
+      ],
+      [
+        "Wallpapering",
+        "sparkle"
+      ],
+      [
+        "Repairs",
+        "hammer"
+      ],
+      [
+        "Commercial",
+        "board"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Leon Shaw Painting & Decorating Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you do commercial work?",
+      "a": "Yes. We undertake every kind of project including residential, commercial and industrial buildings."
+    },
+    {
+      "q": "Are you insured?",
+      "a": "Yes. We are fully insured and have had all the relevant criminal background checks completed."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07771 694109. You will receive a free, no obligation quotation before we start."
+    }
+  ],
+  "cta": {
+    "heading": "Need a decorator in Nottingham?"
+  },
+  "areas": [
+    "Nottingham",
+    "Nottinghamshire",
+    "Derbyshire",
+    "Leicestershire",
+    "East Midlands"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@rvgpl?utm_source=simonrobert_web_design&utm_medium=referral\">Ravigopal Kesari</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

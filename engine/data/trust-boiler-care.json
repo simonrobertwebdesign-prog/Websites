@@ -1,0 +1,187 @@
+{
+  "slug": "trust-boiler-care",
+  "mode": "preview",
+  "accent": "#2580BD",
+  "business": {
+    "name": "Trust Boiler Care",
+    "short": "Trust Boiler Care",
+    "sub": "Plumbing & Heating",
+    "logo_icon": "flame",
+    "trade": "Boilers, plumbing & heating",
+    "town": "Cheadle",
+    "county": "Cheshire",
+    "phone": "07984 018474",
+    "phone_tel": "07984018474",
+    "email": "adgas321@gmail.com",
+    "hours": "",
+    "company_line": "Trust Boiler Care Ltd · Company no. 08334026"
+  },
+  "seo": {
+    "title": "Trust Boiler Care – Boiler Repairs & Heating in Cheadle",
+    "description": "Boiler repairs, installations, servicing and plumbing in Cheadle and South Manchester, with over 25 years' experience in the industry."
+  },
+  "hero": {
+    "eyebrow": "Cheadle · South Manchester",
+    "h1": "Boiler broken?",
+    "h1_accent": "We're here to help.",
+    "lead": "My name is Adrian and I am genuinely passionate about my job. We have over 25 years' experience, specialising in plumbing, gas fitting and heating.",
+    "image": "https://images.unsplash.com/photo-1574025881086-ecef4816c658?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Radiator beneath a bright window"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "25+ years' experience",
+    "Rated 5.0 on Which?",
+    "Same day service"
+  ],
+  "marquee": [
+    "Boiler repair",
+    "Boiler installation",
+    "Boiler servicing",
+    "Combi boilers",
+    "Radiators",
+    "Central heating",
+    "Underfloor heating",
+    "Unvented cylinders",
+    "Power flushing",
+    "Plumbing",
+    "Emergency call-outs"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Boilers, heating",
+      "and plumbing."
+    ],
+    "intro": "Nothing is too much trouble, and we will always come with a smile. We offer same day service to help those most in need.",
+    "items": [
+      {
+        "title": "Boiler repair",
+        "text": "Boiler repairs, with a same day service.",
+        "icon": "wrench"
+      },
+      {
+        "title": "New boilers",
+        "text": "Boiler installation, including combi boilers.",
+        "icon": "flame"
+      },
+      {
+        "title": "Servicing",
+        "text": "Regular boiler servicing.",
+        "icon": "shield"
+      },
+      {
+        "title": "Central heating",
+        "text": "Radiators, central heating and underfloor heating.",
+        "icon": "house"
+      },
+      {
+        "title": "Cylinders",
+        "text": "Unvented cylinder installation and maintenance.",
+        "icon": "drop"
+      },
+      {
+        "title": "Plumbing & power flushing",
+        "text": "Plumbing services and power flushing.",
+        "icon": "board"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Adrian replaced our old 200L hot water tank with a new one, along with a wooden support plinth. Clean, tidy and professional service all around. There was no messing us about - he kept us updated, planned the work and completed it as promised. Thoroughly recommend!",
+        "who": "Customer in Greater Manchester",
+        "label": "Which? review"
+      },
+      {
+        "text": "Adrian and team fitted a new boiler for me at very short notice. They did a good job, quickly and were very punctual. Very friendly. I wouldn't hesitate to use them again - indeed I already have.",
+        "who": "Customer in Cheshire East",
+        "label": "Which? review"
+      },
+      {
+        "text": "I was really happy with the work Adrian did on my boiler. There was great communication about when work would take place and really clear explanation of the work that was needed. … I wouldn't hesitate to recommend them.",
+        "who": "Customer in Greater Manchester",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler repair",
+        "wrench"
+      ],
+      [
+        "New boiler",
+        "flame"
+      ],
+      [
+        "Service",
+        "shield"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Plumbing",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Trust Boiler Care Limited is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We operate in South Manchester, from our base in Cheadle."
+    },
+    {
+      "q": "Can you come the same day?",
+      "a": "We offer same day service to make sure we can help those most in need. Call 07984 018474."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07984 018474. We offer free, no obligation itemised quotes."
+    }
+  ],
+  "cta": {
+    "heading": "Need help with your boiler?"
+  },
+  "areas": [
+    "Cheadle",
+    "South Manchester"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@umby?utm_source=simonrobert_web_design&utm_medium=referral\">Umberto</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

@@ -1,0 +1,192 @@
+{
+  "slug": "minster-conservatories",
+  "mode": "preview",
+  "accent": "#3A8A4E",
+  "business": {
+    "name": "Minster Conservatories",
+    "short": "Minster",
+    "sub": "Conservatories, Doors & Windows",
+    "logo_icon": "house",
+    "trade": "Conservatories, doors & windows",
+    "town": "Southwell",
+    "county": "Nottinghamshire",
+    "phone": "01636 819477",
+    "phone_tel": "01636819477",
+    "email": "minsterdesigns@outlook.com",
+    "hours": "Mon–Fri 8am–8pm, Sat 8am–2pm",
+    "company_line": "Minster Conservatories, Doors & Windows Ltd · Company no. 08487055"
+  },
+  "seo": {
+    "title": "Minster Conservatories – Conservatories, Doors & Windows in Southwell",
+    "description": "Family-run company in Southwell, Nottinghamshire with 20 years' experience supplying and fitting conservatories, orangeries, doors and windows."
+  },
+  "hero": {
+    "eyebrow": "Southwell · Nottinghamshire",
+    "h1": "Windows, doors",
+    "h1_accent": "and garden rooms.",
+    "lead": "A full-service, design and build family run company. Our goal is to help you design and build your dream conservatory, and to make the process easy and enjoyable.",
+    "image": "https://images.unsplash.com/photo-1761158497156-c8f202a07b42?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "House with large windows and a glass sunroom"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family run",
+    "20 years' experience",
+    "Rated 5.0 on Which?"
+  ],
+  "marquee": [
+    "Conservatories",
+    "Orangeries",
+    "Garden rooms",
+    "Bi-fold doors",
+    "Patio doors",
+    "French doors",
+    "Composite doors",
+    "Front doors",
+    "uPVC windows",
+    "Aluminium windows",
+    "Triple glazing",
+    "Double glazing repairs"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Designed with you,",
+      "fitted with care."
+    ],
+    "intro": "Our company is based on the belief that our customers' needs are of the utmost importance. Much of our business is from repeat customers and referrals.",
+    "items": [
+      {
+        "title": "Conservatories",
+        "text": "Edwardian and Victorian conservatories, designed and built.",
+        "icon": "house"
+      },
+      {
+        "title": "Orangeries & garden rooms",
+        "text": "Spaces you can comfortably use in all seasons.",
+        "icon": "leaf"
+      },
+      {
+        "title": "Doors",
+        "text": "Bi-fold, patio, French, composite, aluminium and front doors.",
+        "icon": "board"
+      },
+      {
+        "title": "Windows",
+        "text": "uPVC and aluminium windows, double and triple glazing, and Velux windows.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Repairs",
+        "text": "Conservatory and double glazing repairs and maintenance.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Extensions",
+        "text": "Extensions for when you need more room.",
+        "icon": "hammer"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We are absolutely delighted with the work completed at our home. The design, care and attention before and during the installation have been fantastic. Everyone involved has been so professional, with incredible attention to detail. Fantastic product, and fantastic service, we can highly recommend!",
+        "who": "Customer in Nottinghamshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Would highly recommend this company after having all new doors and windows to my 100 year plus cottage. The Cottage was treated sympathetically and was not an easy job for Jon and his team. The end result has given the Cottage a total face lift. …",
+        "who": "Customer in Nottinghamshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "We have had many jobs completed by this company and are thrilled with the experience from start to finish. They listened to what we wanted and happily accommodated any changes throughout the work. … Would definitely recommend.",
+        "who": "Customer in Nottinghamshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Conservatory",
+        "house"
+      ],
+      [
+        "Orangery / garden room",
+        "leaf"
+      ],
+      [
+        "Doors",
+        "board"
+      ],
+      [
+        "Windows",
+        "sparkle"
+      ],
+      [
+        "Repair",
+        "wrench"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Minster Conservatories Doors & Windows Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Where do you work?",
+      "a": "We supply and fit in Southwell and all surrounding areas, including Lincoln, Newark, Nottingham, Grantham, Bottesford and Ravenshead."
+    },
+    {
+      "q": "Can you help with the design?",
+      "a": "Yes. We are a full-service design and build company, and your consultation is free."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01636 819477. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Let's discuss your ideas."
+  },
+  "areas": [
+    "Southwell",
+    "Newark",
+    "Nottingham",
+    "Lincoln",
+    "Grantham",
+    "Bottesford",
+    "Ravenshead"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@umairaliasad?utm_source=simonrobert_web_design&utm_medium=referral\">Umair Ali Asad</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

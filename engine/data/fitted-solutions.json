@@ -1,0 +1,191 @@
+{
+  "slug": "fitted-solutions",
+  "mode": "preview",
+  "accent": "#B3722F",
+  "business": {
+    "name": "Fitted Solutions",
+    "short": "Fitted Solutions",
+    "sub": "Kitchens, Bathrooms & Joinery",
+    "logo_icon": "hammer",
+    "trade": "Kitchen, bathroom & joinery fitters",
+    "town": "Derby",
+    "county": "Derbyshire",
+    "phone": "07815 191003",
+    "phone_tel": "07815191003",
+    "email": "sam@fittedsolutions.co.uk",
+    "hours": "Mon–Fri 8am–5pm",
+    "company_line": "Fitted Solutions Ltd · Company no. 05691718"
+  },
+  "seo": {
+    "title": "Fitted Solutions – Kitchen & Bathroom Fitters in Derby",
+    "description": "Kitchens, bathrooms, bedrooms, loft and garage conversions and garden rooms across Derby and the East Midlands. Established in 2006 by Sam Fisher."
+  },
+  "hero": {
+    "eyebrow": "Derby · East Midlands",
+    "h1": "Kitchens, bathrooms",
+    "h1_accent": "and bespoke joinery.",
+    "lead": "Established in 2006 by Sam Fisher, with a promise to deliver exceptional craftsmanship and first class customer service. No job is too big or too small.",
+    "image": "https://images.unsplash.com/photo-1730991568658-ad8638395a9e?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Light grey kitchen with an island and pendant lights"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Established 2006",
+    "BIKBBI member",
+    "City & Guilds accredited"
+  ],
+  "marquee": [
+    "Kitchen fitting",
+    "Kitchen design",
+    "Kitchen worktops",
+    "Granite worktops",
+    "Bathrooms",
+    "Bedrooms",
+    "Fitted wardrobes",
+    "Loft conversions",
+    "Garage conversions",
+    "Garden rooms",
+    "Joinery",
+    "Log cabins"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "From the smallest redesign",
+      "to the largest build."
+    ],
+    "intro": "We can work to your specification and budget, doing our bit to turn your house into a home you can be proud of.",
+    "items": [
+      {
+        "title": "Kitchens",
+        "text": "Kitchen design and installation, with worktops including granite.",
+        "icon": "cup"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Complete bathroom fitting.",
+        "icon": "drop"
+      },
+      {
+        "title": "Bedrooms",
+        "text": "Fitted bedrooms and wardrobes.",
+        "icon": "board"
+      },
+      {
+        "title": "Loft & garage conversions",
+        "text": "Turning unused space into a room you can use.",
+        "icon": "house"
+      },
+      {
+        "title": "Garden rooms",
+        "text": "Garden rooms, log cabins and summer houses.",
+        "icon": "leaf"
+      },
+      {
+        "title": "Joinery",
+        "text": "Joinery and carpentry around the home.",
+        "icon": "hammer"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "… They worked very quickly and the end result was perfect in every way with great attention to detail. Usually when I have had a job done in the past, there are one or two niggles afterwards but I can truthfully say that the kitchen is exactly as we wanted it and was fitted with the minimum amount of inconvenience. …",
+        "who": "Customer in Derbyshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "I had the pleasure of having Sam do my fitted wardrobes. … He ended up being able to do the job in one day and did it to an incredibly high standard. … The wardrobes look absolutely gorgeous and I’m one happy customer. …",
+        "who": "Customer in Nottinghamshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "… They worked with us to create our dream bathroom within our budget and made recommendations to improve our initial plans. … I would definitely recommend and we will definitely use them again! Thank you.",
+        "who": "Customer in Leicestershire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Kitchen",
+        "cup"
+      ],
+      [
+        "Bathroom",
+        "drop"
+      ],
+      [
+        "Bedroom",
+        "board"
+      ],
+      [
+        "Conversion",
+        "house"
+      ],
+      [
+        "Garden room",
+        "leaf"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Fitted Solutions Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Where do you work?",
+      "a": "We cover the East Midlands, and have completed jobs in Derby, Leicester, Nottingham and beyond."
+    },
+    {
+      "q": "Are you accredited?",
+      "a": "Yes. Sam is accredited by City & Guilds and CSCS, and we are members of BIKBBI."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07815 191003 for your free, no obligation quote."
+    }
+  ],
+  "cta": {
+    "heading": "Planning a new kitchen or bathroom?"
+  },
+  "areas": [
+    "Derby",
+    "Leicester",
+    "Nottingham",
+    "Derbyshire",
+    "East Midlands"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@the_knurled_project?utm_source=simonrobert_web_design&utm_medium=referral\">Paul Yarnell</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

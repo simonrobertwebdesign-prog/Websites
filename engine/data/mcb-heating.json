@@ -1,0 +1,193 @@
+{
+  "slug": "mcb-heating",
+  "mode": "preview",
+  "accent": "#CC5C1C",
+  "business": {
+    "name": "MCB Heating",
+    "short": "MCB Heating",
+    "sub": "Heating & Hot Water",
+    "logo_icon": "flame",
+    "trade": "Heating & gas engineers",
+    "town": "Nottingham",
+    "county": "Nottinghamshire",
+    "phone": "0115 704 3877",
+    "phone_tel": "01157043877",
+    "email": "enquiries@mcbph.co.uk",
+    "hours": "Mon–Fri 7:30am–6pm, Sat 8am–12pm",
+    "company_line": "MCB Heating Ltd · Company no. 12967186"
+  },
+  "seo": {
+    "title": "MCB Heating – Boilers & Heating Engineers in Nottingham",
+    "description": "Gas Safe registered heating engineers in Nottingham: boiler installation, repair and servicing, central heating, unvented hot water and landlord gas safety checks."
+  },
+  "hero": {
+    "eyebrow": "Nottingham · Nottinghamshire",
+    "h1": "Heating and hot water,",
+    "h1_accent": "done properly.",
+    "lead": "Set up by Marcus Baker, Gas Safe registered since 2010. We have been carrying out heating and gas work for the people of Nottinghamshire for over 10 years.",
+    "image": "https://images.unsplash.com/photo-1599028274529-31020a1fc1f7?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "White radiator on a wall"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe registered since 2010",
+    "Rated 5.0 on Which?",
+    "Over 10 years in Nottinghamshire"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler repair",
+    "Boiler servicing",
+    "Central heating",
+    "Radiators",
+    "Power flushing",
+    "Unvented hot water",
+    "Landlord gas safety checks",
+    "Gas fires",
+    "Gas cookers",
+    "Smart controls",
+    "Gas safety testing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "From a boiler service",
+      "to a full system."
+    ],
+    "intro": "We work in all areas of domestic central heating, hot water and gas servicing. No matter the size of the job, we are here to help.",
+    "items": [
+      {
+        "title": "Boilers",
+        "text": "Boiler installation, repair and annual servicing.",
+        "icon": "flame"
+      },
+      {
+        "title": "Central heating",
+        "text": "Full systems, radiators, valves and pumps.",
+        "icon": "house"
+      },
+      {
+        "title": "Hot water",
+        "text": "Unvented systems that give mains pressure hot water to more than one bathroom.",
+        "icon": "drop"
+      },
+      {
+        "title": "Landlord checks",
+        "text": "Landlord gas safety checks and certificates.",
+        "icon": "board"
+      },
+      {
+        "title": "Power flushing",
+        "text": "Power flushing for radiators that are not working as well as they used to.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Gas fires & cookers",
+        "text": "Gas fire servicing and repair, and gas cooker installation.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "After advice from Marcus, my new boiler was installed on time and at the quoted cost, and with minimal disturbance. I was kept fully informed throughout the installation. … I am very pleased to have found MCB and Marcus and would recommend them without hesitation.",
+        "who": "Customer in Nottinghamshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Great service from Marcus as usual. He is prompt, tidy and aways professional. Highly recommended. 10 out of 10",
+        "who": "Customer in Nottinghamshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "I was given a time slot and, as promised, received a call when Luke was on his way. … All was completed without any fuss and at a reasonable cost. I would use this company again and recommend to others.",
+        "who": "Customer in Nottingham",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Service / repair",
+        "wrench"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Hot water",
+        "drop"
+      ],
+      [
+        "Landlord check",
+        "board"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. MCB Heating Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you Gas Safe registered?",
+      "a": "Yes. MCB Heating has been Gas Safe registered since 2010."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We work throughout Nottingham and further afield, including Arnold, Hucknall, Carlton, West Bridgford, Beeston and Stapleford."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 0115 704 3877 for a free quote."
+    }
+  ],
+  "cta": {
+    "heading": "Need a heating engineer in Nottingham?"
+  },
+  "areas": [
+    "Nottingham",
+    "Arnold",
+    "Hucknall",
+    "Carlton",
+    "West Bridgford",
+    "Beeston",
+    "Stapleford"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@julianhochgesang?utm_source=simonrobert_web_design&utm_medium=referral\">Julian Hochgesang</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "the-heatons-painter",
+  "mode": "preview",
+  "accent": "#CF5F2E",
+  "business": {
+    "name": "The Heatons Painter",
+    "short": "The Heatons Painter",
+    "sub": "Painting & Handyman",
+    "logo_icon": "brush",
+    "trade": "Painters & decorators",
+    "town": "Stockport",
+    "county": "Greater Manchester",
+    "phone": "07506 289583",
+    "phone_tel": "07506289583",
+    "email": "mwodrow@gmail.com",
+    "hours": "Mon–Sat 9:30am–5pm",
+    "company_line": "The Heatons Painter Ltd · Company no. 16029335"
+  },
+  "seo": {
+    "title": "The Heatons Painter – Painting, Decorating & Handyman in Stockport",
+    "description": "Painting, decorating, plastering, tiling and handyman work in Stockport and Greater Manchester, from single rooms to full home makeovers."
+  },
+  "hero": {
+    "eyebrow": "Stockport · Greater Manchester",
+    "h1": "Single rooms",
+    "h1_accent": "to home makeovers.",
+    "lead": "We mainly do painting and repair work. We also do plastering and joinery, and often use all of these skills when decorating homes and offices.",
+    "image": "https://images.unsplash.com/photo-1621685682093-3b8016dcb57d?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Paint brush resting in a tin of white paint"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Approved for Landlords on Which?",
+    "Homes & offices",
+    "No job too small"
+  ],
+  "marquee": [
+    "Interior painting",
+    "Exterior painting",
+    "Wallpapering",
+    "Plaster repairs",
+    "Kitchen tiling",
+    "Bathroom tiling",
+    "Floor tiling",
+    "Furniture assembly",
+    "Curtain rails",
+    "Blocked drains",
+    "Radiator fitting",
+    "Handyman jobs"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Painting, repairs",
+      "and the odd jobs."
+    ],
+    "intro": "Our aim is to be a one stop shop for householders and businesses, able to improve homes and business premises from restoration to basic plumbing and plastering.",
+    "items": [
+      {
+        "title": "Painting",
+        "text": "House painting inside and outside, from single rooms to whole homes and offices.",
+        "icon": "brush"
+      },
+      {
+        "title": "Wallpapering",
+        "text": "Wallpapering as part of a room refresh or a full redecoration.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Plaster repairs",
+        "text": "Plastering and repairs before the paint goes on.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Tiling",
+        "text": "Kitchen, bathroom and floor tiling.",
+        "icon": "house"
+      },
+      {
+        "title": "Handyman jobs",
+        "text": "Curtain rails, furniture assembly, pictures hung and more.",
+        "icon": "wrench"
+      },
+      {
+        "title": "For landlords",
+        "text": "Painting, repairs and maintenance for rented homes. Approved for Landlords on Which?",
+        "icon": "board"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "… Mark supervised the project with real care, staying on top of every detail and making sure the team delivered high‑quality work. … I am extremely happy with the outcome and would recommend them without hesitation.",
+        "who": "Customer in Greater Manchester",
+        "label": "Which? review"
+      },
+      {
+        "text": "Did a great job painting our bedroom window bay ceiling which had a damp issue. Mark used excellent paints and did a tidy and clean job. Excellent customer service and value",
+        "who": "Customer in Greater Manchester",
+        "label": "Which? review"
+      },
+      {
+        "text": "I own two pubs in Manchesters northern quarter and Mark and the team put up exterior festoon lighting for us. It looks fantastic and their prices were very reasonable. They were great to deal with and friendly and accommodating. Highly recommend",
+        "who": "Customer in Greater Manchester",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Painting",
+        "brush"
+      ],
+      [
+        "Wallpapering",
+        "sparkle"
+      ],
+      [
+        "Plaster repair",
+        "hammer"
+      ],
+      [
+        "Tiling",
+        "house"
+      ],
+      [
+        "Handyman",
+        "wrench"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. The Heatons Painter Limited is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you work for landlords?",
+      "a": "Yes. We are Approved for Landlords on Which? Trusted Traders, for single-let properties."
+    },
+    {
+      "q": "Do you take on small jobs?",
+      "a": "Yes. No job is too small for us, from hanging pictures to plastering repairs."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07506 289583. We can visit you and give you a free quote."
+    }
+  ],
+  "cta": {
+    "heading": "Ready to freshen up your home?"
+  },
+  "areas": [
+    "Stockport",
+    "Greater Manchester"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@hjkp?utm_source=simonrobert_web_design&utm_medium=referral\">henry perks</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

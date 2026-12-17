@@ -1,0 +1,188 @@
+{
+  "slug": "dobson-and-clarke",
+  "mode": "preview",
+  "accent": "#168585",
+  "business": {
+    "name": "Dobson & Clarke",
+    "short": "Dobson & Clarke",
+    "sub": "Plumbing, Heating & Building",
+    "logo_icon": "flame",
+    "trade": "Plumbing, heating & building",
+    "town": "Sheffield",
+    "county": "South Yorkshire",
+    "phone": "0114 235 0371",
+    "phone_tel": "01142350371",
+    "email": "dobsonandclarke@hotmail.com",
+    "hours": "Mon–Sat 9am–5pm",
+    "company_line": "Dobson & Clarke Ltd · Company no. 08026472"
+  },
+  "seo": {
+    "title": "Dobson & Clarke – Plumbing, Heating & Bathrooms in Sheffield",
+    "description": "Plumbing, heating, bathroom and building specialists in Sheffield since 1975. Gas Safe registered and Worcester Bosch accredited installers."
+  },
+  "hero": {
+    "eyebrow": "Sheffield · Since 1975",
+    "h1": "Plumbing, heating",
+    "h1_accent": "and bathrooms.",
+    "lead": "Dobson & Clarke was established in 1975. Gary has worked here since 1991 and became sole owner in 2007, with a team who have stayed since their apprenticeships.",
+    "image": "https://images.unsplash.com/photo-1668910234725-67cf73dc3add?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Bright bathroom with a glass shower"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Established 1975",
+    "Gas Safe registered",
+    "Worcester Bosch accredited"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler servicing",
+    "Boiler repair",
+    "Central heating",
+    "Bathroom installation",
+    "Wet rooms",
+    "Electric showers",
+    "Kitchen installation",
+    "Extensions",
+    "Loft conversions",
+    "Power flushing",
+    "Gas safety checks"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "One team for heating,",
+      "bathrooms and building."
+    ],
+    "intro": "From a straightforward bathroom replacement to an ultra modern wet room, and from a combination boiler to bespoke heating for larger houses.",
+    "items": [
+      {
+        "title": "Boilers",
+        "text": "Boiler installation, repair and servicing by Worcester Bosch accredited installers.",
+        "icon": "flame"
+      },
+      {
+        "title": "Central heating",
+        "text": "Central heating installation, radiators, underfloor heating and power flushing.",
+        "icon": "house"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Bathroom replacements, wet rooms and electric showers.",
+        "icon": "drop"
+      },
+      {
+        "title": "Plumbing",
+        "text": "General plumbing, immersion heaters and unvented cylinders.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Kitchens & building",
+        "text": "Kitchen installation, extensions, loft conversions and joinery.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Landlords",
+        "text": "Gas safety certificates and appliance checks.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "I’ve used Gary on several occasions to complete the annual service of my boiler. He’s always on time, is a great guy to deal with and always incredibly helpful. I’d have no hesitation in recommending him. Great service all round",
+        "who": "Customer in Derbyshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Dobson and Clarke did a fantastic job for us; from the first visit to suggest ideas for a new shower cubicle and the initial quote through to completion of the work. … The work was carried out to a high standard and within time. Would definitely recommend.",
+        "who": "Customer in South Yorkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Many thanks to Gary and Harvey for their great work on our leaky bathroom - from the first contact the project was handled expertly and efficiently, with excellent communication throughout - much appreciated! …",
+        "who": "Customer in South Yorkshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Bathroom",
+        "drop"
+      ],
+      [
+        "Plumbing",
+        "wrench"
+      ],
+      [
+        "Kitchen / building",
+        "hammer"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Dobson & Clarke Limited is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you Gas Safe registered?",
+      "a": "Yes. Our Gas Safe Register number is 10551."
+    },
+    {
+      "q": "Do you work for landlords?",
+      "a": "Yes. We support landlords with gas safety certificates and appliance checks."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 0114 235 0371 or 07979 598401. Our quotes are free."
+    }
+  ],
+  "cta": {
+    "heading": "Need a plumber or heating engineer?"
+  },
+  "areas": [
+    "Sheffield",
+    "South Yorkshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@3dottawa?utm_source=simonrobert_web_design&utm_medium=referral\">Point3D Commercial Imaging Ltd.</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

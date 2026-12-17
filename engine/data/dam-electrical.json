@@ -1,0 +1,191 @@
+{
+  "slug": "dam-electrical",
+  "mode": "preview",
+  "accent": "#B07A00",
+  "business": {
+    "name": "DAM Electrical & Security",
+    "short": "DAM Electrical",
+    "sub": "Electrical, Solar & Security",
+    "logo_icon": "bolt",
+    "trade": "Electricians & solar installers",
+    "town": "Doncaster",
+    "county": "South Yorkshire",
+    "phone": "0800 066 3875",
+    "phone_tel": "08000663875",
+    "email": "dave@damelectrical.co.uk",
+    "hours": "",
+    "company_line": "DAM Electrical & Security Ltd · Company no. 04376835"
+  },
+  "seo": {
+    "title": "DAM Electrical & Security – Electricians & Solar in Doncaster",
+    "description": "Family-run electricians near Doncaster since 2002: solar panels and batteries, EV chargers, rewires, alarms, CCTV and electrical testing for homes and businesses."
+  },
+  "hero": {
+    "eyebrow": "Doncaster · Rotherham · Yorkshire",
+    "h1": "We keep you",
+    "h1_accent": "switched on.",
+    "lead": "A family run company established in 2002, headed by David Mullis. We install everything from a single socket to the wiring of a shopping centre.",
+    "image": "https://images.unsplash.com/photo-1787672358341-e18caf31f429?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Brick house with solar panels on the roof"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "MCS, NICEIC & NAPIT registered",
+    "Established 2002",
+    "Family run"
+  ],
+  "marquee": [
+    "Solar panels",
+    "Solar maintenance",
+    "EV chargers",
+    "Rewires",
+    "Extra sockets",
+    "Intruder alarms",
+    "CCTV",
+    "Door access",
+    "Smoke alarms",
+    "LED lighting",
+    "Electrical testing",
+    "PAT testing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Electrics, solar",
+      "and security."
+    ],
+    "intro": "No job is too small for our team. We work for homes, businesses and renewable energy customers.",
+    "items": [
+      {
+        "title": "Solar panels",
+        "text": "Solar PV panels supplied, installed and maintained.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "EV charging",
+        "text": "Electric vehicle charging points for homes and businesses.",
+        "icon": "car"
+      },
+      {
+        "title": "Home electrics",
+        "text": "Rewires, additional sockets, LED lighting and smoke alarms.",
+        "icon": "house"
+      },
+      {
+        "title": "Alarms & CCTV",
+        "text": "Intruder alarms, CCTV, door entry and access systems.",
+        "icon": "shield"
+      },
+      {
+        "title": "Commercial",
+        "text": "Three phase systems, cable management, fire alarms and emergency lighting.",
+        "icon": "board"
+      },
+      {
+        "title": "Testing",
+        "text": "Electrical testing, periodic inspections and PAT testing.",
+        "icon": "search"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Arrived promptly at the agreed time. Polite, pleasant and efficient. Returned the next day for follow-up work. All in all, an excellent service. Would have no hesitation in recommending Dave and his team 100%.",
+        "who": "Customer in East Riding of Yorkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Dave and Craig identified the problem and fitted the solution within a few days. Their attitude, standard of knowledge and workmanship is first class. The price for the job was great too. I would definitely recommend.",
+        "who": "Customer in South Yorkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Installed solar pv system, hybrid inverter, panels, and battery, All works carried out in the agreed time frame, Punctual, very friendly, helpful at all times, neat and tidy. Explained the system functions in a very easy manner to understand. …",
+        "who": "Customer in North Lincolnshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Solar panels",
+        "sparkle"
+      ],
+      [
+        "EV charger",
+        "car"
+      ],
+      [
+        "Home electrics",
+        "house"
+      ],
+      [
+        "Alarm / CCTV",
+        "shield"
+      ],
+      [
+        "Commercial",
+        "board"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. DAM Electrical & Security Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you registered?",
+      "a": "Yes. We are MCS, NICEIC, NAPIT, RECC, TrustMark and ECA registered."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "Our office is in Conisbrough, between Doncaster and Rotherham, with good links to all of Yorkshire, the North Midlands and Lincolnshire."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 0800 066 3875 or 07838 189840. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Thinking about solar or need an electrician?"
+  },
+  "areas": [
+    "Doncaster",
+    "Rotherham",
+    "Conisbrough",
+    "Yorkshire",
+    "North Midlands",
+    "Lincolnshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@divaris?utm_source=simonrobert_web_design&utm_medium=referral\">Divaris Shirichena</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

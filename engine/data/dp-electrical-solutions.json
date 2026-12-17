@@ -1,0 +1,183 @@
+{
+  "slug": "dp-electrical-solutions",
+  "mode": "preview",
+  "accent": "#3D6FD6",
+  "business": {
+    "name": "D.P. Electrical Solutions",
+    "short": "D.P. Electrical",
+    "sub": "Electrician · Sheffield",
+    "logo_icon": "bulb",
+    "trade": "Electricians",
+    "town": "Sheffield",
+    "county": "South Yorkshire",
+    "phone": "07904 244712",
+    "phone_tel": "07904244712",
+    "email": "dp.electrical@sky.com",
+    "hours": "Mon–Fri 8am–5pm, Sat–Sun 8am–4pm",
+    "company_line": "D.P. Electrical Solutions Ltd · Company no. 07666152"
+  },
+  "seo": {
+    "title": "D.P. Electrical Solutions – Dean the Electrician, Sheffield",
+    "description": "Dean Pike, electrician in Sheffield. In the trade since 1998: installations, repairs, fuse boards, rewiring, testing, outdoor wiring and landlord safety certificates."
+  },
+  "hero": {
+    "eyebrow": "Sheffield · South Yorkshire",
+    "h1": "Dean the electrician.",
+    "h1_accent": "Reliable and friendly.",
+    "lead": "My name is Dean Pike, Dean the electrician as many of my customers call me. I have been in the electrical industry since 1998.",
+    "image": "https://images.unsplash.com/photo-1767514536570-83d70c024247?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Neatly connected wires in an electrical junction box"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Approved for Landlords on Which?",
+    "In the trade since 1998",
+    "Rated 5.0 on Which?"
+  ],
+  "marquee": [
+    "Electrical installations",
+    "Electrical repairs",
+    "Emergency electrical work",
+    "Electrical testing",
+    "Fuse boards",
+    "Landlord safety certificates",
+    "Rewiring",
+    "Outdoor wiring"
+  ],
+  "services": {
+    "eyebrow": "What I do",
+    "heading": [
+      "Work I would be happy",
+      "with in my own home."
+    ],
+    "intro": "I never leave a job if I would not be satisfied with it in my own home, and I treat people the way I would like to be treated myself.",
+    "items": [
+      {
+        "title": "Installations",
+        "text": "Electrical installations around the home and workplace.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Repairs & emergencies",
+        "text": "Electrical repairs and emergency electrical services.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Fuse boards",
+        "text": "Fuse boards replaced and upgraded.",
+        "icon": "shield"
+      },
+      {
+        "title": "Rewiring",
+        "text": "Rewiring for homes and other properties.",
+        "icon": "house"
+      },
+      {
+        "title": "Testing & certificates",
+        "text": "Electrical testing and landlord safety certificates.",
+        "icon": "board"
+      },
+      {
+        "title": "Outdoor wiring",
+        "text": "Outdoor electrical wiring for gardens and patios.",
+        "icon": "bulb"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Dean was recommended to us to fit outdoor electrical cabling for our new patio at the bottom of the garden, together with fitting weatherproof sockets. … His work is to a high standard and we were very satisfied with the finished job. …",
+        "who": "Customer in South Yorkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Called Dean on a Saturday morning with a problem with fuses tripping. He responded quickly and came around later that day to confirm that all was fine. … He arrived on time and carried out the work efficiently, despite the bitterly cold weather. Everything now working well.",
+        "who": "Customer in South Yorkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Dean has done a great job for us, replacing a faulty wireless dual controller for our lighting in 2 rooms. … Dean is very friendly, and happy to explain what work is needed. He is careful around the house, leaving everything clean and tidy. …",
+        "who": "Customer in South Yorkshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Installation",
+        "bolt"
+      ],
+      [
+        "Repair",
+        "wrench"
+      ],
+      [
+        "Fuse board",
+        "shield"
+      ],
+      [
+        "Rewire",
+        "house"
+      ],
+      [
+        "Testing / certificate",
+        "board"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. D.P. Electrical Solutions Limited is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you work for landlords?",
+      "a": "Yes. I am Approved for Landlords on Which? Trusted Traders, and I provide landlord safety certificates."
+    },
+    {
+      "q": "When are you open?",
+      "a": "Monday to Friday 8am to 5pm, and 8am to 4pm on Saturdays and Sundays."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07904 244712. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician in Sheffield?"
+  },
+  "areas": [
+    "Sheffield",
+    "South Yorkshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@vzickner?utm_source=simonrobert_web_design&utm_medium=referral\">Valentin Zickner</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}
