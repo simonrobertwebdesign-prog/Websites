@@ -1,0 +1,187 @@
+{
+  "slug": "rb-electrical-cambridge",
+  "mode": "preview",
+  "accent": "#A8680E",
+  "business": {
+    "name": "RB Electrical",
+    "short": "RB Electrical",
+    "sub": "Electricians · Cambridge",
+    "logo_icon": "bulb",
+    "trade": "Electricians",
+    "town": "Cambridge",
+    "county": "Cambridgeshire",
+    "phone": "07711 688777",
+    "phone_tel": "07711688777",
+    "email": "richard@rbelectrical.co.uk",
+    "hours": "",
+    "company_line": "R B Electrical (Cambridge) Ltd · Company no. 04793465"
+  },
+  "seo": {
+    "title": "RB Electrical – Electrician in Cambridge",
+    "description": "Electrical installations, repairs and maintenance in Cambridge, with over 25 years' experience. NICEIC domestic installers for homes, shops, offices and factories."
+  },
+  "hero": {
+    "eyebrow": "Cambridge · Cambridgeshire",
+    "h1": "Cambridge electrics,",
+    "h1_accent": "done right.",
+    "lead": "RB Electrical is owned and run by Richard Ball, who was born and brought up in Cambridge, with over 25 years' experience in the area.",
+    "image": "https://images.unsplash.com/photo-1771862956702-4e8b247e28b5?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Modern kitchen with pendant lights"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "NICEIC domestic installers",
+    "Over 25 years' experience",
+    "No job too small"
+  ],
+  "marquee": [
+    "Repairs",
+    "Fault finding",
+    "New lighting",
+    "Extra sockets",
+    "Outside lights",
+    "Kitchen wiring",
+    "Fuse boards",
+    "Electric showers",
+    "LED upgrades",
+    "Security lighting",
+    "Data point wiring",
+    "Three phase supplies"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Homes, shops,",
+      "offices and factories."
+    ],
+    "intro": "We offer a local, friendly service and carry out work in all types of premises: domestic, commercial and industrial.",
+    "items": [
+      {
+        "title": "Repairs & faults",
+        "text": "Broken sockets and lights repaired, and circuit faults found.",
+        "icon": "search"
+      },
+      {
+        "title": "Lighting",
+        "text": "New, outdoor, LED and security lighting.",
+        "icon": "bulb"
+      },
+      {
+        "title": "Kitchens",
+        "text": "Kitchen wiring, and additional switches and sockets.",
+        "icon": "house"
+      },
+      {
+        "title": "Fuse boards",
+        "text": "Old domestic fuse boxes replaced with modern MCB/RCD boards.",
+        "icon": "board"
+      },
+      {
+        "title": "Shops & offices",
+        "text": "Lighting systems, sockets, lamp replacement and data points.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Industrial",
+        "text": "Fault finding on machines, new supplies, and high and low bay lighting.",
+        "icon": "bolt"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We are extremely happy with the electrical work Richard did in our kitchen over the past couple of days. He was extremely reliable and arrived at the exact time he had informed us he would be coming. … We wouldn't hesitate to recommend Richard to anyone in the area …",
+        "who": "Customer in Cambridgeshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "I can highly recommend RB Electrical very good communication, the job was complete within 24 hours of me making an enquiry. Richard is a highly skilled, experienced electrician he did an excellent job of fitting two Philips Hue pendant lights and the work was finished to a high standard.",
+        "who": "Nicola in Cambridgeshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Richard is a very trustworthy electrician who is always friendly and efficient and proactive with safety issues. His work is always of the highest quality.",
+        "who": "Customer in Cambridgeshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Repair / fault",
+        "search"
+      ],
+      [
+        "Lighting",
+        "bulb"
+      ],
+      [
+        "Sockets",
+        "bolt"
+      ],
+      [
+        "Fuse board",
+        "board"
+      ],
+      [
+        "Commercial",
+        "wrench"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. R B Electrical (Cambridge) Limited is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you take on small jobs?",
+      "a": "Yes. No job is too small."
+    },
+    {
+      "q": "Can you help in an emergency?",
+      "a": "Yes, we offer emergency call out when required. Call 07711 688777."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07711 688777 or 01223 365200. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician in Cambridge?"
+  },
+  "areas": [
+    "Cambridge",
+    "Cambridgeshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@shoham_avisrur?utm_source=simonrobert_web_design&utm_medium=referral\">Shoham Avisrur</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

@@ -1,0 +1,185 @@
+{
+  "slug": "swph-plumbing-heating",
+  "mode": "preview",
+  "accent": "#1B7F9E",
+  "business": {
+    "name": "SWPH Plumbing & Heating",
+    "short": "SWPH",
+    "sub": "Plumbing & Heating",
+    "logo_icon": "drop",
+    "trade": "Plumbing, heating & boilers",
+    "town": "Hoddesdon",
+    "county": "Hertfordshire",
+    "phone": "01992 466599",
+    "phone_tel": "01992466599",
+    "email": "simonwoods3@msn.com",
+    "hours": "",
+    "company_line": "SWPH Ltd · Company no. 07328927"
+  },
+  "seo": {
+    "title": "SWPH – Plumbing, Heating & Boilers in Hoddesdon",
+    "description": "Plumbing, central heating and boiler repairs or replacements in and around Hoddesdon, with 24 hour emergency services."
+  },
+  "hero": {
+    "eyebrow": "Hoddesdon · Hertfordshire",
+    "h1": "Leaks, boilers,",
+    "h1_accent": "heating. Sorted.",
+    "lead": "Simon Woods is here for all your heating system needs, with affordable and reliable plumbing in and around Hoddesdon.",
+    "image": "https://images.unsplash.com/photo-1610278764397-388d11c35ddb?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Chrome tap over a white bathroom sink"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "24 hour emergency services",
+    "Herts Trading Standards Approved",
+    "Boilers & central heating"
+  ],
+  "marquee": [
+    "Emergency plumbing",
+    "Boiler installation",
+    "Boiler repair",
+    "Boiler servicing",
+    "Central heating",
+    "Radiators",
+    "Power flushing",
+    "Gas plumbing",
+    "Oil heating",
+    "Electrical testing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Plumbing, heating",
+      "and boilers."
+    ],
+    "intro": "We provide reliable services at affordable prices, from emergency repairs to full central heating installation.",
+    "items": [
+      {
+        "title": "Emergency plumbing",
+        "text": "24 hour emergency services when something goes wrong.",
+        "icon": "clock"
+      },
+      {
+        "title": "Boilers",
+        "text": "Boiler installation, repair and servicing.",
+        "icon": "flame"
+      },
+      {
+        "title": "Central heating",
+        "text": "Central heating installation and maintenance, and radiators.",
+        "icon": "house"
+      },
+      {
+        "title": "Power flushing",
+        "text": "Power flushing for your heating system.",
+        "icon": "drop"
+      },
+      {
+        "title": "Oil heating",
+        "text": "Oil heating as well as gas.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Electrical",
+        "text": "Electrical installations and testing services.",
+        "icon": "bolt"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Simon came late at night to fix a leak that had developed which was greatly appreciated. … He always keeps us fully informed of a job's progress and completes tasks to a high standard and cleans up very well after any job. …",
+        "who": "Customer in Essex",
+        "label": "Which? review"
+      },
+      {
+        "text": "Simon installed a megaflo cylinder for us and did a fabulous job. … Simon is very professional and knows his trade extremely well and can be trusted to always do a brilliant job … Our water is beautifully hot with great pressure and no more airlocks - thank you Simon!",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "We have used Simon before and didn't hesitate to use him again. His commitment to get a good job done stands out. Reliable, Honest and trustworthy. Highly Recommend.",
+        "who": "Gunner001",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Emergency",
+        "clock"
+      ],
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Power flush",
+        "drop"
+      ],
+      [
+        "Plumbing",
+        "wrench"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. SWPH Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you deal with emergencies?",
+      "a": "Yes. We offer 24 hour emergency services. Call 01992 466599."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We are based in Hoddesdon and work in and around the area."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01992 466599 or 07714 633729. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a plumber in Hoddesdon?"
+  },
+  "areas": [
+    "Hoddesdon",
+    "Hertfordshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@jefspeetjens?utm_source=simonrobert_web_design&utm_medium=referral\">Jos Speetjens</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

@@ -1,0 +1,186 @@
+{
+  "slug": "jc-barker-builders",
+  "mode": "preview",
+  "accent": "#B4532A",
+  "business": {
+    "name": "J & C Barker Builders",
+    "short": "J & C Barker",
+    "sub": "Builders · Bury",
+    "logo_icon": "hammer",
+    "trade": "Builders & roofers",
+    "town": "Bury",
+    "county": "Lancashire",
+    "phone": "01204 884098",
+    "phone_tel": "01204884098",
+    "email": "barkercj.jb@gmail.com",
+    "hours": "",
+    "company_line": "J & C Barker (Builders) Ltd · Company no. 04486815"
+  },
+  "seo": {
+    "title": "J & C Barker Builders – Family Builders in Bury, Lancashire",
+    "description": "Family builders in Bury with roots going back to 1955. Extensions, garage conversions, plastering, chimneys, lead work, gutters and roof repairs."
+  },
+  "hero": {
+    "eyebrow": "Bury · Lancashire",
+    "h1": "A family name",
+    "h1_accent": "in building.",
+    "lead": "My father Herbert Barker founded the business in Bury in 1955. The values remain the same: choice, value and high quality workmanship you can depend on.",
+    "image": "https://images.unsplash.com/photo-1704005446360-5f30e4276182?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Brick wall being built by hand"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family business",
+    "Roots going back to 1955",
+    "78 Which? reviews"
+  ],
+  "marquee": [
+    "Extensions",
+    "Garage conversions",
+    "Plastering",
+    "Building work",
+    "Chimneys",
+    "Lead work",
+    "Flat roofing",
+    "Guttering",
+    "Fascias & soffits",
+    "Emergency roofing",
+    "Double glazing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Building, roofing",
+      "and repairs."
+    ],
+    "intro": "A trusted, reliable local building contractor, established for over 50 years.",
+    "items": [
+      {
+        "title": "Extensions",
+        "text": "Home extensions and garage conversions.",
+        "icon": "house"
+      },
+      {
+        "title": "Building services",
+        "text": "General building work around your home.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Plastering",
+        "text": "Plastering and making good.",
+        "icon": "brush"
+      },
+      {
+        "title": "Chimneys & lead work",
+        "text": "Chimney repairs and lead work.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Roofing",
+        "text": "Flat roofing and an emergency roofing service.",
+        "icon": "roof"
+      },
+      {
+        "title": "Gutters & windows",
+        "text": "Guttering, fascias and soffits, plus double glazing.",
+        "icon": "drop"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Mr Barker came out promptly to look at work needing doing on the roof and the side wall. He prepared a detailed estimate and booked in the work. He arrived when planned and completed the work to a high standard. Those ridge tiles will last longer than me! …",
+        "who": "Customer in Greater Manchester",
+        "label": "Which? review"
+      },
+      {
+        "text": "Jim replaced the lintels above four windows and did some repointing in such cold and atrocious weather. He was prompt every day and worked really hard without a single complaint. His work is first class and I’m so happy with the finished job. …",
+        "who": "Customer in Greater Manchester",
+        "label": "Which? review"
+      },
+      {
+        "text": "… Jim is very easy to deal with and can be relied upon and is a pleasure to deal with. It is always difficult to find a reliable contractor but I would highly recommend Jim.",
+        "who": "Customer in Lancashire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Extension",
+        "house"
+      ],
+      [
+        "Roof / chimney",
+        "roof"
+      ],
+      [
+        "Gutters",
+        "drop"
+      ],
+      [
+        "Plastering",
+        "brush"
+      ],
+      [
+        "Building work",
+        "hammer"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. J & C Barker (Builders) Limited is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We are based in Bury and cover a radius of about 25 to 30 miles, and sometimes further depending on the job."
+    },
+    {
+      "q": "How long have you been going?",
+      "a": "The family business was founded in Bury in 1955 and has been established for over 50 years."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01204 884098 or 07931 303238. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Got a building job in mind?"
+  },
+  "areas": [
+    "Bury",
+    "Lancashire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@gowthamagm?utm_source=simonrobert_web_design&utm_medium=referral\">Gowtham AGM</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

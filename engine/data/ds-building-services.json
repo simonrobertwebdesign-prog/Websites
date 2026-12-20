@@ -1,0 +1,186 @@
+{
+  "slug": "ds-building-services",
+  "mode": "preview",
+  "accent": "#1D8271",
+  "business": {
+    "name": "DS Building Services",
+    "short": "DS Building",
+    "sub": "Building & Home Adaptations",
+    "logo_icon": "house",
+    "trade": "Builders & home adaptations",
+    "town": "Bolton",
+    "county": "Greater Manchester",
+    "phone": "01204 652345",
+    "phone_tel": "01204652345",
+    "email": "dsbuildingservicesukltd@gmail.com",
+    "hours": "",
+    "company_line": "D S Building Services (UK) Ltd · Company no. 04720187"
+  },
+  "seo": {
+    "title": "DS Building Services – Builders & Home Adaptations in Bolton",
+    "description": "Family run builders in Bolton, trading since 2003. Wet rooms, ramps, grab rails and home adaptations, plus extensions, kitchens and bathrooms."
+  },
+  "hero": {
+    "eyebrow": "Bolton · Greater Manchester",
+    "h1": "Homes that",
+    "h1_accent": "work for you.",
+    "lead": "A family run business based in Bolton, trading since 2003. We specialise in adapting homes for independent living, inside and out.",
+    "image": "https://images.unsplash.com/photo-1796608437230-19a01932064b?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Accessible bathroom with a shower bench and white tiles"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family run",
+    "Trading since 2003",
+    "Rated 5.0 on Which?"
+  ],
+  "marquee": [
+    "Wet rooms",
+    "Accessible bathrooms",
+    "Access ramps",
+    "Handrails",
+    "Grab rails",
+    "Step alterations",
+    "Extensions",
+    "Loft conversions",
+    "Kitchens",
+    "Plastering",
+    "Brickwork"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "From a grab rail",
+      "to an extension."
+    ],
+    "intro": "Our customers include local authorities, the NHS and David Lloyd Leisure, as well as private, domestic and commercial customers.",
+    "items": [
+      {
+        "title": "Accessible bathrooms",
+        "text": "Wet rooms, and accessible bathrooms and showers.",
+        "icon": "drop"
+      },
+      {
+        "title": "Ramps & rails",
+        "text": "Indoor and outdoor ramps, handrails and step alterations.",
+        "icon": "shield"
+      },
+      {
+        "title": "Extensions",
+        "text": "Extensions and loft conversions, including purpose built adaptations.",
+        "icon": "house"
+      },
+      {
+        "title": "Kitchens",
+        "text": "Kitchen installation and refurbishment.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Bathroom refurbishment.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Building work",
+        "text": "Plastering, brickwork and home maintenance.",
+        "icon": "hammer"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "I can’t praise this company enough. From the initial visit to the end product was nothing but professionalism and I wouldn’t hesitate to recommend them.",
+        "who": "Customer in Greater Manchester",
+        "label": "Which? review"
+      },
+      {
+        "text": "Only a small job repairing a ceiling affected by water damage from a leaking roof … but they were excellent at every stage, not pushy but thorough and with no extra costs. The finish is great and the room left tidy with all waste removed.",
+        "who": "Customer in Greater Manchester",
+        "label": "Which? review"
+      },
+      {
+        "text": "I was recommended DS by a work friend and they did not disappoint at all. Friendly, professional and work to an excellent high standard. … I would not hesitate to use DS or recommend them",
+        "who": "Helen, Greater Manchester",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Wet room",
+        "drop"
+      ],
+      [
+        "Ramp / rails",
+        "shield"
+      ],
+      [
+        "Extension",
+        "house"
+      ],
+      [
+        "Kitchen",
+        "sparkle"
+      ],
+      [
+        "Building work",
+        "hammer"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. D S Building Services (UK) Limited is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you only do adaptations?",
+      "a": "No. We also provide general building and construction work, including heating, plumbing and electrical installations."
+    },
+    {
+      "q": "How long have you been trading?",
+      "a": "DS Building Services is a family run business that has been trading since 2003."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01204 652345 or 07809 861767. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Want to make your home easier to live in?"
+  },
+  "areas": [
+    "Bolton",
+    "Greater Manchester"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@fibrecompos?utm_source=simonrobert_web_design&utm_medium=referral\">Fibre Composites</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

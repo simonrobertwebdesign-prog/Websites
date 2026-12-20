@@ -1,0 +1,191 @@
+{
+  "slug": "maw-electrical",
+  "mode": "preview",
+  "accent": "#2C8C57",
+  "business": {
+    "name": "M.A.W. Electrical",
+    "short": "MAW Electrical",
+    "sub": "Electrical, Fire & Security",
+    "logo_icon": "bolt",
+    "trade": "Electricians",
+    "town": "Bebington",
+    "county": "Wirral",
+    "phone": "0151 645 7202",
+    "phone_tel": "01516457202",
+    "email": "jackiewademaw@gmail.com",
+    "hours": "",
+    "company_line": "M. A. W. Electrical Ltd · Company no. 04575516"
+  },
+  "seo": {
+    "title": "M.A.W. Electrical – Electricians in Bebington, Wirral",
+    "description": "ECA approved electricians based in Bebington with over 30 years' experience. Rewires, fuse boards, EV chargers, CCTV, alarms and testing across the Wirral."
+  },
+  "hero": {
+    "eyebrow": "Bebington · Wirral",
+    "h1": "From a socket",
+    "h1_accent": "to a full rewire.",
+    "lead": "ECA approved electricians based in Bebington, serving the Wirral and surrounding areas with over 30 years of experience.",
+    "image": "https://images.unsplash.com/photo-1600490819734-6311c5c6f517?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Electric vehicle charger on a brick wall"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "ECA approved",
+    "Over 30 years' experience",
+    "Rated 5.0 on Which?"
+  ],
+  "marquee": [
+    "Rewiring",
+    "Fuse boards",
+    "EV chargers",
+    "Electrical testing",
+    "Landlord certificates",
+    "PAT testing",
+    "CCTV",
+    "Alarms",
+    "Fire alarms",
+    "Door entry",
+    "LED lighting",
+    "Electric showers"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Electrics, fire",
+      "and security."
+    ],
+    "intro": "Customer care is our priority. We work in both the commercial and domestic sectors, and you are welcome to visit our shop.",
+    "items": [
+      {
+        "title": "Rewiring",
+        "text": "Full and part rewires, and electrical repairs.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Fuse boards",
+        "text": "Upgrades to your consumer unit (fuse board).",
+        "icon": "board"
+      },
+      {
+        "title": "EV chargers",
+        "text": "Electric vehicle chargers for homes and businesses.",
+        "icon": "car"
+      },
+      {
+        "title": "CCTV & alarms",
+        "text": "CCTV, alarm installation, access control and door entry.",
+        "icon": "shield"
+      },
+      {
+        "title": "Fire safety",
+        "text": "Fire alarm systems and fire extinguishers.",
+        "icon": "flame"
+      },
+      {
+        "title": "Testing",
+        "text": "Electrical inspection, landlord certificates and portable appliance testing.",
+        "icon": "search"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We couldn’t be happier with the service from MAW Electricals. From start to finish, Mike, Sam and Jackie were an absolute pleasure to deal with – friendly, professional and always happy to answer any questions. …",
+        "who": "Customer in Merseyside",
+        "label": "Which? review"
+      },
+      {
+        "text": "Mike and Sam have done a lot of electrical work for my 95 year old Mum. They were thoughtful and caring and a pleasure to have in the house. They did a great job and were tidy, reliable and I’d have them back anytime. Well done!",
+        "who": "Customer in Merseyside",
+        "label": "Which? review"
+      },
+      {
+        "text": "Mike and Sam have done a fantastic job rewiring our kitchen, excellent customer service, reliable and conscientious. I would not hesitate to recommend them and will be using them again without hesitation.",
+        "who": "Customer in Merseyside",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Rewiring",
+        "bolt"
+      ],
+      [
+        "Fuse board",
+        "board"
+      ],
+      [
+        "EV charger",
+        "car"
+      ],
+      [
+        "CCTV / alarm",
+        "shield"
+      ],
+      [
+        "Testing",
+        "search"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. M.A.W. Electrical Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Can I visit you?",
+      "a": "Yes. Our shop is at 167 Old Chester Road, Bebington, Wirral, CH63 8NE, and you are welcome to visit to speak to somebody in person."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We are based in Wirral and serve Liverpool, Cheshire and North Wales."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 0151 645 7202. We give free quotations on all of our work."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician on the Wirral?"
+  },
+  "areas": [
+    "Bebington",
+    "Wirral",
+    "Liverpool",
+    "Cheshire",
+    "North Wales"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@evnex?utm_source=simonrobert_web_design&utm_medium=referral\">Evnex Ltd</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

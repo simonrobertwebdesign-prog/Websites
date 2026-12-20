@@ -1,0 +1,192 @@
+{
+  "slug": "coates-and-holland",
+  "mode": "preview",
+  "accent": "#2F6FB3",
+  "business": {
+    "name": "Coates & Holland Electrical",
+    "short": "Coates & Holland",
+    "sub": "Electrical Contractors",
+    "logo_icon": "bolt",
+    "trade": "Electricians",
+    "town": "Hitchin",
+    "county": "Hertfordshire",
+    "phone": "0800 069 8020",
+    "phone_tel": "08000698020",
+    "email": "info@coatesandhollandelectricalcontractors.co.uk",
+    "hours": "",
+    "company_line": "Coates & Holland Electrical Contractors Ltd · Company no. 10526410"
+  },
+  "seo": {
+    "title": "Coates & Holland – Electricians in Stevenage, Hitchin & Letchworth",
+    "description": "Local electricians across the SG postcodes. Fault finding, fuse box replacement, rewiring, landlord safety checks and lighting. NAPIT registered."
+  },
+  "hero": {
+    "eyebrow": "Stevenage · Hitchin · Letchworth",
+    "h1": "Local electricians",
+    "h1_accent": "you'll recognise.",
+    "lead": "All our staff wear company uniform and our vans are sign-written, helping you recognise our team on arrival.",
+    "image": "https://images.unsplash.com/photo-1576446468729-7674e99608f5?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Circuit breakers in a white electrical panel"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "NAPIT registered",
+    "Herts Trading Standards Approved",
+    "Rated 5.0 on Which?"
+  ],
+  "marquee": [
+    "Fault finding",
+    "Electrical repairs",
+    "EICRs",
+    "Landlord safety checks",
+    "Fuse box replacement",
+    "House rewiring",
+    "Socket installation",
+    "Kitchen lighting",
+    "Garden lighting",
+    "Outdoor sockets",
+    "Shed & garage electrics",
+    "Electric showers"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Small jobs",
+      "to full rewires."
+    ],
+    "intro": "We are approved contractors for Hertfordshire Home Improvement Agency, and work closely with elderly and disabled residents.",
+    "items": [
+      {
+        "title": "Faults & repairs",
+        "text": "Electrical fault finding and repairs around the home.",
+        "icon": "search"
+      },
+      {
+        "title": "Fuse boxes",
+        "text": "Consumer unit and fuse box replacement.",
+        "icon": "board"
+      },
+      {
+        "title": "Rewiring",
+        "text": "House rewiring, plus new and extra sockets.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Safety checks",
+        "text": "EICRs and landlord electrical safety checks.",
+        "icon": "shield"
+      },
+      {
+        "title": "Lighting",
+        "text": "Kitchen, garden, LED and emergency lighting.",
+        "icon": "bulb"
+      },
+      {
+        "title": "Outdoors",
+        "text": "Outdoor sockets, and shed and garage electrics.",
+        "icon": "house"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "I called Coates & Holland to get an electrical problem fixed in our house. … An electrician attended the next day, and fixed the problem and for a reasonable price. He was friendly, professional, and considerate to our house … We would definitely recommend using Coates & Holland to others.",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "… The work was neatly done, clean and tidy and done within the time allocated. The two electricians who attended, one of whom was an apprentice, were very professional, kept me fully informed of what was happening, … Overall, I was very happy with the job and would not hesitate to use Coates and Holland again.",
+        "who": "Customer in Bedford",
+        "label": "Which? review"
+      },
+      {
+        "text": "highly recommended had this company to sort my shower out via my housing association … very professional very tidy and clean fast work but accurately done would most definitely recommend this company",
+        "who": "Customer in Hertfordshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Fault / repair",
+        "search"
+      ],
+      [
+        "Fuse box",
+        "board"
+      ],
+      [
+        "Rewiring",
+        "bolt"
+      ],
+      [
+        "Safety check",
+        "shield"
+      ],
+      [
+        "Lighting",
+        "bulb"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Coates & Holland Electrical Contractors Limited is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "Stevenage, Hitchin, Letchworth Garden City, Baldock, Knebworth, Stotfold and Biggleswade."
+    },
+    {
+      "q": "Are you registered?",
+      "a": "Yes. We are NAPIT registered, member 81005, and a Which? Trusted Trader with the Hertfordshire Trading Standards Approved endorsement."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page, or call 0800 069 8020 with your postcode and job details."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician nearby?"
+  },
+  "areas": [
+    "Stevenage",
+    "Hitchin",
+    "Letchworth Garden City",
+    "Baldock",
+    "Knebworth",
+    "Stotfold",
+    "Biggleswade"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@bulava92?utm_source=simonrobert_web_design&utm_medium=referral\">Mark Kats</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

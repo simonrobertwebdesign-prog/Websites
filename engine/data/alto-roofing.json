@@ -1,0 +1,189 @@
+{
+  "slug": "alto-roofing",
+  "mode": "preview",
+  "accent": "#3F7C99",
+  "business": {
+    "name": "Alto Roofing & Construction",
+    "short": "Alto Roofing",
+    "sub": "Roofing & Construction",
+    "logo_icon": "roof",
+    "trade": "Roofers",
+    "town": "Preston",
+    "county": "Lancashire",
+    "phone": "07816 500902",
+    "phone_tel": "07816500902",
+    "email": "altoroofing@hotmail.co.uk",
+    "hours": "",
+    "company_line": "Alto Roofing & Construction Ltd · Company no. 07719295"
+  },
+  "seo": {
+    "title": "Alto Roofing & Construction – Roofers in Fulwood, Preston",
+    "description": "Slate, tile and flat roofing, chimneys, Velux windows, fascias, soffits and guttering. From small house repairs to large re-slating schemes."
+  },
+  "hero": {
+    "eyebrow": "Fulwood · Preston · Lancashire",
+    "h1": "Slate, tile",
+    "h1_accent": "and flat roofs.",
+    "lead": "A full spectrum of roofing and building services, from small repairs on private houses to social housing strip and re-slating schemes.",
+    "image": "https://images.unsplash.com/photo-1590384141345-417474f64538?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Close-up of grey slate roof tiles"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Rated 5.0 on Which?",
+    "Homes & commercial",
+    "Repairs to full re-roofs"
+  ],
+  "marquee": [
+    "Slate roofs",
+    "Tiled roofs",
+    "EPDM rubber",
+    "Felt roofing",
+    "Single ply",
+    "Fibreglass",
+    "Roof repairs",
+    "Chimneys",
+    "Velux windows",
+    "Fascias & soffits",
+    "Guttering"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Every kind of roof,",
+      "every size of job."
+    ],
+    "intro": "We carry out commercial and domestic contracts, and have strong ties with roofing merchants for the materials you need.",
+    "items": [
+      {
+        "title": "Pitched roofs",
+        "text": "Tile and slate roofing.",
+        "icon": "roof"
+      },
+      {
+        "title": "Flat roofs",
+        "text": "EPDM rubber, felt, single ply and fibreglass.",
+        "icon": "board"
+      },
+      {
+        "title": "Roof repairs",
+        "text": "Repair work to any type of roof we fit.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Chimneys",
+        "text": "Chimney work and chimney removals.",
+        "icon": "house"
+      },
+      {
+        "title": "Roof windows",
+        "text": "Velux window installation.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Gutters",
+        "text": "Fascias, soffits and guttering.",
+        "icon": "drop"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "… Scaffolding was erected on the date provided and the work was carried out in a timely manner. Fantastic service and communication throughout. Very clean and tidy workers. Also received follow telephone call to check the work had solved the issue. Would highly recommend",
+        "who": "Customer in Lancashire",
+        "label": "Which? review"
+      },
+      {
+        "text": "After a bad storm at the beginning of feb 2026, I contacted Alto and spoke to Alex, … Alex went round sent pics and advised what needed to be done, all followed up by an email. … I would definitely recommend Alto.",
+        "who": "Customer in Lancashire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Very attentive at all times. Work was carried out in a timely and efficient manner. Happy to recommend them.",
+        "who": "Customer in Lancashire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Roof repair",
+        "wrench"
+      ],
+      [
+        "New roof",
+        "roof"
+      ],
+      [
+        "Flat roof",
+        "board"
+      ],
+      [
+        "Chimney",
+        "house"
+      ],
+      [
+        "Gutters",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Alto Roofing and Construction Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you take on small repairs?",
+      "a": "Yes. We work on everything from small repairs on private houses to large re-slating schemes."
+    },
+    {
+      "q": "Where do you work?",
+      "a": "We are based in Lancashire and have worked across the UK, including the North West, the Midlands, London, Wales and Scotland."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07816 500902 or 07800 803392. We will gladly give you a free estimate."
+    }
+  ],
+  "cta": {
+    "heading": "Leaking roof, or time for a new one?"
+  },
+  "areas": [
+    "Preston",
+    "Fulwood",
+    "Lancashire",
+    "North West"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@josepplans?utm_source=simonrobert_web_design&utm_medium=referral\">josep plans</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}
