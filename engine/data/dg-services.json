@@ -1,0 +1,190 @@
+{
+  "slug": "dg-services",
+  "mode": "preview",
+  "accent": "#7A5BA6",
+  "business": {
+    "name": "DG Services",
+    "short": "DG Services",
+    "sub": "Windows, Doors & Building",
+    "logo_icon": "house",
+    "trade": "Windows, doors & building work",
+    "town": "North Shields",
+    "county": "Tyne & Wear",
+    "phone": "0191 251 0171",
+    "phone_tel": "01912510171",
+    "email": "info@dgservices.co.uk",
+    "hours": "",
+    "company_line": "DG Services (NE) Ltd · Company no. 08366307"
+  },
+  "seo": {
+    "title": "DG Services – Windows, Doors & Extensions in North Shields",
+    "description": "Family owned company in Cullercoats, North Shields. Windows, doors, conservatories, roofline, extensions and building work, with free no obligation quotes."
+  },
+  "hero": {
+    "eyebrow": "Cullercoats · North Shields",
+    "h1": "New windows, doors",
+    "h1_accent": "and more room.",
+    "lead": "A family owned and operated company on St George's Road, just behind the Metro station, offering windows, doors, conservatories and building work.",
+    "image": "https://images.unsplash.com/photo-1493895565436-93db25637518?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Black front door on a brick house with purple wisteria"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family owned",
+    "TrustMark",
+    "Rated 5.0 on Which?"
+  ],
+  "marquee": [
+    "Extensions",
+    "Conservatories",
+    "Orangeries",
+    "Garden rooms",
+    "Composite doors",
+    "Bi-fold doors",
+    "Patio doors",
+    "French doors",
+    "UPVC windows",
+    "Sash windows",
+    "Warm roofs",
+    "Roofline",
+    "Double glazing repairs"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Windows, doors",
+      "and building work."
+    ],
+    "intro": "Over 90% of our business comes from word of mouth recommendations and repeat business from satisfied clients.",
+    "items": [
+      {
+        "title": "Windows",
+        "text": "UPVC, sash and tilt and turn windows, with a choice of glass.",
+        "icon": "board"
+      },
+      {
+        "title": "Doors",
+        "text": "Composite, UPVC, French, patio, stable and bi-fold doors.",
+        "icon": "house"
+      },
+      {
+        "title": "Conservatories",
+        "text": "Conservatories, orangeries, garden rooms and warm roofs.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Extensions",
+        "text": "Extensions, garage conversions and building services.",
+        "icon": "hammer"
+      },
+      {
+        "title": "Roofline",
+        "text": "Roofline and guttering repairs.",
+        "icon": "roof"
+      },
+      {
+        "title": "Repairs",
+        "text": "Double glazing and conservatory repairs.",
+        "icon": "wrench"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "DG Services did a huge amount of work for us. We had an extension built, glazier work done, internal walls changed and plastering throughout. … DG Services helped us make our house in to a home. …",
+        "who": "Customer in Tyne and Wear",
+        "label": "Which? review"
+      },
+      {
+        "text": "D G Services replaced or repaired all my windows, front and back doors, added a new conservatory, new roofline and fascias to my porch. … They are good value for money and leave the place clean and tidy. …",
+        "who": "Customer in Tyne and Wear",
+        "label": "Which? review"
+      },
+      {
+        "text": "We have used DG Services in the past and when we needed a new front door they were the only company we would consider. … We will always use DG Services in future.",
+        "who": "Helen in Tyne and Wear",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Windows",
+        "board"
+      ],
+      [
+        "Doors",
+        "house"
+      ],
+      [
+        "Conservatory",
+        "sparkle"
+      ],
+      [
+        "Extension",
+        "hammer"
+      ],
+      [
+        "Repair",
+        "wrench"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. DG Services (NE) Limited is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Can I come and see your products?",
+      "a": "Yes. You are welcome to come and browse our doors, conservatories, roofline and window products at 7 St George's Road, Cullercoats, NE30 3JX."
+    },
+    {
+      "q": "Who will be working at my home?",
+      "a": "Our own fitters, who carry identification and DBS clearance cards."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 0191 251 0171. Our quotations are free, with no obligation."
+    }
+  ],
+  "cta": {
+    "heading": "Time for new windows or doors?"
+  },
+  "areas": [
+    "Cullercoats",
+    "North Shields",
+    "Tyne & Wear"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@peterboccia?utm_source=simonrobert_web_design&utm_medium=referral\">Peter Boccia</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

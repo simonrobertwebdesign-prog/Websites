@@ -1,0 +1,188 @@
+{
+  "slug": "climate-cardiff",
+  "mode": "preview",
+  "accent": "#2B6CB0",
+  "business": {
+    "name": "Climate Cardiff",
+    "short": "Climate Cardiff",
+    "sub": "Plumbing & Heating",
+    "logo_icon": "drop",
+    "trade": "Plumbing, boilers & heating",
+    "town": "Cardiff",
+    "county": "South Glamorgan",
+    "phone": "029 2045 1204",
+    "phone_tel": "02920451204",
+    "email": "dave@climatecardiff.com",
+    "hours": "",
+    "company_line": "Climate (Cardiff) Ltd · Company no. 05458503"
+  },
+  "seo": {
+    "title": "Climate Cardiff – Plumbers & Heating Engineers in Roath, Cardiff",
+    "description": "Plumbing, boilers, central heating, underfloor heating and bathrooms in Cardiff from qualified Gas Safe Register engineers. Emergency call outs and free quotes."
+  },
+  "hero": {
+    "eyebrow": "Roath · Cardiff",
+    "h1": "Leaking tap?",
+    "h1_accent": "Broken boiler? Call us.",
+    "lead": "An established Cardiff plumbing and heating company, with fully qualified and experienced Gas Safe Register engineers.",
+    "image": "https://images.unsplash.com/photo-1753442538250-4814397bc38a?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Water running from a tap into a sink"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe Register engineers",
+    "Emergency call outs",
+    "Senior citizen discount"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler repair",
+    "Boiler servicing",
+    "LPG boilers",
+    "Central heating",
+    "Underfloor heating",
+    "Radiators",
+    "Leaking toilets",
+    "Burst pipes",
+    "Dripping taps",
+    "Bathroom fitting",
+    "Insurance work"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "More than just",
+      "a heating company."
+    ],
+    "intro": "Plumbing, boilers, heating and gas, with impartial advice and high standards.",
+    "items": [
+      {
+        "title": "Boilers",
+        "text": "Gas and LPG boilers supplied, fitted, serviced and maintained.",
+        "icon": "flame"
+      },
+      {
+        "title": "Central heating",
+        "text": "Energy efficient systems installed, serviced and maintained.",
+        "icon": "house"
+      },
+      {
+        "title": "Underfloor heating",
+        "text": "Easy to maintain, with consistent heat throughout your room.",
+        "icon": "board"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Leaking toilets, burst pipes, dripping taps and radiators.",
+        "icon": "drop"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Bathroom suites supplied and fitted, or fitting only.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Emergencies",
+        "text": "Emergency call outs, and insurance work welcome.",
+        "icon": "clock"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We had Climate do several jobs for us including a boiler replacement and shower cubicle . Nothing was too much trouble. They were reliable and polite and mindful of our property. If you want professional , dependable and trustworthy traders look no further. …",
+        "who": "Customer in Carmarthenshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Climate Cardiff were responsive, helpful, and did top-quality work throughout. They adapted to changing circumstances in the job and gave sound advice on how to proceed with the work in light of that. …",
+        "who": "Customer in Cardiff",
+        "label": "Which? review"
+      },
+      {
+        "text": "… After one phone call I was told that they could probably send someone out that day or at the latest, the following day. … The team were polite, careful, skilled and professional and left us with a working system. …",
+        "who": "Customer in Cardiff",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Emergency",
+        "clock"
+      ],
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Bathroom",
+        "sparkle"
+      ],
+      [
+        "Plumbing",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Climate (Cardiff) Limited is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you Gas Safe registered?",
+      "a": "Yes. Our team are fully qualified and experienced Gas Safe Register engineers."
+    },
+    {
+      "q": "Can you just fit a bathroom I have bought?",
+      "a": "Yes. We can supply and fit all kinds of bathroom suites, and we also offer a fitting only service."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 029 2045 1204 or 07973 658034 for a free quote."
+    }
+  ],
+  "cta": {
+    "heading": "Need a plumber in Cardiff?"
+  },
+  "areas": [
+    "Cardiff",
+    "Roath"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@pkseva?utm_source=simonrobert_web_design&utm_medium=referral\">همَّام</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

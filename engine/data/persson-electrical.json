@@ -1,0 +1,193 @@
+{
+  "slug": "persson-electrical",
+  "mode": "preview",
+  "accent": "#3B7A57",
+  "business": {
+    "name": "Persson Electrical",
+    "short": "Persson Electrical",
+    "sub": "Electrical, Solar & EV",
+    "logo_icon": "bolt",
+    "trade": "Electricians & solar installers",
+    "town": "Sutton-in-Craven",
+    "county": "North Yorkshire",
+    "phone": "07740 498699",
+    "phone_tel": "07740498699",
+    "email": "info@perssonelectrical.com",
+    "hours": "",
+    "company_line": "Persson Electrical Ltd · Company no. 12157117"
+  },
+  "seo": {
+    "title": "Persson Electrical – Solar, Battery & Electrician near Skipton",
+    "description": "NICEIC approved and MCS accredited electricians near Skipton. Solar panels, battery storage, EV chargers, rewiring, fuse boards and testing across Yorkshire."
+  },
+  "hero": {
+    "eyebrow": "Skipton · Craven · Yorkshire",
+    "h1": "Solar, batteries",
+    "h1_accent": "and electrics.",
+    "lead": "NICEIC approved and MCS accredited, with over 25 years' experience in the electrical contracting industry.",
+    "image": "https://images.unsplash.com/photo-1761472823286-9f6093ed6663?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Houses with solar panels under a rainbow"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "NICEIC approved contractor",
+    "MCS accredited",
+    "Rated 5.0 on Which?"
+  ],
+  "marquee": [
+    "Solar panels",
+    "Battery storage",
+    "EV chargers",
+    "Rewiring",
+    "Fuse boards",
+    "Electric showers",
+    "Landlord certificates",
+    "EICRs",
+    "Outdoor wiring",
+    "CCTV",
+    "Alarms",
+    "Home automation",
+    "Commercial fire alarms"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "From one socket",
+      "to a solar roof."
+    ],
+    "intro": "Honest, practical advice, and any job small or large. We work in homes, businesses and on farms.",
+    "items": [
+      {
+        "title": "Solar panels",
+        "text": "Domestic, commercial and agricultural solar, on-roof or in-roof.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Battery storage",
+        "text": "Battery storage, including added to a solar system you already have.",
+        "icon": "board"
+      },
+      {
+        "title": "EV chargers",
+        "text": "Electric vehicle charging points for homes and businesses.",
+        "icon": "car"
+      },
+      {
+        "title": "Electrics",
+        "text": "Rewiring, fuse boards, electric showers and repairs.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Testing",
+        "text": "EICRs, inspections and landlord certificates.",
+        "icon": "search"
+      },
+      {
+        "title": "CCTV & alarms",
+        "text": "CCTV, alarms, access control and home automation.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "… Dale was very easy to deal with from initial quote through to completion of the job. … The job was left clean and tidy at the end of each day … Would recommend Dale for any solar installation, very happy with the work done for me.",
+        "who": "Customer in North Yorkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Dale and the team are top notch electricians! They put in a new consumer unit, new long tails and did loads of other refitting and upgrade work in our house. Professional, tidy, made good recommendations and high quality job throughout. …",
+        "who": "Customer in North Yorkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Dale was recommended by a friend of a friend. He installed both solar panels, battery and car charger. … The install was very clean and tidy with clear instructions. …",
+        "who": "Customer in North Yorkshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Solar",
+        "sparkle"
+      ],
+      [
+        "Battery",
+        "board"
+      ],
+      [
+        "EV charger",
+        "car"
+      ],
+      [
+        "Electrics",
+        "bolt"
+      ],
+      [
+        "Testing",
+        "search"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Persson Electrical Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Can you add a battery to my solar panels?",
+      "a": "Yes. We can add battery storage to an existing solar system."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "We are based near Skipton and work around Yorkshire, mainly North Yorkshire and the Craven area, and are happy to work nationally."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07740 498699 for a free quotation."
+    }
+  ],
+  "cta": {
+    "heading": "Thinking about solar?"
+  },
+  "areas": [
+    "Skipton",
+    "Sutton-in-Craven",
+    "Keighley",
+    "Craven",
+    "North Yorkshire",
+    "Yorkshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@lara_j?utm_source=simonrobert_web_design&utm_medium=referral\">Lara John</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

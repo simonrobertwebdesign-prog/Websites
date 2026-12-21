@@ -1,0 +1,188 @@
+{
+  "slug": "r-thomas-plumbing",
+  "mode": "preview",
+  "accent": "#2F855A",
+  "business": {
+    "name": "R Thomas Plumbing & Heating",
+    "short": "R Thomas",
+    "sub": "Plumbing & Heating",
+    "logo_icon": "drop",
+    "trade": "Boilers, plumbing & bathrooms",
+    "town": "Cardiff",
+    "county": "South Glamorgan",
+    "phone": "07766 496303",
+    "phone_tel": "07766496303",
+    "email": "claire@rt-mechanical.co.uk",
+    "hours": "",
+    "company_line": "R Thomas Plumbing and Heating Ltd · Company no. 08185897"
+  },
+  "seo": {
+    "title": "R Thomas Plumbing & Heating – Boilers & Bathrooms in Cardiff",
+    "description": "Cardiff plumbing and heating company established in 2012. Boiler installation, servicing and repairs, bathrooms and plumbing for homes and larger projects."
+  },
+  "hero": {
+    "eyebrow": "Cyncoed · Cardiff",
+    "h1": "Boilers, bathrooms,",
+    "h1_accent": "done to last.",
+    "lead": "Established in 2012 and based in Cardiff, with a strong reputation for professionalism, honesty and attention to detail.",
+    "image": "https://images.unsplash.com/photo-1723258339959-61093d7d86d3?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Large white bathroom with a bath"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Established 2012",
+    "Homes & larger projects",
+    "Rated 5.0 on Which?"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler repair",
+    "Boiler servicing",
+    "Bathrooms",
+    "Radiators",
+    "Power flushing",
+    "Underfloor heating",
+    "Gas safety testing",
+    "Leak detection",
+    "Drainage",
+    "Unvented cylinders",
+    "Emergency plumbing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Warm homes and",
+      "new bathrooms."
+    ],
+    "intro": "Dependable plumbing you can trust, delivered on time and at competitive prices.",
+    "items": [
+      {
+        "title": "Boilers",
+        "text": "Boiler installation, servicing and repairs.",
+        "icon": "flame"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Bathroom plumbing, from small changes to a full refit.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Heating",
+        "text": "Radiators, power flushing and underfloor heating.",
+        "icon": "house"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Leak detection, drainage and general maintenance.",
+        "icon": "drop"
+      },
+      {
+        "title": "Gas safety",
+        "text": "Gas safety testing and inspection.",
+        "icon": "shield"
+      },
+      {
+        "title": "Larger projects",
+        "text": "Heating and plumbing for councils, housing associations and colleges.",
+        "icon": "hammer"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Rory has been doing plumbing work for us for around 8 years now. … His work is great, he doesn't make a mess, he turns up when he says he will, he doesn't disappear mid-job, he makes good suggestions and above all he's honest. We wouldn't use anyone else now.",
+        "who": "Customer in Cardiff",
+        "label": "Which? review"
+      },
+      {
+        "text": "I’ve been using Rory’s services for over 12 years. He’s very knowledgeable, dependable and competitively priced … The last major job in Feb 2024 was a complete bathroom and cloakroom toilet strip out and refit. I was really impressed with the finish …",
+        "who": "Customer in Newport",
+        "label": "Which? review"
+      },
+      {
+        "text": "I have known Rory for nearly ten years, during which time he has carried out work at my property on a number of occasions and always to a very high standard. … I have no reservations about recommending him to others.",
+        "who": "Customer in Cardiff",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Bathroom",
+        "sparkle"
+      ],
+      [
+        "Heating",
+        "house"
+      ],
+      [
+        "Leak",
+        "drop"
+      ],
+      [
+        "Larger project",
+        "hammer"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. R Thomas Plumbing and Heating Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Where do you work?",
+      "a": "We are based in Cardiff and work throughout South Wales and the West of England."
+    },
+    {
+      "q": "Do you take on larger projects?",
+      "a": "Yes. We have worked on projects for Cardiff Council, Swansea Council, Wales and West Housing Association, and Cardiff and Vale College."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07766 496303. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Boiler or bathroom on your list?"
+  },
+  "areas": [
+    "Cardiff",
+    "Cyncoed",
+    "South Wales"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@alextyson195?utm_source=simonrobert_web_design&utm_medium=referral\">Alex Tyson</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

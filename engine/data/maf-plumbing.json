@@ -1,0 +1,191 @@
+{
+  "slug": "maf-plumbing",
+  "mode": "preview",
+  "accent": "#B5472F",
+  "business": {
+    "name": "MAF Plumbing & Heating",
+    "short": "MAF Plumbing",
+    "sub": "Plumbing, Heating & Gas",
+    "logo_icon": "flame",
+    "trade": "Plumbing, heating & gas",
+    "town": "Darlington",
+    "county": "County Durham",
+    "phone": "01325 242098",
+    "phone_tel": "01325242098",
+    "email": "markfryer@outlook.com",
+    "hours": "",
+    "company_line": "MAF Plumbing Heating & Gas Services Ltd · Company no. 10309087"
+  },
+  "seo": {
+    "title": "MAF Plumbing & Heating – Plumber & Heating Engineer in Darlington",
+    "description": "Boiler installations, repairs and servicing, bathrooms and plumbing in Darlington, Stockton, Middlesbrough, Yarm and Hartlepool. Gas Safe registered, 24 hour emergencies."
+  },
+  "hero": {
+    "eyebrow": "Darlington · Teesside",
+    "h1": "Boilers, bathrooms",
+    "h1_accent": "and burst pipes.",
+    "lead": "Honest, reliable and efficient plumbing and heating throughout Darlington and the surrounding areas, at hours that suit you.",
+    "image": "https://images.unsplash.com/photo-1523495909838-79c67b15be34?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Vintage cast iron radiator"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe registered",
+    "Baxi Approved Installer",
+    "Rated 4.9 on Which?"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler repair",
+    "Boiler servicing",
+    "Fault finding",
+    "Central heating",
+    "Radiators",
+    "Power flushing",
+    "Gas fires",
+    "Landlord inspections",
+    "Bathroom design",
+    "Leaks",
+    "Blockages",
+    "Emergency plumber"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Every part",
+      "of the job."
+    ],
+    "intro": "We take care of every aspect of the job, from small plumbing repairs to complete central heating installations.",
+    "items": [
+      {
+        "title": "Boilers",
+        "text": "Boiler installation, fault finding, repairs and servicing.",
+        "icon": "flame"
+      },
+      {
+        "title": "Central heating",
+        "text": "Full systems, radiators and power flushing.",
+        "icon": "house"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Bathroom design, including 3D, and full installation.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Leaks, blockages, taps, toilets and showers.",
+        "icon": "drop"
+      },
+      {
+        "title": "Gas safety",
+        "text": "Gas safety checks and landlord inspections.",
+        "icon": "shield"
+      },
+      {
+        "title": "Emergencies",
+        "text": "24 hour emergency plumber.",
+        "icon": "clock"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Installation of a new boiler and changed some radiators. He was very professional, absolutely knows his stuff and also a very nice chap. … I would not hesitate to recommend. Thank you for an excellent job.",
+        "who": "Customer in Darlington",
+        "label": "Which? review"
+      },
+      {
+        "text": "Excellent service and communication throughout. Mark took time to explain what needed to be done and why. He cleared up after himself and made the whole process fairly painless. …",
+        "who": "Customer in Darlington",
+        "label": "Which? review"
+      },
+      {
+        "text": "I have recently had 10 new radiators fitted in my house by mark. I found him to be very reliable and trustworthy. He finished the job in one day and has done a fantastic job of it. …",
+        "who": "Mrs miah",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Emergency",
+        "clock"
+      ],
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Bathroom",
+        "sparkle"
+      ],
+      [
+        "Plumbing",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. M.A.F Plumbing Heating & Gas Services Limited is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Which areas do you cover?",
+      "a": "Darlington, Stockton-on-Tees, Middlesbrough, Yarm, Hartlepool and the surrounding areas."
+    },
+    {
+      "q": "Can you help in an emergency?",
+      "a": "Yes, 24 hours a day. Call Mark on 01325 242098 or 07921 517436."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01325 242098 or 07921 517436. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a plumber in Darlington?"
+  },
+  "areas": [
+    "Darlington",
+    "Stockton-on-Tees",
+    "Middlesbrough",
+    "Yarm",
+    "Hartlepool"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@adventureregistry?utm_source=simonrobert_web_design&utm_medium=referral\">Alex Perz</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

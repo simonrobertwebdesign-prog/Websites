@@ -1,0 +1,188 @@
+{
+  "slug": "west-yorkshire-heating",
+  "mode": "preview",
+  "accent": "#C4571A",
+  "business": {
+    "name": "West Yorkshire Heating & Plumbing",
+    "short": "WY Heating",
+    "sub": "Heating & Plumbing",
+    "logo_icon": "flame",
+    "trade": "Boilers, heating & plumbing",
+    "town": "Shipley",
+    "county": "West Yorkshire",
+    "phone": "01274 581319",
+    "phone_tel": "01274581319",
+    "email": "westyorkshireheating@gmail.com",
+    "hours": "",
+    "company_line": "West Yorkshire Heating & Plumbing Services Ltd · Company no. 04121338"
+  },
+  "seo": {
+    "title": "West Yorkshire Heating & Plumbing – Boilers & Plumbing in Shipley",
+    "description": "Small, family-run heating and plumbing business in Shipley, established in 1997. Boilers, gas fires, central heating, bathrooms and plumbing repairs."
+  },
+  "hero": {
+    "eyebrow": "Shipley · West Yorkshire",
+    "h1": "From a leaking tap",
+    "h1_accent": "to a new boiler.",
+    "lead": "We are a small, family-run business, established by David Tiffany in 1997. Our priority is customer care and professional service.",
+    "image": "https://images.unsplash.com/photo-1669725341213-7379ff6c90d5?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "White radiator in front of a window"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family-run since 1997",
+    "Worcester Accredited Installers",
+    "Rated 5.0 on Which?"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler repair",
+    "Boiler servicing",
+    "Gas fires",
+    "Gas cookers",
+    "Central heating",
+    "Power flushing",
+    "Underfloor heating",
+    "Gas safety testing",
+    "LPG",
+    "Bathrooms",
+    "Wet rooms",
+    "Emergency plumbing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Heating, gas",
+      "and plumbing."
+    ],
+    "intro": "We are qualified to work with natural gas and LPG, and members of the Association of Plumbing & Heating Engineers (APHC).",
+    "items": [
+      {
+        "title": "Boilers",
+        "text": "Boiler installation, repair and servicing by Worcester Accredited Installers.",
+        "icon": "flame"
+      },
+      {
+        "title": "Gas fires & cookers",
+        "text": "Gas fire repair and servicing, and gas cooker installation.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Central heating",
+        "text": "Full central heating systems, power flushing and underfloor heating.",
+        "icon": "house"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Full bathroom refurbishment, wet rooms and accessible showers.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Everything from a leaking tap to emergency plumbing.",
+        "icon": "drop"
+      },
+      {
+        "title": "Gas safety",
+        "text": "Gas safety testing for your home.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "We have used David, and more recently his son Mark, for more than 10 years. Over that time they have replaced the boiler, replaced most of the radiators in the house and also completed a number of other jobs. … Always very professional and very friendly. Would highly recommend.",
+        "who": "Customer in West Yorkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "I have been using West Yorkshire Heating and Plumbing for a number of years. Their work is always to an impeccable standard, they are always reliable and are willing to go the extra mile … No job is too small or too big. …",
+        "who": "Customer in West Yorkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "David and Mark from West Yorkshire Heating and Plumbing Services LTD recently replaced my old boiler with a new Worcester Bosch and did a superb job! … The pipework looks pristine! … A wonderful family business …",
+        "who": "Customer in West Yorkshire",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Gas fire",
+        "wrench"
+      ],
+      [
+        "Central heating",
+        "house"
+      ],
+      [
+        "Bathroom",
+        "sparkle"
+      ],
+      [
+        "Plumbing",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. West Yorkshire Heating & Plumbing Services Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Who will do the work?",
+      "a": "David and Mark. Both are City & Guilds qualified and apprentice-trained, and David has over 30 years of experience."
+    },
+    {
+      "q": "Can I pay by card?",
+      "a": "Yes. Most debit and credit cards are accepted."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 01274 581319 or 07775 851193. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Boiler playing up?"
+  },
+  "areas": [
+    "Shipley",
+    "West Yorkshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@e_heizung_24?utm_source=simonrobert_web_design&utm_medium=referral\">e24</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

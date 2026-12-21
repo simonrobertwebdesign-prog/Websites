@@ -1,0 +1,187 @@
+{
+  "slug": "celtic-plumbing",
+  "mode": "preview",
+  "accent": "#1F8A5B",
+  "business": {
+    "name": "Celtic Plumbing & Heating",
+    "short": "Celtic Plumbing",
+    "sub": "Plumbing & Heating",
+    "logo_icon": "flame",
+    "trade": "Boilers, plumbing & bathrooms",
+    "town": "Penarth",
+    "county": "Vale of Glamorgan",
+    "phone": "07973 785339",
+    "phone_tel": "07973785339",
+    "email": "jonathanleatheam@gmail.com",
+    "hours": "",
+    "company_line": "Celtic Plumbing and Heating Ltd · Company no. 04607016"
+  },
+  "seo": {
+    "title": "Celtic Plumbing & Heating – Boilers & Plumbing in Penarth & Cardiff",
+    "description": "Plumbing, heating, gas and boiler services in Penarth and Cardiff from Gas Safe registered engineers. New boilers, radiators, bathrooms and emergency plumbing."
+  },
+  "hero": {
+    "eyebrow": "Penarth · Cardiff",
+    "h1": "Cardiff's heating,",
+    "h1_accent": "in good hands.",
+    "lead": "A friendly and reliable team of fully qualified plumbing and heating engineers, working hard to maintain our reputation in Cardiff.",
+    "image": "https://images.unsplash.com/photo-1587725950196-6ef36e3b474e?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "White radiator with a control valve"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe registered engineers",
+    "Public liability insurance",
+    "Rated 4.9 on Which?"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Gas safety testing",
+    "Radiators",
+    "Central heating",
+    "Power flushing",
+    "Underfloor heating",
+    "LPG",
+    "Unvented cylinders",
+    "Bathroom design",
+    "Bathroom refurbishment",
+    "Emergency plumbing"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "Plumbing, heating,",
+      "gas and boilers."
+    ],
+    "intro": "One stop for your plumbing, heating, gas and boiler jobs, only a phone call away.",
+    "items": [
+      {
+        "title": "New boilers",
+        "text": "Boiler installation by Gas Safe registered engineers.",
+        "icon": "flame"
+      },
+      {
+        "title": "Heating",
+        "text": "Radiators, central heating and underfloor heating.",
+        "icon": "house"
+      },
+      {
+        "title": "Power flushing",
+        "text": "Power flushing for your heating system.",
+        "icon": "drop"
+      },
+      {
+        "title": "Bathrooms",
+        "text": "Bathroom design, supply and refurbishment.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Emergency plumbing",
+        "text": "Help when something goes wrong.",
+        "icon": "clock"
+      },
+      {
+        "title": "Gas safety",
+        "text": "Gas safety testing and inspection.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "I was recommended Celtic Plumbing through a friend and I am very impressed with their services. Richard conducts himself in a friendly and professional manner and has carried out the work to a high standard. … Celtic Plumbing has my full recommendation.",
+        "who": "Alison",
+        "label": "Which? review"
+      },
+      {
+        "text": "Jon was recommended by a friend … Jon gave a great competitive price. … Work completed fast and all paper work left with instruction … I would not hesitate recommend this company and use again.",
+        "who": "Customer in Vale of Glamorgan",
+        "label": "Which? review"
+      },
+      {
+        "text": "Richard fixed the noisy radiator valve for me. He was very professional and efficient. He was also friendly and happy to answer all my questions. I would highly recommend him.",
+        "who": "Philip",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "New boiler",
+        "flame"
+      ],
+      [
+        "Heating",
+        "house"
+      ],
+      [
+        "Bathroom",
+        "sparkle"
+      ],
+      [
+        "Emergency",
+        "clock"
+      ],
+      [
+        "Plumbing",
+        "drop"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Celtic Plumbing & Heating Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you Gas Safe registered?",
+      "a": "Yes. All our engineers are registered with the Gas Safe Register."
+    },
+    {
+      "q": "Are you insured?",
+      "a": "Yes. Our services are covered by our full public liability insurance policy."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07973 785339. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a new boiler?"
+  },
+  "areas": [
+    "Penarth",
+    "Cardiff",
+    "Vale of Glamorgan"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@hessamnbv?utm_source=simonrobert_web_design&utm_medium=referral\">hessam nabavi</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

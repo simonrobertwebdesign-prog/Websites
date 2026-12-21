@@ -1,0 +1,188 @@
+{
+  "slug": "electrical-services-cardiff",
+  "mode": "preview",
+  "accent": "#B7791F",
+  "business": {
+    "name": "Electrical Services Cardiff",
+    "short": "Electrical Services",
+    "sub": "Electricians · Cardiff",
+    "logo_icon": "bolt",
+    "trade": "Electricians",
+    "town": "Cardiff",
+    "county": "South Glamorgan",
+    "phone": "029 2062 4910",
+    "phone_tel": "02920624910",
+    "email": "sales@electricalservicescardiff.com",
+    "hours": "",
+    "company_line": "Electrical Services (Cardiff) Ltd · Company no. 05673241"
+  },
+  "seo": {
+    "title": "Electrical Services Cardiff – Family-Run Electricians in Cardiff",
+    "description": "Family-run electricians in Cardiff with a reputation built over 30 years. Rewiring, fuse boards, lighting, testing, alarms, CCTV and 24 hour emergencies."
+  },
+  "hero": {
+    "eyebrow": "Cardiff · South Glamorgan",
+    "h1": "Cardiff electricians",
+    "h1_accent": "you can rely on.",
+    "lead": "A well established, family-run electrical contracting company that has built up its reputation over the last 30 years.",
+    "image": "https://images.unsplash.com/photo-1778731525362-d4236da27aa4?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Kitchen island with pendant lights"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Family-run",
+    "Available 24 hours",
+    "Rated 5.0 on Which?"
+  ],
+  "marquee": [
+    "Rewiring",
+    "Fuse boards",
+    "Electrical repairs",
+    "Electrical testing",
+    "Landlord certificates",
+    "Electric showers",
+    "Outdoor wiring",
+    "LED lighting",
+    "Emergency lighting",
+    "CCTV",
+    "Alarms",
+    "Door entry",
+    "Data cabling"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "One-off jobs",
+      "to annual maintenance."
+    ],
+    "intro": "Whether you need a one-off job done quickly or annual maintenance, we can do it, at very competitive prices.",
+    "items": [
+      {
+        "title": "Rewiring & repairs",
+        "text": "Rewiring, electrical installations and repairs.",
+        "icon": "bolt"
+      },
+      {
+        "title": "Fuse boards",
+        "text": "Fuse boards and electric showers.",
+        "icon": "board"
+      },
+      {
+        "title": "Lighting",
+        "text": "LED upgrades, outdoor lighting and emergency lighting.",
+        "icon": "bulb"
+      },
+      {
+        "title": "Testing",
+        "text": "Electrical testing and landlord safety certificates.",
+        "icon": "search"
+      },
+      {
+        "title": "Alarms & CCTV",
+        "text": "Alarms, CCTV, door entry and access control.",
+        "icon": "shield"
+      },
+      {
+        "title": "Emergencies",
+        "text": "Engineers available 24 hours a day in the event of a fault.",
+        "icon": "clock"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "I have no hesitation utilising their services for the past 20yrs. Services are delivered in friendly efficient and effective manner. Highly recommendable electrical company.",
+        "who": "Benjamin in Cardiff",
+        "label": "Which? review"
+      },
+      {
+        "text": "We used Electrical Services to replace aged lighting in a community centre hall with the latest A+ energy efficient LED lights. … Very good communication, arrived promptly and completed the work neatly and quickly. …",
+        "who": "Phil in Sir Fynwy",
+        "label": "Which? review"
+      },
+      {
+        "text": "Martin both inspected the electrical system of our home when we were considering buying it and then came back to complete the recommended work once we owned it. … When he carried out the work, he was efficient and quick. …",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Emergency",
+        "clock"
+      ],
+      [
+        "Rewiring",
+        "bolt"
+      ],
+      [
+        "Fuse board",
+        "board"
+      ],
+      [
+        "Lighting",
+        "bulb"
+      ],
+      [
+        "Testing",
+        "search"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Electrical Services Cardiff Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "How will I know it's you at the door?",
+      "a": "All our staff are uniformed and carry ID passes."
+    },
+    {
+      "q": "Can you help in an emergency?",
+      "a": "Yes. Our engineers are available 24 hours a day in the event of a fault. Call 029 2062 4910 or 07976 224208."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 029 2062 4910 or 07976 224208. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need an electrician in Cardiff?"
+  },
+  "areas": [
+    "Cardiff",
+    "South Glamorgan"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@francotheshooter?utm_source=simonrobert_web_design&utm_medium=referral\">Franco Debartolo</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}

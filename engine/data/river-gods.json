@@ -1,0 +1,188 @@
+{
+  "slug": "river-gods",
+  "mode": "preview",
+  "accent": "#1F7A8C",
+  "business": {
+    "name": "River Gods",
+    "short": "River Gods",
+    "sub": "Bathrooms & Kitchens",
+    "logo_icon": "drop",
+    "trade": "Bathrooms & kitchens",
+    "town": "Cardiff",
+    "county": "South Wales",
+    "phone": "029 2048 4944",
+    "phone_tel": "02920484944",
+    "email": "info@rivergodscardiff.co.uk",
+    "hours": "",
+    "company_line": "River Gods Ltd · Company no. 09079569"
+  },
+  "seo": {
+    "title": "River Gods – Bathrooms & Kitchens in Cardiff, South Wales",
+    "description": "Bathrooms and kitchens designed, supplied and installed in Cardiff and across South Wales. Contemporary, traditional and bespoke, with free no-obligation quotes."
+  },
+  "hero": {
+    "eyebrow": "Cardiff · South Wales",
+    "h1": "Dreaming of a",
+    "h1_accent": "beautiful bathroom?",
+    "lead": "We design, supply and install surprisingly affordable contemporary, traditional and bespoke bathrooms and kitchens right across South Wales.",
+    "image": "https://images.unsplash.com/photo-1771372012124-f7696f374a5a?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Bathroom with a freestanding bath and double basin"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Supply & installation",
+    "Bespoke design service",
+    "Kitchens & bathrooms"
+  ],
+  "marquee": [
+    "Bathroom design",
+    "Bathroom refurbishment",
+    "Wet rooms",
+    "Accessible bathrooms",
+    "Kitchen design",
+    "Kitchen installation",
+    "Granite worktops",
+    "Joinery",
+    "Plastering",
+    "Extensions",
+    "Garage conversions",
+    "Loft conversions"
+  ],
+  "services": {
+    "eyebrow": "What we do",
+    "heading": [
+      "We do all the work,",
+      "start to finish."
+    ],
+    "intro": "We work with you through every stage from planning to building, to suit your needs, your taste and your budget.",
+    "items": [
+      {
+        "title": "Bathrooms",
+        "text": "Bathroom design, supply and refurbishment.",
+        "icon": "drop"
+      },
+      {
+        "title": "Wet rooms",
+        "text": "Wet rooms, and accessible bathrooms and showers.",
+        "icon": "shield"
+      },
+      {
+        "title": "Kitchens",
+        "text": "Kitchen design, installation and refurbishment.",
+        "icon": "house"
+      },
+      {
+        "title": "Worktops & joinery",
+        "text": "Granite worktops, joinery and carpentry.",
+        "icon": "board"
+      },
+      {
+        "title": "Bespoke design",
+        "text": "A design service to create a room made just for you.",
+        "icon": "sparkle"
+      },
+      {
+        "title": "Building work",
+        "text": "Extensions, plastering, and loft and garage conversions.",
+        "icon": "hammer"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Rivergods revamped our tired bathroom completely - moving everything around. Nothing was too much trouble, Paul advised on fittings, listened to our ideas and made sure that we were happy with everything. … Diolch yn fawr Paul",
+        "who": "Customer in Caerdydd",
+        "label": "Which? review"
+      },
+      {
+        "text": "We are really pleased that we used Trusted Traders to help us select the firm to carry out a bathroom refurbishment. River Gods (Paul, Paul and Hannah) were very professional from the first scoping visit … I will not hesitate to use them in future …",
+        "who": "Customer in Cardiff",
+        "label": "Which? review"
+      },
+      {
+        "text": "We were really impressed with River Gods right from the first visit. They made the process and organization of getting our bathroom re-done feel so straightforward. The communication was excellent and very responsive and the work was done to a really high standard. …",
+        "who": "Customer in Cardiff",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "New bathroom",
+        "drop"
+      ],
+      [
+        "Wet room",
+        "shield"
+      ],
+      [
+        "New kitchen",
+        "house"
+      ],
+      [
+        "Worktops",
+        "board"
+      ],
+      [
+        "Building work",
+        "hammer"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. River Gods Limited is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Do you supply everything as well as fit it?",
+      "a": "Yes. We do all the work, supply and installation."
+    },
+    {
+      "q": "Will you make a mess?",
+      "a": "We are considerate and respectful in your home, and we clean up at the end of each day."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 029 2048 4944 or 07403 119504 for a free no-obligation quotation. We can visit you at home, including evenings and weekends."
+    }
+  ],
+  "cta": {
+    "heading": "Ready for a new bathroom or kitchen?"
+  },
+  "areas": [
+    "Cardiff",
+    "South Wales"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@goodlifeconstruction?utm_source=simonrobert_web_design&utm_medium=referral\">GoodLifeConstruction</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>",
+  "free_quotes": true
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "purdys-plumbing",
+  "mode": "preview",
+  "accent": "#B8641B",
+  "business": {
+    "name": "Purdy's Plumbing & Heating",
+    "short": "Purdy's",
+    "sub": "Plumbing & Heating · York",
+    "logo_icon": "wrench",
+    "trade": "Plumbing, heating & gas",
+    "town": "York",
+    "county": "North Yorkshire",
+    "phone": "07963 587141",
+    "phone_tel": "07963587141",
+    "email": "stuart@purdysplumbing.com",
+    "hours": "",
+    "company_line": "Purdy's Plumbing & Heating Ltd · Company no. 11457054"
+  },
+  "seo": {
+    "title": "Purdy's Plumbing & Heating – Plumber & Gas Engineer in York",
+    "description": "Stuart Purdy is an ex-Army Royal Engineer and Gas Safe registered plumber in York. Boilers, plumbing, gas, LPG, caravans and boats, with 24/7 emergency call outs."
+  },
+  "hero": {
+    "eyebrow": "York · North Yorkshire",
+    "h1": "Ex-Army engineer.",
+    "h1_accent": "Proper plumber.",
+    "lead": "My name is Stuart. I am an ex-Army Royal Engineer, Gas Safe registered and City & Guilds qualified, and I take a huge amount of pride in my work.",
+    "image": "https://images.unsplash.com/photo-1584774354932-62ceb99e6053?ixlib=rb-4.1.0&auto=format&fit=crop&w=2000&q=80",
+    "image_alt": "Coil of shiny copper tubing"
+  },
+  "pills": [
+    "Which? Trusted Trader",
+    "Gas Safe registered",
+    "DBS checked & fully insured",
+    "Rated 5.0 on Which?"
+  ],
+  "marquee": [
+    "Boiler installation",
+    "Boiler repair",
+    "Boiler servicing",
+    "Gas safety testing",
+    "Radiators",
+    "Power flushing",
+    "Underfloor heating",
+    "Drainage",
+    "Leaks",
+    "LPG",
+    "Caravans",
+    "Boats",
+    "Emergency plumbing"
+  ],
+  "services": {
+    "eyebrow": "What I do",
+    "heading": [
+      "Plumbing, gas",
+      "and heating."
+    ],
+    "intro": "Purdy's is a family business. You can expect an efficient, polite and clean job, with prices agreed upfront where possible.",
+    "items": [
+      {
+        "title": "Boilers",
+        "text": "Boiler installations, repairs and servicing.",
+        "icon": "flame"
+      },
+      {
+        "title": "Plumbing",
+        "text": "Pipe work, drainage, toilets, sinks, showers and leaks.",
+        "icon": "drop"
+      },
+      {
+        "title": "Heating",
+        "text": "Radiators, power flushing and underfloor heating.",
+        "icon": "house"
+      },
+      {
+        "title": "Gas",
+        "text": "Gas safety testing, gas cookers and gas fires.",
+        "icon": "shield"
+      },
+      {
+        "title": "Caravans & boats",
+        "text": "LPG, gas and heating work for caravans and boats.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Emergencies",
+        "text": "Emergency call outs, 24 hours a day, 7 days a week.",
+        "icon": "clock"
+      }
+    ]
+  },
+  "work": {
+    "enabled": false
+  },
+  "steps": [
+    {
+      "title": "Get in touch",
+      "text": "Call, or send the quote form with a few details. Photos help."
+    },
+    {
+      "title": "We take a look",
+      "text": "We talk it through, look at the job and give you a clear quote."
+    },
+    {
+      "title": "Job done properly",
+      "text": "The work is done with care and the site left clean and tidy."
+    }
+  ],
+  "reviews": {
+    "heading": [
+      "What customers",
+      "say about us."
+    ],
+    "intro": "Real reviews from customers on Which? Trusted Traders.",
+    "items": [
+      {
+        "text": "Stuart came out with five minutes notice. An excellent plumber and response time. He did a superb job and offered spot on advice going forward. … A true gentleman. Can be relied upon without question.",
+        "who": "Customer in York",
+        "label": "Which? review"
+      },
+      {
+        "text": "… Stuart not only honoured his agreement to come out and do the work and on the date agreed (how many trades don't these days), his work was of a high standard, he talked us through the issues and gave sound advice and options. …",
+        "who": "Ray in West Yorkshire",
+        "label": "Which? review"
+      },
+      {
+        "text": "Stuart Purdy is a very rare find - a tradesman who is helpful, communicative, trustworthy and knows what he is doing. … I can't recommend Stuart highly enough.",
+        "who": "Customer in Greater London",
+        "label": "Which? review"
+      }
+    ]
+  },
+  "quote": {
+    "intro": "Three quick steps and we’ll get back to you.",
+    "jobs": [
+      [
+        "Emergency",
+        "clock"
+      ],
+      [
+        "Boiler",
+        "flame"
+      ],
+      [
+        "Plumbing",
+        "drop"
+      ],
+      [
+        "Heating",
+        "house"
+      ],
+      [
+        "Caravan / boat",
+        "wrench"
+      ],
+      [
+        "Something else",
+        "other"
+      ]
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can I read more reviews?",
+      "a": "Yes. Purdy's Plumbing & Heating Ltd is a Which? Trusted Trader, and you can read all our customer reviews on our Which? page."
+    },
+    {
+      "q": "Are you qualified?",
+      "a": "Yes. I am Gas Safe registered, City & Guilds qualified, DBS checked and fully insured."
+    },
+    {
+      "q": "Do you work on caravans and boats?",
+      "a": "Yes. I do gas, LPG and heating work for caravans and boats, as well as homes."
+    },
+    {
+      "q": "How do I get a quote?",
+      "a": "Use the quote form on this page or call 07963 587141. A few photos of the job help us give you an accurate price."
+    }
+  ],
+  "cta": {
+    "heading": "Need a plumber in York?"
+  },
+  "areas": [
+    "York",
+    "North Yorkshire"
+  ],
+  "credits": "Stock photos for this preview by <a href=\"https://unsplash.com/@radragon?utm_source=simonrobert_web_design&utm_medium=referral\">Ra Dragon</a> on <a href=\"https://unsplash.com/?utm_source=simonrobert_web_design&utm_medium=referral\">Unsplash</a>"
+}
